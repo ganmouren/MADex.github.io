@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="no-referrer">
-  <title>风华回战 · MAD 图鉴</title>
+  <title>风华回战 2026 · MAD 图鉴</title>
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./fenghua.css">
@@ -17,18 +17,8 @@
     <div class="wrap top">
       <a href="/#works" class="brand" aria-label="MAD 图鉴首页"><img src="./mark.svg" width="34" height="34" alt="">MAD <span>图鉴</span></a>
       <nav aria-label="图鉴导航">
-        <a href="/#works">作品</a><a href="/#authors">作者</a><a href="/#events">活动</a><a href="/#stats">统计</a><a href="/fenghua" aria-current="page">风华回战</a><a href="/resources">麦德工坊</a>
+        <a href="/#works">作品</a><a href="/#authors">作者</a><a href="/#orgs">组织</a><a href="/#events">比赛</a><a href="/fenghua" aria-current="page">风华回战 2026</a><a href="/resources">麦德工坊</a>
       </nav>
-      <div class="actions">
-        <button class="subtle data" id="settings" type="button" aria-label="提醒设置" title="提醒设置">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 10a7 7 0 0 1 14 0q0 5 2 7H3q2-2 2-7M10 20q2 2 4 0M12 2v1"/></svg>
-          <span>提醒设置</span>
-        </button>
-        <button class="primary" id="refresh" type="button">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10a8 8 0 1 0-.9 6M20 4v6h-6"/></svg>
-          <span>立即检查</span>
-        </button>
-      </div>
     </div>
   </header>
   <main class="wrap">
@@ -43,12 +33,6 @@
       </a>
       </div>
     </div>
-    <div class="monitorline">
-      <span class="state" id="state" role="status">连接中</span>
-      <span id="last"></span>
-      <span id="next"></span>
-      <span id="notifyLabel"></span>
-    </div>
     <p id="warning" role="alert" hidden></p>
     <section class="summary" aria-label="比赛进度">
       <div class="total">
@@ -62,21 +46,13 @@
       </div>
       <div>
         <span>待公布</span><strong id="pending">—</strong>
-        <small id="newest"></small>
+        <small>等待初审结果</small>
       </div>
       <div>
         <span>通过初审</span><strong id="passed">—</strong>
         <small id="remaining"></small>
       </div>
     </section>
-    <details id="history">
-      <summary>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v5h5M4 9A9 9 0 1 1 4 16M12 7v5l4 2"/></svg>
-        <strong>检查记录</strong><span id="latest">正在读取…</span>
-        <svg class="caret" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
-      </summary>
-      <div id="historyList"></div>
-    </details>
     <section aria-label="交稿列表">
       <div class="tools">
         <label class="search">
@@ -110,19 +86,5 @@
       </div>
     </section>
   </main>
-  <dialog id="prefs" aria-labelledby="prefsTitle">
-    <form method="dialog">
-      <header><h2 id="prefsTitle">提醒设置</h2>
-        <button class="icon" aria-label="关闭"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
-      </header>
-      <div class="formbody">
-        <label class="switch"><span><strong>每小时自动检查</strong><small>本地服务运行时，自动读取飞书看板。</small></span><input type="checkbox" id="enabled" role="switch"></label>
-        <label class="switch"><span><strong>桌面提醒</strong><small>交稿或初审结果更新时，在本机弹出提示。</small></span><input type="checkbox" id="notify" role="switch"></label>
-        <p id="prefMessage" role="status"></p>
-      </div>
-      <footer><button type="button" id="test">测试提醒</button><div class="grow"></div><button class="primary">完成</button></footer>
-    </form>
-  </dialog>
-  <div id="notice" role="status" aria-live="polite"></div>
 </body>
 </html>
