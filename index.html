@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>MAD 图鉴</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="./catalog.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap top">
+      <a href="#works" class="brand" aria-label="MAD 图鉴首页">
+        <img src="mark.svg" width="34" height="34" alt="">MAD <span>图鉴</span>
+      </a>
+      <nav aria-label="图鉴导航">
+        <a href="#works">作品</a>
+        <a href="#authors">作者</a>
+        <a href="#events">活动</a>
+        <a href="#stats">统计</a>
+        <a href="/fenghua">风华回战</a>
+        <a href="/resources">麦德工坊</a>
+      </nav>
+      <div class="actions" id="actions"></div>
+    </div>
+  </header>
+  <main class="wrap" id="main"><p class="loading">正在读取图鉴…</p></main>
+  <dialog id="editor" aria-labelledby="dialogTitle"></dialog>
+  <dialog id="confirm" aria-labelledby="confirmTitle"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <noscript>请启用 JavaScript 后打开图鉴。</noscript>
+</body>
+</html>

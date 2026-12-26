@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>麦德工坊 · MAD 图鉴</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="resources.css">
+  <script src="./catalog.js"></script>
+  <script src="resources.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap top">
+      <a href="/#works" class="brand" aria-label="MAD 图鉴首页"><img src="mark.svg" width="34" height="34" alt="">MAD <span>图鉴</span></a>
+      <nav aria-label="图鉴导航">
+        <a href="/#works">作品</a><a href="/#authors">作者</a><a href="/#events">活动</a><a href="/#stats">统计</a><a href="/fenghua">风华回战</a><a href="/resources" aria-current="page">麦德工坊</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="directory-head">
+      <h1>麦德工坊</h1>
+      <label class="search">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M17.5 10.5a7 7 0 1 1-14 0a7 7 0 1 1 14 0ZM16 16L21 21"/></svg>
+        <input type="search" id="query" aria-label="搜索赛事、年份或创作工具" placeholder="搜索赛事、年份或创作工具" autocomplete="off" maxlength="128">
+        <kbd>/</kbd>
+      </label>
+    </div>
+    <section id="featured" aria-label="常用入口" hidden></section>
+    <div class="directory-controls">
+      <div id="groups" role="group" aria-label="按分类筛选"></div>
+      <span id="count" role="status" aria-live="polite">正在读取…</span>
+    </div>
+    <div id="resources"></div>
+    <div id="empty" hidden>
+      <p>没有匹配的资源</p>
+      <button type="button" id="reset">清除筛选</button>
+    </div>
+    <p id="error" role="alert" hidden>资源清单未能载入，请重新打开页面。</p>
+    <noscript>请启用 JavaScript 后打开资源页。</noscript>
+  </main>
+</body>
+</html>
