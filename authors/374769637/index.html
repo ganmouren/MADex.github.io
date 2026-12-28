@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <base href="../../">
+  <script>// Run before requesting the catalogue. Preserve fragments only for the editor,
+// offline ZIPs and real document anchors such as /about#feedback.
+(() => {
+  if(location.protocol==='file:'||/^\/manage\/?$/.test(location.pathname))return;
+  const base=document.querySelector('base');
+  if(base)base.href=base.href;
+  const root=base?new URL(base.href).pathname:'/';
+  if(!location.pathname.startsWith(root))return;
+  let path=location.pathname.slice(root.length).replace(/(^|\/)index\.html$/,'').replace(/\/+$/,'');
+  path=path.replace(/^(about|resources)\.html$/,'$1');
+  if(path==='works')path='';
+  let hash=location.hash;
+  if(/^(?:#works|#authors?|#orgs?|#events?)(?:\/|$)/.test(hash)){
+    const [kind,id]=hash.slice(1).split('/');
+    if(id)window.MAD_BOOKMARK=hash.slice(1);
+    path=kind==='works'?'':kind.replace(/s?$/,'s');
+    hash='';
+  }
+  const url=root+path+location.search+hash;
+  if(url!==location.pathname+location.search+location.hash)history.replaceState(null,'',url);
+})();
+</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>MAD 图鉴</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css?v=1e0c3c1c022c">
+  <script src="./catalog.js?v=1e0c3c1c022c" defer></script>
+  <script src="./app.js?v=1e0c3c1c022c" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap top">
+      <a href="./" data-page="works" class="brand" aria-label="MAD 图鉴首页">
+        <img src="./mark.svg" width="34" height="34" alt="">MAD <span>图鉴</span>
+      </a>
+      <nav aria-label="图鉴导航">
+        <a href="./" data-page="works">作品</a>
+        <a href="./authors" data-page="authors">作者</a>
+        <a href="./orgs" data-page="orgs">组织</a>
+        <a href="./events" data-page="events">比赛</a>
+        <a href="./resources">友链</a>
+        <a href="./about">关于</a>
+      </nav>
+      <div class="actions" id="actions"></div>
+    </div>
+  </header>
+  <main class="wrap" id="main"><p class="loading">正在读取图鉴…</p></main>
+  <dialog id="editor" aria-labelledby="dialogTitle"></dialog>
+  <dialog id="confirm" aria-labelledby="confirmTitle"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <noscript>请启用 JavaScript 后打开图鉴。</noscript>
+</body>
+</html>

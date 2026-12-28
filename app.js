@@ -253,6 +253,13 @@ function indexLibrary(data) {
   authorById=new Map(db.authors.map(a=>[a.id,a]));
   authorByName=new Map();
   for (const a of db.authors) for (const name of [a.name,...a.aliases]) authorByName.set(norm(name),a);
+  windIndex=new Map();
+  for(const r of data.editions?.[windEdition]?.pending||[]){
+    for(const id of new Set(r.credits.map(n=>findAuthor(n)?.id).filter(Boolean))){
+      if(!windIndex.has(id))windIndex.set(id,[]);
+      windIndex.get(id).push(r);
+    }
+  }
   eventWorks=new Map();
   authorWorks=new Map(db.authors.map(a=>[a.id,[]]));
   creditsByWork=new Map();
@@ -329,10 +336,26 @@ function mygoArt(){
 const spelling={emc:'Rishi Zu',savs:'Xidian Shaini Shipin Zu',pldj:'Penglai Dianji',trmad:'Tianran MAD Zu'};
 const orgOrder=o=>({name:orgLabel(o),sortName:spelling[o.id]||orgLabel(o)});
 const orgTag=o=>`<a class="org-pill" href="${esc(toOrg(o.id))}">${esc(orgLabel(o))}${icon('right',12)}</a>`;
+const windEdition='风华回战 2026';
+let windIndex=new Map();
+const windGaps=a=>windIndex.get(a.id)||[];
+function windPeople(w){
+  return w.placeholder?w.credits.map(findAuthor).filter(Boolean):(creditsByWork.get(w.id)||[]).filter(a=>a.id);
+}
+function windGroups(w){
+  return [...new Set(windPeople(w).flatMap(orgsFor))];
+}
+function windTags(w,title){
+  if(title!==windEdition)return '';
+  const groups=windGroups(w);
+  if(!groups.length)return '';
+  if(windPeople(w).length>1)return '';
+  return `<span class="wind-orgs">${groups.map(orgTag).join('')}</span>`;
+}
 function fieldsForAuthor(a) {
   const related=orgsFor(a);
   const gaps=Object.entries(db.editions||{}).flatMap(([name,ed])=>(ed.pending||[]).filter(row=>
-     !/不收录|未单独收录|不是完整|为练习|手书/.test(row.note||'')&&row.credits?.some(n=>findAuthor(n)?.id===a.id)
+     name!==windEdition&&!/不收录|未单独收录|不是完整|为练习|手书/.test(row.note||'')&&row.credits?.some(n=>findAuthor(n)?.id===a.id)
    ).map(row=>({name,title:row.title})));
   const holders=gaps.length?`<details class="author-gaps"><summary>比赛名单中还有 ${gaps.length} 条作品待补</summary><div>${gaps.map(g=>`<a href="${esc(toEvent(g.name))}">${esc(g.name)} · ${esc(g.title||'作品名待核实')}</a>`).join('')}</div></details>`:'';
   const badges=related.length?`<div class="profile-group"><span class="keylabel">所属组织</span>${related.map(orgTag).join('')}</div>`:'';
@@ -352,15 +375,16 @@ function kindOf(w){
 }
 function categoryTabs(works) {
   if(page!=='works'&&!subject)return '';
+  if(subject&&!works.length&&windGaps(subject).length)return '';
   const entries=subject?[['amv','AMV'],['still','静止画MAD'],['collab','参与合作']]:[['','全部'],...Object.entries(workTypes)];
-  if(subject&&works.some(w=>kindOf(w)==='unknown'))entries.unshift(['','全部']);
+  if(subject&&(windGaps(subject).length||works.some(w=>kindOf(w)==='unknown')))entries.unshift(['','全部']);
   const totals=Object.fromEntries(Object.keys(workTypes).map(k=>[k,works.filter(w=>kindOf(w)===k).length]));
   if(subject&&filters.category===undefined) {
     const preferred=['still','amv','collab'].find(k=>totals[k])||'still';
     filters.category=entries[0][0]===''?'':preferred;
   }
   return `<div class="org-tabs author-types work-types${subject?' personal-tabs':''}" role="group" aria-label="作品类型">${entries.map(([value,label])=>{
-     const count=value?totals[value]:works.length;
+     const count=value?totals[value]:works.length+(subject?windGaps(subject).length:0);
      return `<button type="button" data-category="${value}" aria-pressed="${(filters.category||'')===value}">${label}<b>${count}</b></button>`;
   }).join('')}</div>`;
 }
@@ -662,14 +686,14 @@ function showTournaments(detail,section){
     return esc(toEvent(target.label,k!=='works'&&target.info[k]?.length?k:''));
   };
   const yearLink=(g,y,selected=false)=>{
-    const entry=g.editions.get(y),n=entry.works.size;
+    const entry=g.editions.get(y),n=entry.works.size+(entry.label===windEdition?(entry.info.pending?.length||0):0);
     return `<a class="tour-year" href="${link(g,y,tab)}" ${selected?'aria-current="page"':''} aria-label="${esc(g.name)} ${esc(y)}">${esc(y||'未标年份')}${detail||!n?'':`<span>${n} 部</span>`}${detail?'':editionGap(entry)}</a>`;
   };
   const calendar=`<a class="out" href="https://madproducer.cn/event" target="_blank" rel="noopener noreferrer">麦德工坊 · 赛事日历${icon('up',14)}</a>`;
   const sum=[...groups.values()].reduce((n,g)=>n+g.editions.size,0);
   const title=edition?.label||'MAD 比赛';
   const isWind=title==='风华回战 2026'&&tab==='works';
-  const linkToMonitor='';
+  const linkToMonitor=isWind?`<span class="wind-summary">交稿 ${edition.works.size+(ed.pending?.length||0)} 份 · 已有播放链接 ${edition.works.size} 份</span>`:'';
   const nav=active&&active.editions.size>1?`<div class="tour-years tour-nav" role="navigation" aria-label="选择比赛年份">${years(active).map(y=>yearLink(active,y,y===current)).join('')}</div>`:'';
   const choices=edition?[[mode==='matches'?'对阵':'参赛作品','works'],['公告','announcements'],['合集','collections']].filter(([,k])=>k==='works'?hasWorks:ed[k]?.length):[];
   const sections=choices.map(([txt,k])=>`<a href="${link(active,current,k)}" data-section="${k}" ${tab===k?'aria-current="page"':''}>${txt}${k!=='works'?`<span>${ed[k].length}</span>`:''}</a>`).join('');
@@ -683,7 +707,7 @@ function showTournaments(detail,section){
     ${ed.organizer?`<div class="hosts"><span>主办</span>${organiserHTML(ed)}</div>`:''}</div></section>`:'';
   const overview=detail?`<div class="edition-summary">${period(ed)}${linkToMonitor}</div>`:
     `<div class="bio">${calendar}</div>${statsLine([[groups.size,'项赛事'],[sum,'届比赛'],[allWorks.size,'部作品']])}`;
-  const hint=detail?'搜索作品或作者':'搜索比赛名称或年份';
+  const hint=isWind?'搜索作品、作者、组织或稿号':detail?'搜索作品或作者':'搜索比赛名称或年份';
   const sortOptions=!detail?[['new','最新届次'],['count','作品数优先'],['name','按名称排序']]:
     mode==='matches'?[['order','按展映顺序'],['reverse','按展映倒序']]:
     [['order','按比赛顺序'],['recent','最新发布'],['old','最早发布'],['name','按标题排序']];
@@ -766,7 +790,8 @@ function showTournaments(detail,section){
         if(isWind&&review?.value&&(w.results?.[title]?.preStatus||'待公布')!==review.value)return false;
         if(isRose&&branch!=='all'&&roseBranch(w.results?.[title]||{})!==branch)return false;
         if(isAni&&board!=='all'&&!aniRank(w.results?.[title]||{},board))return false;
-        const people=(creditsByWork.get(w.id)||[]).flatMap(a=>[a.name,a.sortName,...(a.aliases||[])]);
+        const people=(isWind?windPeople(w):creditsByWork.get(w.id)||[]).flatMap(a=>[a.name,a.sortName,...(a.aliases||[])]);
+        if(isWind)people.push(...windGroups(w).flatMap(o=>[o.name,o.abbr,...(o.aliases||[])]));
         const text=compactContest([title,w.title,w.subtitle,...Object.values(w.linkTitles||{}),...(w.credits||[]),...people,workTypes[kindOf(w)],w.mixed?'混合系':'',...resultTerms(w)].join(' '));
         return words.every(s=>text.includes(s));
       });
@@ -883,7 +908,13 @@ function route(reset=true) {
   let extras='', counts=statsLine([[db.works.length,'部作品'],[db.authors.length,'位作者'],[new Set([...eventWorks.keys(),...Object.keys(db.editions||{})].map(e=>e.replace(/\s*(?:19|20)\d{2}$/,''))).size,'项赛事']]);
   if (page==='authors'&&!detail) counts=statsLine([[db.authors.length,'位作者'],[db.works.length,'部作品']]);
   if (detail) {
-    counts=statsLine(workCounts(baseWorks()).filter((_,i)=>i!==(page==='authors'?1:2)));
+    const totals=workCounts(baseWorks()).filter((_,i)=>i!==(page==='authors'?1:2));
+    if(page==='authors'&&subject&&windGaps(subject).length){
+      if(!baseWorks().some(w=>w.events.includes(windEdition)))totals[1][0]++;
+      totals[0][1]='部已收录';
+      totals.push([windGaps(subject).length,'份暂无公开链接']);
+    }
+    counts=statsLine(totals);
     if (subject) {
       extras=fieldsForAuthor(subject);
     } else if (page==='authors') counts='';
@@ -902,6 +933,7 @@ function route(reset=true) {
   const searchHint=isWorks?'搜索作品、作者或比赛':page==='authors'?'搜索作者或别名':'搜索比赛名称';
   const works=baseWorks();
   const years=sorted(works.map(yearOf)).reverse();
+  if(subject&&page==='authors'&&windGaps(subject).length&&!years.includes('2026'))years.unshift('2026');
   const places=page==='authors'&&!detail?countries:sorted(works.flatMap(w=>creditsByWork.get(w.id).map(a=>a.country)));
   if (!years.includes(filters.year)) filters.year='';
   if (!places.includes(filters.country)) filters.country='';
@@ -994,7 +1026,7 @@ function performance(w,selected,board){
     const awards=(r.awards||[]).filter(n=>!current||!aniRankTerms[board]?.test(n)).map(n=>`<span class="award-${awardTier(n)}">${esc(n)}</span>`).join('');
     const nominations=(r.nominations||[]).map(esc).join('、');
     const emphasis=podium?'place-title'+(medalEditions.has(event)?'':' place-'+position):isWin(r.result)?'victory':isGold&&['朝','夕'].includes(r.group)?r.group==='朝'?'morning':'evening':'';
-    return `<section class="result-record" data-edition="${esc(event)}">
+    return `<section class="result-record" data-edition="${esc(event)}"${event===windEdition?` data-review="${esc(r.preStatus||'待公布')}"`:''}>
       <div class="result-heading"><a class="event-chip" href="${esc(toEvent(event))}">${esc(event)}</a>${summary?`<strong class="result-position ${emphasis}"${r.rankBasis?` title="按主办方公告列序标注"`:'' }>${summary}</strong>`:''}</div>
       ${info?`<div class="result-status">${info}</div>`:''}
       ${awards?`<div class="prize-row"><b>获奖</b><div class="medals">${awards}</div></div>`:''}
@@ -1006,7 +1038,7 @@ function performance(w,selected,board){
 function missingCard(w,title,board){
   const people=w.credits.map(n=>findAuthor(n)?`<a class="credit" href="${esc(toAuthor(n))}">${esc(n)}</a>`:esc(n)).join('、');
   const {tier,badge}=cardTier(w,title,board);
-  return `<article class="entry-gap${tier}"><div class="entry-gap-label">${badge}${icon('film',22)}${esc(w.note||'暂未收录')}</div><div><strong>${esc(w.title||'作品名待核实')}</strong><div class="byline">${people}</div></div>${performance(w,title,board)}</article>`;
+  return `<article class="entry-gap${tier}"><div class="entry-gap-label">${badge}${icon('film',22)}${esc(title===windEdition?'暂无公开链接':w.note||'暂未收录')}</div><div><strong>${esc(w.title||'作品名待核实')}</strong><div class="byline">${people}${windTags(w,title)}</div></div>${performance(w,title,board)}</article>`;
 }
 function card(w,selected,board) {
   if(typeof board!=='string')board='';
@@ -1023,7 +1055,7 @@ function card(w,selected,board) {
     ${badge}<span class="work-kind">${typeLabel(w)}${kindOf(w)==='collab'&&typeLabel(w)!=='合作'?' · 合作':''}</span>
     ${w.kind==='team'?'':button('editWork','编辑作品','edit','icon float',w.id)}</div>
     <div class="meta">${title}${w.subtitle&&w.subtitle!==w.title?`<span class="translated-title" lang="zh-CN">${esc(w.subtitle)}</span>`:''}
-    <div class="attribution"><div class="byline">${byline(w)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
+    <div class="attribution"><div class="byline">${byline(w)}${windTags(w,selected)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
     ${w.support?.length?`<div class="assists">辅助制作　${w.support.map(esc).join("、")}</div>`:""}
     ${performance(w,selected,board)}<div class="linkrow">${linksHTML(uploads,w.linkRoles,w.linkTitles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
 }
@@ -1053,7 +1085,7 @@ function indexCard(row) {
   const a=row.author;
   return `<a class="entry" href="${esc(a?toAuthor(row.name):toEvent(row.name))}">
     ${a?avatar(a):`<span class="avatar">${icon('folder',25)}</span>`}
-    <div><strong>${esc(row.name)}</strong><small>${a?orgsFor(a).map(o=>`<span class="member-tile">${esc(orgLabel(o))}</span>`).join(''):''}${esc([a?.country,row.count?row.count+' 部作品':'暂无作品'].filter(Boolean).join(' · '))}</small></div>${authorGap(a)}${icon('right',19)}</a>`;
+    <div><strong>${esc(row.name)}</strong><small>${a?orgsFor(a).map(o=>`<span class="member-tile">${esc(orgLabel(o))}</span>`).join(''):''}${esc([a?.country,row.count?row.count+' 部作品':a&&windGaps(a).length?windGaps(a).length+' 份交稿':'暂无作品'].filter(Boolean).join(' · '))}</small></div>${authorGap(a)}${icon('right',19)}</a>`;
 }
 function directory(rows,{label=row=>row.author,render=indexCard,unit='位',className=''}={}) {
   const grouped=new Map();
@@ -1086,7 +1118,9 @@ function renderResults() {
     rows.sort((a,b)=>(filters.sort==='count'?b.count-a.count:0)||(a.author?compareAuthors(a.author,b.author):zh.compare(a.name,b.name)));
   }
   const filtering=Boolean(filters.work||filters.q||filters.year||filters.country);
-  const count=rows.length+(isWorks?' 部作品':page==='authors'?' 位作者':' 场比赛');
+  const submitted=subject&&page==='authors'&&!filters.work&&!filters.category&&(!filters.year||filters.year==='2026')
+    ?windGaps(subject).filter(r=>matches(r.title,subject.name,...subject.aliases,windEdition,r.result?.number,r.result?.preStatus)).map(r=>({...r,placeholder:true,events:[windEdition],results:{[windEdition]:r.result}})):[];
+  const count=(rows.length+submitted.length)+(isWorks?' 部作品':page==='authors'?' 位作者':' 场比赛');
   let markup=filtering?`<div class="matchline"><span role="status">找到 ${count}</span>${button('clear','清空筛选','close','plain')}</div>`:'';
   if(filters.work)markup=`<div class="matchline"><span>单件作品</span><a href="${linkFor('works')}" class="event-chip">返回作品库</a></div>`;
   if (rows.length && page==='authors'&&!detail&&filters.sort==='name') {
@@ -1094,12 +1128,14 @@ function renderResults() {
   } else if (rows.length) {
     markup+=`<div class="${isWorks?'works '+layout:'entries'}">${rows.slice(0,limit).map(isWorks?card:indexCard).join('')}</div>`;
     if(rows.length>limit) markup+=`<div class="more">${button('more',`查看更多（还有 ${rows.length-limit} 项）`,'arrow')}</div>`;
-  } else if(filtering) markup+=empty('没有匹配的记录','换个关键词或调整筛选条件试试。');
+  } else if(submitted.length) { /* Listed below, separately from playable works. */ }
+  else if(filtering) markup+=empty('没有匹配的记录','换个关键词或调整筛选条件试试。');
   else if(subject) markup+=empty('暂未收录'+(filters.category==='collab'?'合作':workTypes[filters.category])+'作品','可以切换到其他类型查看。');
   else if(readOnly) markup+=empty('暂无记录','可在顶部切换其他栏目。');
   else if(page==='authors'&&!detail) markup+=empty('收录第一位作者','录入常用署名，也可以补充其他平台的别名。',button('addAuthor','添加作者','plus','primary'));
   else if(page==='events'&&!detail) markup+=empty('暂时没有比赛记录','收录作品时填写比赛名称，即可在这里查看。',button('addWork','收录作品','plus','primary'));
   else markup+=empty(detail?'这里还没有作品':'收录第一部作品','为一部作品保存所有发布链接，挑一张喜欢的封面。',button('addWork','收录作品','plus','primary')+button('data','导入数据','upload'));
+  if(submitted.length)markup+=`<section class="submitted-list"><h2>比赛交稿</h2><div class="works event-works">${submitted.map(w=>missingCard(w,windEdition,'')).join('')}</div></section>`;
   list.innerHTML=markup;
 }
 let busy=false;
