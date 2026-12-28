@@ -93,20 +93,29 @@ function avatar(a) {
   return `<span class="avatar" aria-hidden="true">${esc(Array.from(a.name)[0])}${src?photo(src,'avatar'):''}</span>`;
 }
 const sorted = list => uniq(list).sort(zh.compare);
-// Local URLs use stable keys. The static export and older bookmarks still accept fragments.
-const pathsOn=!staticSite&&readOnly;
-const linkFor=(section,id='')=>pathsOn?'/'+section+(id?'/'+encodeURIComponent(id):''):'#'+section+(id?'/'+encodeURIComponent(id):'');
+// Static exports include a real HTML entry point for each public route.
+// Keep fragments for the local editor and for ZIP previews opened via file://.
+const pathsOn=readOnly&&location.protocol!=='file:';
+const siteRoot=staticSite?new URL('.',document.currentScript.src).pathname:'/';
+const sectionPath=(...parts)=>siteRoot+parts.filter(Boolean).map(s=>encodeURIComponent(s)+'/').join('');
+const linkFor=(section,id='')=>{
+  if(!pathsOn)return '#'+section+(id?'/'+encodeURIComponent(id):'');
+  return section==='works'?siteRoot:sectionPath(section,id);
+};
 const toAuthor=name=>{
   const a=findAuthor(name);
   return pathsOn&&a?linkFor('authors',a.id):'#author/'+encodeURIComponent(name);
 };
-const toEvent=name=>{
+const authorPath=(a,category)=>toAuthor(a.name)+(category?(pathsOn?'?type=':'/')+category:'');
+const directoryPath=(section,letter)=>linkFor(section)+(letter?(pathsOn?'?letter=':'/')+encodeURIComponent(letter):'');
+const toEvent=(name,tab='')=>{
   const slug=db.editions?.[name]?.slug;
-  return pathsOn&&slug?linkFor('events',slug)+'/'+name.slice(-4):'#event/'+encodeURIComponent(name);
+  return pathsOn&&slug?sectionPath('events',slug,name.slice(-4),tab):'#event/'+encodeURIComponent(name)+(tab?'/'+tab:'');
 };
 function routeParts(){
-  if(location.hash||!pathsOn)return location.hash.slice(1).split('/');
-  const [kind,id='',extra='',tab='']=location.pathname.split('/').filter(Boolean);
+  if(!pathsOn||/^#(?:works|authors?|events?|orgs?)(?:\/|$)/.test(location.hash))return location.hash.slice(1).split('/');
+  const [kind,id='',extra='',tab='']=location.pathname.slice(siteRoot.length).replace(/(?:^|\/)index\.html$/,'').split('/');
+  const search=new URLSearchParams(location.search);
   let decoded=id;
   try{decoded=decodeURIComponent(id)}catch{}
   if(kind==='events'&&id){
@@ -114,34 +123,56 @@ function routeParts(){
     const name=extra?names.find(n=>n.endsWith(' '+extra)):names[0];
     return ['event',encodeURIComponent(name||'未知赛事'),...(tab?[tab]:[])];
   }
-  if(kind==='authors'&&id&&authorById.has(decoded))return ['author',encodeURIComponent(authorById.get(decoded).name),...(extra?[extra]:[])];
+  if(kind==='authors'&&id){
+    const a=authorById.get(decoded);
+    const requested=extra||search.get('type');
+    const category=Object.hasOwn(workTypes,requested)?requested:'';
+    if(a||id.length>1)return ['author',a?encodeURIComponent(a.name):id,...(category?[category]:[])];
+  }
   if(kind==='orgs'&&teams.some(o=>o.id===decoded))return ['org',id];
-  if(kind==='authors'&&id&&id.length>1)return ['author',id,...(extra?[extra]:[])];
-  return [kind||'works',id];
+  return [kind||'works',id||search.get('letter')||''];
 }
 function canonicalPage(initial,requestedType){
   if(!pathsOn||page==='events'&&detail)return;
-  const dest=subject?toAuthor(subject.name)+(Object.hasOwn(workTypes,requestedType)?'/'+requestedType:''):
-    page==='orgs'&&detail?toOrg(detail):page==='authors'&&detail?'/authors/'+encodeURIComponent(detail):
-    page==='works'?'/':linkFor(page,initial);
-  if(location.pathname+location.hash!==dest)history.replaceState(null,'',dest);
+  let dest;
+  if(subject)dest=authorPath(subject,Object.hasOwn(workTypes,requestedType)?requestedType:'');
+  else if(page==='orgs'&&detail){
+    const org=teams.find(o=>norm(o.id)===norm(detail))||teams.find(o=>o.abbr&&norm(o.abbr)===norm(detail));
+    dest=org?toOrg(org.id):linkFor('orgs');
+  }else if(page==='authors'&&detail)return;
+  else if(page==='events'||page==='works')dest=linkFor(page)+location.search;
+  else dest=directoryPath(page,initial);
+  if(location.pathname+location.search+location.hash!==dest)history.replaceState(null,'',dest);
 }
 if(pathsOn) {
-  document.querySelectorAll('.top a[href^="#"]').forEach(a=>{
-    const target=a.hash.slice(1);
+  if(staticSite){
+    // History navigation changes document.baseURI. Resolve ordinary links once.
+    for(const el of document.querySelectorAll('link[href],.top a:not([data-page])'))el.href=el.href;
+    for(const el of document.querySelectorAll('.top img[src]'))el.src=el.src;
+  }
+  document.querySelectorAll('.top a[data-page],.top a[href^="#"]').forEach(a=>{
+    const target=a.dataset.page||a.hash.slice(1);
     a.dataset.page=target;
-    a.href=target==='works'?'/':linkFor(target);
+    a.href=linkFor(target);
   });
   document.addEventListener('click',e=>{
     if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
     const a=e.target.closest('a[href]');
-    if(!a||a.target||a.origin!==location.origin||a.hasAttribute('download'))return;
-    if(!/^\/(?:events|authors|orgs|works)(?:\/|$)/.test(a.pathname)&&a.pathname!=='/')return;
+    if(!a||a.target||a.origin!==location.origin||a.hasAttribute('download')||!a.pathname.startsWith(siteRoot))return;
+    const path=a.pathname.slice(siteRoot.length);
+    if(path&&!/^(?:events|authors|orgs|works)(?:\/|$)/.test(path))return;
     e.preventDefault();
     if(location.href!==a.href)history.pushState(null,'',a.href);
     onNavigate();
   });
   window.addEventListener('popstate',onNavigate);
+}else if(staticSite){
+  // The local files still work when opened without a web server.
+  document.querySelectorAll('.top a[data-page]').forEach(a=>a.href='#'+a.dataset.page);
+  for(const key of ['about','resources']){
+    const link=document.querySelector('.top a[href$="/'+key+'/"]');
+    if(link)link.href=new URL(key+'.html',document.currentScript.src).href;
+  }
 }
 
 function safe(value, asset=false) {
@@ -316,7 +347,7 @@ function renderOrg(detail) {
   const profile=uniq(org.profiles).map((link,i)=>anchor(link,org.id==='tbmt'?'荆棘鸟_Official':platform(link))).join('');
   const ref=org.id!=='tbmt'&&org.source&&!org.profiles.includes(org.source)?anchor(org.source,org.id==='hakoniwa'?'活动介绍':'组织资料'):'';
   const tabs=[['group','组织作品',worklist],['people','成员',people],['edits','成员作品',catalogue]].filter(t=>t[2].length);
-  main.innerHTML=`<section class="hero detail group-header${banner?' with-banner':''}">${banner?`<img class="org-banner" src="${esc(banner)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<a class="crumb" href="${pathsOn?'/orgs':'#orgs'}">${icon('back',16)}组织</a>
+  main.innerHTML=`<section class="hero detail group-header${banner?' with-banner':''}">${banner?`<img class="org-banner" src="${esc(banner)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<a class="crumb" href="${linkFor('orgs')}">${icon('back',16)}组织</a>
     <div class="title">${avatar(org)}<h1>${esc(orgLabel(org))}</h1></div>
     <p>${esc([(org.name!==orgLabel(org)?org.name:''),org.summary].filter(Boolean).join(' · '))}</p>
     <div class="bio">${profile}${ref}</div>${hostedEvents("org",org.id)}</section>
@@ -566,7 +597,7 @@ function showTournaments(detail,section){
   const current=requested.year||(active?years(active)[0]:'');
   const edition=active&&active.editions.get(current);
   if(detail&&!edition){
-    main.innerHTML=empty('未找到这一届比赛','可以从目录选择比赛和年份。',`<a class="out" href="${pathsOn?'/events':'#events'}">全部比赛</a>`);
+    main.innerHTML=empty('未找到这一届比赛','可以从目录选择比赛和年份。',`<a class="out" href="${linkFor('events')}">全部比赛</a>`);
     return;
   }
   const ed=edition?.info||{};
@@ -575,7 +606,7 @@ function showTournaments(detail,section){
   const tab=section&&ed[section]?.length?section:!detail||hasWorks?'works':ed.announcements?.length?'announcements':'collections';
   const link=(g,y,k='works')=>{
     const target=g.editions.get(y);
-    return esc(toEvent(target.label)+(k!=='works'&&target.info[k]?.length?'/'+k:''));
+    return esc(toEvent(target.label,k!=='works'&&target.info[k]?.length?k:''));
   };
   const yearLink=(g,y,selected=false)=>{
     const entry=g.editions.get(y),n=entry.works.size;
@@ -626,11 +657,11 @@ function showTournaments(detail,section){
     <div class="tour-controls">${quick}<label class="select">${icon('sort',16)}<select id="tour-sort" aria-label="排序">${options(sortOptions,isRose?params.get("sort")||"award":"")}</select>${icon('arrow',15)}</label></div></div>`:'';
   if(detail){
     const path=link(active,current,tab);
-    if((pathsOn?location.pathname+location.hash:location.hash)!==path)history.replaceState(null,'',path);
+    if((pathsOn?location.pathname+location.hash:location.hash)!==path)history.replaceState(null,'',path+(pathsOn?location.search:''));
     document.title=title+' · MAD 图鉴';
   }
   main.innerHTML=`<section class="hero ${detail?'detail edition-hero':''}">
-    ${detail?`<a class="crumb" href="${pathsOn?'/events':'#events'}">${icon('back',16)}MAD 比赛</a>`:''}
+    ${detail?`<a class="crumb" href="${linkFor('events')}">${icon('back',16)}MAD 比赛</a>`:''}
     <div class="title"><h1>${esc(title)}</h1></div>${overview}</section>${context}
     <section id="content" class="tournaments" aria-label="${esc(title)}">${toolbar}${aniNav}${roseNav}${tab==='works'?tools:''}<div id="results"></div></section>`;
   const q=$('#q'),sort=$('#tour-sort'),review=$('#tour-review'),results=$('#results'),region=$('#tour-region'),yr=$('#tour-year');
@@ -804,7 +835,7 @@ function route(reset=true) {
       extras=fieldsForAuthor(subject);
     } else if (page==='authors') counts='';
   }
-  main.innerHTML=`<section class="hero ${detail?'detail':''}">${detail?`<a class="crumb" href="${pathsOn?'/'+page:'#'+page}">${icon('back',16)}${titles[page]}</a>`:''}
+  main.innerHTML=`<section class="hero ${detail?'detail':''}">${detail?`<a class="crumb" href="${linkFor(page)}">${icon('back',16)}${titles[page]}</a>`:''}
     <div class="title">${subject?avatar(subject):''}<h1>${esc(heading)}</h1>${ownerBadge(subject)}${authorGap(subject,true)}${subject?button('editAuthor','编辑作者','edit','icon',subject.id):''}</div>${extras}${counts}</section>
     <section id="content" aria-label="${esc(heading)}"></section>`;
   const content=$('#content');
@@ -828,7 +859,7 @@ function route(reset=true) {
     <div id="results"></div>`;
   $$('[data-category]',content).forEach(el=>el.onclick=()=>{
     filters.category=el.dataset.category;
-    if(subject)history.replaceState(null,'',toAuthor(subject.name)+(filters.category?'/'+filters.category:''));
+    if(subject)history.replaceState(null,'',authorPath(subject,filters.category));
     limit=36;
     $$('[data-category]',content).forEach(b=>b.setAttribute('aria-pressed',String(b===el)));
     renderResults();
@@ -1001,7 +1032,7 @@ function renderResults() {
   const filtering=Boolean(filters.work||filters.q||filters.year||filters.country);
   const count=rows.length+(isWorks?' 部作品':page==='authors'?' 位作者':' 场比赛');
   let markup=filtering?`<div class="matchline"><span role="status">找到 ${count}</span>${button('clear','清空筛选','close','plain')}</div>`:'';
-  if(filters.work)markup=`<div class="matchline"><span>单件作品</span><a href="/" class="event-chip">返回作品库</a></div>`;
+  if(filters.work)markup=`<div class="matchline"><span>单件作品</span><a href="${linkFor('works')}" class="event-chip">返回作品库</a></div>`;
   if (rows.length && page==='authors'&&!detail&&filters.sort==='name') {
     markup+=directory(rows);
   } else if (rows.length) {
@@ -1028,7 +1059,7 @@ document.addEventListener('click',e=>{
       if(!target)break;
       for(const item of $$('.alphabet button')) item===control?item.setAttribute('aria-current','true'):item.removeAttribute('aria-current');
       target.scrollIntoView({block:'start'});
-      if(pathsOn&&!detail)history.replaceState(null,'',linkFor(page,id));
+      if(pathsOn&&!detail)history.replaceState(null,'',directoryPath(page,id));
       break;
     }
     case 'clear':route();break;

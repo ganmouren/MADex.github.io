@@ -1,29 +1,42 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+  <base href="./">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="no-referrer">
   <title>关于 · MAD 图鉴</title>
-  <link rel="icon" type="image/svg+xml" href="mark.svg">
-  <link rel="stylesheet" href="style.css?v=ca6a3ecab008">
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css?v=7468a8d6adfd">
+  <script>
+    if (location.protocol==='file:') {
+      document.addEventListener('DOMContentLoaded',()=>{
+        for(const a of document.querySelectorAll('header a')){
+          const section=a.getAttribute('href').slice(2).replace('/','');
+          a.href='./'+(['about','resources'].includes(section)?section+'.html':'index.html#'+(section||'works'));
+        }
+      });
+    } else if(location.pathname.endsWith('.html')) {
+      history.replaceState(null,'','./about/'+location.search+location.hash);
+    }
+  </script>
 </head>
 <body>
   <header class="mast">
     <div class="wrap top">
-      <a href="./index.html" class="brand" aria-label="MAD 图鉴首页">
-        <img src="mark.svg" width="34" height="34" alt="">MAD <span>图鉴</span>
+      <a href="./" class="brand" aria-label="MAD 图鉴首页">
+        <img src="./mark.svg" width="34" height="34" alt="">MAD <span>图鉴</span>
       </a>
       <nav aria-label="图鉴导航">
-        <a href="./index.html">作品</a>
-        <a href="./index.html#authors">作者</a>
-        <a href="./index.html#orgs">组织</a>
-        <a href="./index.html#events">比赛</a>
+        <a href="./">作品</a>
+        <a href="./authors/">作者</a>
+        <a href="./orgs/">组织</a>
+        <a href="./events/">比赛</a>
 
 
-        <a href="./resources.html">友链</a>
-        <a href="./about.html" aria-current="page">关于</a>
+        <a href="./resources/">友链</a>
+        <a href="./about/" aria-current="page">关于</a>
       </nav>
     </div>
   </header>
