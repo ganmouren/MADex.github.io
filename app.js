@@ -46,34 +46,56 @@ function compareAuthors(a,b) {
   const head=letterOrder.indexOf(sortKey(a))-letterOrder.indexOf(sortKey(b));
   return head||zh.compare(a.sortName||a.name,b.sortName||b.name)||zh.compare(a.name,b.name);
 }
-function imageSources(src,format,links=[],roles={}){
+// Source priority is independent of resolution. Never promote a repost just
+// because it has an HD thumbnail. Only use an upload's own verified cover.
+function imageSources(src,format,links=[],roles={},covers={}){
   if(format==='avatar'){
     if(!src)return [];
     if(/\.hdslb\.com\/bfs\/face\//i.test(src))return uniq([src.split('@')[0]+'@192w_192h_1c.webp',src]);
     return [src];
   }
   const youtubeId=x=>String(x).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/)|ytimg\.com\/vi(?:_webp)?\/)([-\w]{11})/i)?.[1];
-  const priority=l=>({'作者投稿':0,'作者长版':0,'社团投稿':1,'主办方发布':3,'转载':4})[roles[l]]??2;
-  const groups=[];
-  const bili=/\.hdslb\.com\/bfs\/(?:archive|storyff|new_dyn|creative)/i.test(src);
-  const nico=src.match(/\.nimg\.jp\/thumbnails\/(\d+)\//i)?.[1];
-  if(src&&!youtubeId(src)){
-    const same=links.filter(l=>bili?/bilibili\.com\/video\//.test(l):nico&&l.match(/(?:sm|nm|so)(\d+)/)?.[1]===nico);
-    const variants=[src];
-    if(bili)variants.unshift(src.split('@')[0]);
-    if(nico&&/\/[\d.]+(?:\.L)?$/.test(src))variants.unshift(src.replace(/\.L$/,'')+'.L');
-    groups.push({rank:same.length?Math.min(...same.map(priority)):2,variants});
+  const directBili=x=>/^https?:\/\/(?:www\.|m\.)?bilibili\.com\/video\//i.test(x);
+  const uploads=links.filter(l=>safe(l));
+  const candidates=[];
+  function add(image,link){
+    const role=roles[link];
+    const own=role==='作者投稿'||role==='作者长版';
+    const custom=directBili(link)||Boolean(youtubeId(link));
+    const rank=own?(custom?0:1):role==='转载'?3:2;
+    const push=(url,quality)=>candidates.push({url,rank,quality});
+    const yt=youtubeId(link)||youtubeId(image);
+    if(yt){
+      const prefix='https://i.ytimg.com/vi/'+yt+'/';
+      push(prefix+'maxresdefault.jpg',1280);
+      push(prefix+'sddefault.jpg',640);
+      push(prefix+'hqdefault.jpg',480);
+    }
+    if(!image)return;
+    if(/\.hdslb\.com\/bfs\//i.test(image))push(image.split('@')[0],1280);
+    if(/\.nimg\.jp\/thumbnails\/\d+\/[\d.]+(?:\.L)?$/.test(image))push(image.replace(/\.L$/,'')+'.L',640);
+    const width=Number(image.match(/@(\d+)w/)?.[1]);
+    push(image,width||(/\.nimg\.jp|\.ytimg\.com/.test(image)?320:800));
   }
-  for(const id of uniq([src,...links].map(youtubeId))){
-    const same=links.filter(l=>youtubeId(l)===id);
-    const variants=['maxresdefault','sddefault','hqdefault'].map(k=>'https://i.ytimg.com/vi/'+id+'/'+k+'.jpg');
-    if(youtubeId(src)===id)variants.push(src);
-    groups.push({rank:same.length?Math.min(...same.map(priority)):2,variants});
+  let assigned=false;
+  for(const link of uploads){
+    const image=covers[link]?safe(covers[link],true):'';
+    if(image&&image===src)assigned=true;
+    if(image||youtubeId(link))add(image,link);
   }
-  return uniq(groups.sort((a,b)=>a.rank-b.rank).flatMap(g=>g.variants));
+  if(src&&!assigned){
+    const id=youtubeId(src),sm=src.match(/\.nimg\.jp\/thumbnails\/(\d+)\//)?.[1];
+    const host=new URL(src,location.href).hostname;
+    const matches=uploads.filter(l=>id?youtubeId(l)===id:sm?l.match(/(?:sm|nm|so)(\d+)/)?.[1]===sm:
+      host.endsWith('.hdslb.com')?directBili(l):new URL(l).hostname===host);
+    // A CDN URL alone cannot distinguish two uploads on the same platform.
+    if(!id||!matches.length)add(src,matches.length===1?matches[0]:'');
+  }
+  return uniq(candidates.sort((a,b)=>a.rank-b.rank||b.quality-a.quality).map(c=>c.url));
 }
-function photo(src,format,links=[],roles={}){
-  const [preferred,...fallback]=imageSources(src,format,links,roles);
+
+function photo(src,format,links=[],roles={},covers={}){
+  const [preferred,...fallback]=imageSources(src,format,links,roles,covers);
   if(!preferred)return '';
   return `<img src="${esc(preferred)}" ${fallback.length?`data-alt-src="${esc(JSON.stringify(fallback))}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="">`;
 }
@@ -97,7 +119,7 @@ const sorted = list => uniq(list).sort(zh.compare);
 // Keep fragments for the local editor and for ZIP previews opened via file://.
 const pathsOn=readOnly&&location.protocol!=='file:';
 const siteRoot=staticSite?new URL('.',document.currentScript.src).pathname:'/';
-const sectionPath=(...parts)=>siteRoot+parts.filter(Boolean).map(s=>encodeURIComponent(s)+'/').join('');
+const sectionPath=(...parts)=>siteRoot+parts.filter(Boolean).map(encodeURIComponent).join('/');
 const linkFor=(section,id='')=>{
   if(!pathsOn)return '#'+section+(id?'/'+encodeURIComponent(id):'');
   return section==='works'?siteRoot:sectionPath(section,id);
@@ -113,6 +135,11 @@ const toEvent=(name,tab='')=>{
   return pathsOn&&slug?sectionPath('events',slug,name.slice(-4),tab):'#event/'+encodeURIComponent(name)+(tab?'/'+tab:'');
 };
 function routeParts(){
+  if(pathsOn&&window.MAD_BOOKMARK){
+    const parts=window.MAD_BOOKMARK.split('/');
+    delete window.MAD_BOOKMARK;
+    return parts;
+  }
   if(!pathsOn||/^#(?:works|authors?|events?|orgs?)(?:\/|$)/.test(location.hash))return location.hash.slice(1).split('/');
   const [kind,id='',extra='',tab='']=location.pathname.slice(siteRoot.length).replace(/(?:^|\/)index\.html$/,'').split('/');
   const search=new URLSearchParams(location.search);
@@ -166,11 +193,11 @@ if(pathsOn) {
     onNavigate();
   });
   window.addEventListener('popstate',onNavigate);
-}else if(staticSite){
+}else{
   // The local files still work when opened without a web server.
   document.querySelectorAll('.top a[data-page]').forEach(a=>a.href='#'+a.dataset.page);
-  for(const key of ['about','resources']){
-    const link=document.querySelector('.top a[href$="/'+key+'/"]');
+  if(staticSite)for(const key of ['about','resources']){
+    const link=document.querySelector('.top a[href$="/'+key+'"]');
     if(link)link.href=new URL(key+'.html',document.currentScript.src).href;
   }
 }
@@ -958,7 +985,7 @@ function card(w,selected,board) {
   if(typeof selected!=='string'&&selected!==false)selected='';
   const {tier,badge}=cardTier(w,selected,board);
   const cover=safe(w.cover,true);
-  const visual=`<span class="missing">${icon('film',30)}</span>${photo(cover,'cover',w.links,w.linkRoles)}`;
+  const visual=`<span class="missing">${icon('film',30)}</span>${photo(cover,'cover',w.links,w.linkRoles,w.coverSources)}`;
   const linkGap=!w.links.some(l=>safe(l))?fillBadge('链接待补','目前仅有比赛展映定位，尚缺独立投稿链接'):'';
   const first=w.links.find(l=>safe(l)&&w.linkRoles?.[l]==='作者投稿')||w.links.find(l=>safe(l)&&w.linkRoles?.[l]!=='转载')||w.links.find(l=>safe(l))||w.screenings?.[selected]||Object.values(w.screenings||{}).find(l=>safe(l));
   const title=(readOnly||w.kind==='team')?`<a class="worktitle" href="${esc(safe(first))}" rel="noopener noreferrer" target="_blank">${esc(w.title)}</a>`:
