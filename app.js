@@ -48,6 +48,13 @@ function compareAuthors(a,b) {
 }
 // Source priority is independent of resolution. Never promote a repost just
 // because it has an HD thumbnail. Only use an upload's own verified cover.
+function sourceRank(link,role){
+  if(role==='作者投稿'||role==='作者长版'){
+    const site=platform(link);
+    return site==='哔哩哔哩'?0:site==='YouTube'?1:2;
+  }
+  return role==='转载'?4:3;
+}
 function imageSources(src,format,links=[],roles={},covers={}){
   if(format==='avatar'){
     if(!src)return [];
@@ -59,10 +66,7 @@ function imageSources(src,format,links=[],roles={},covers={}){
   const uploads=links.filter(l=>safe(l));
   const candidates=[];
   function add(image,link){
-    const role=roles[link];
-    const own=role==='作者投稿'||role==='作者长版';
-    const custom=directBili(link)||Boolean(youtubeId(link));
-    const rank=own?(custom?0:1):role==='转载'?3:2;
+    const rank=Math.max(1,sourceRank(link,roles[link]));
     const push=(url,quality)=>candidates.push({url,rank,quality});
     const yt=youtubeId(link)||youtubeId(image);
     if(yt){
@@ -151,11 +155,12 @@ function routeParts(){
     return ['event',encodeURIComponent(name||'未知赛事'),...(tab?[tab]:[])];
   }
   if(kind==='authors'&&id){
-    const a=authorById.get(decoded);
+    const a=authorById.get(db.authorRedirects?.[decoded]||decoded);
     const requested=extra||search.get('type');
     const category=Object.hasOwn(workTypes,requested)?requested:'';
     if(a||id.length>1)return ['author',a?encodeURIComponent(a.name):id,...(category?[category]:[])];
   }
+  if(kind==='orgs'&&db.orgRedirects?.[decoded])return ['org',db.orgRedirects[decoded]];
   if(kind==='orgs'&&teams.some(o=>o.id===decoded))return ['org',id];
   return [kind||'works',id||search.get('letter')||''];
 }
@@ -220,16 +225,16 @@ function platform(link) {
   const host = new URL(url).hostname.replace(/^www\./,'');
   return domains[Object.keys(domains).find(d=>host===d || host.endsWith('.'+d))] || host;
 }
-function linksHTML(list,roles={}) {
+function linksHTML(list,roles={},titles={}) {
   const counts = new Map();
   return uniq(list).filter(link=>safe(link)).map(link=>{
     const name = platform(link);
     const role=roles[link]||'';
     const duplicate=list.filter(l=>platform(l)===name).length>1;
-    const label=role&&(duplicate||role==='转载'||role==='作者长版'||role==='主办方发布')?name+' · '+role:name;
+    const label=role&&(duplicate||role==='转载'||role==='作者长版'||role==='主办方发布'||role==='合作投稿')?name+' · '+role:name;
     const n=(counts.get(label)||0)+1;
     counts.set(label,n);
-    return `<a class="out" href="${esc(safe(link))}" rel="noopener noreferrer" target="_blank" title="${esc(link)}">${esc(label)}${n>1?' '+n:''}${icon('up',13)}</a>`;
+    return `<a class="out" href="${esc(safe(link))}" rel="noopener noreferrer" target="_blank" title="${esc(titles[link]||link)}">${esc(label)}${n>1?' '+n:''}${icon('up',13)}</a>`;
   }).join('');
 }
 let db={authors:[],works:[]}, authorById, authorByName, eventWorks, authorWorks, creditsByWork, countries;
@@ -374,7 +379,7 @@ function renderOrg(detail) {
   const profile=uniq(org.profiles).map((link,i)=>anchor(link,org.id==='tbmt'?'荆棘鸟_Official':platform(link))).join('');
   const ref=org.id!=='tbmt'&&org.source&&!org.profiles.includes(org.source)?anchor(org.source,org.id==='hakoniwa'?'活动介绍':'组织资料'):'';
   const tabs=[['group','组织作品',worklist],['people','成员',people],['edits','成员作品',catalogue]].filter(t=>t[2].length);
-  main.innerHTML=`<section class="hero detail group-header${banner?' with-banner':''}">${banner?`<img class="org-banner" src="${esc(banner)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<a class="crumb" href="${linkFor('orgs')}">${icon('back',16)}组织</a>
+  main.innerHTML=`<section class="hero detail group-header${banner?' with-banner':''}">${banner?`<img class="org-banner" src="${esc(banner)}" data-backup="${esc(safe(org.fallbackCover,true))}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<a class="crumb" href="${linkFor('orgs')}">${icon('back',16)}组织</a>
     <div class="title">${avatar(org)}<h1>${esc(orgLabel(org))}</h1></div>
     <p>${esc([(org.name!==orgLabel(org)?org.name:''),org.summary].filter(Boolean).join(' · '))}</p>
     <div class="bio">${profile}${ref}</div>${hostedEvents("org",org.id)}</section>
@@ -495,7 +500,7 @@ function editionMatches(edition,words,order){
     const fields=[edition.label,m.day,m.group,m.eventDate,m.round?'第'+m.round+'场':'',m.leftLabel,m.rightLabel];
     for(const player of [...m.left,...m.right])fields.push(player.title,player.author,player.group);
     for(const work of works){
-      fields.push(work.title,work.subtitle);
+      fields.push(work.title,work.subtitle,...Object.values(work.linkTitles||{}));
       for(const person of creditsByWork.get(work.id)||[])fields.push(person.name,...(person.aliases||[]));
     }
     const text=compactContest(fields.join(' '));
@@ -741,7 +746,7 @@ function showTournaments(detail,section){
         if(isRose&&branch!=='all'&&roseBranch(w.results?.[title]||{})!==branch)return false;
         if(isAni&&board!=='all'&&!aniRank(w.results?.[title]||{},board))return false;
         const people=(creditsByWork.get(w.id)||[]).flatMap(a=>[a.name,a.sortName,...(a.aliases||[])]);
-        const text=compactContest([title,w.title,w.subtitle,...(w.credits||[]),...people,workTypes[kindOf(w)],w.mixed?'混合系':'',...resultTerms(w)].join(' '));
+        const text=compactContest([title,w.title,w.subtitle,...Object.values(w.linkTitles||{}),...(w.credits||[]),...people,workTypes[kindOf(w)],w.mixed?'混合系':'',...resultTerms(w)].join(' '));
         return words.every(s=>text.includes(s));
       });
       const position=w=>w.results?.[title]||{};
@@ -862,7 +867,8 @@ function route(reset=true) {
       extras=fieldsForAuthor(subject);
     } else if (page==='authors') counts='';
   }
-  main.innerHTML=`<section class="hero ${detail?'detail':''}">${detail?`<a class="crumb" href="${linkFor(page)}">${icon('back',16)}${titles[page]}</a>`:''}
+  const banner=safe(subject?.cover,true);
+  main.innerHTML=`<section class="hero ${detail?'detail':''}${banner?' with-banner':''}">${banner?`<img class="org-banner" src="${esc(banner)}" alt="" referrerpolicy="no-referrer">`:''}${detail?`<a class="crumb" href="${linkFor(page)}">${icon('back',16)}${titles[page]}</a>`:''}
     <div class="title">${subject?avatar(subject):''}<h1>${esc(heading)}</h1>${ownerBadge(subject)}${authorGap(subject,true)}${subject?button('editAuthor','编辑作者','edit','icon',subject.id):''}</div>${extras}${counts}</section>
     <section id="content" aria-label="${esc(heading)}"></section>`;
   const content=$('#content');
@@ -919,7 +925,7 @@ function workMatches(w) {
   const people=creditsByWork.get(w.id);
   return (!filters.year || yearOf(w)===filters.year) &&
     (!filters.country || people.some(a=>a.country===filters.country)) &&
-    matches(w.title, w.subtitle, kindOf(w)==='still'?'静止画MAD 静止系':workTypes[kindOf(w)],w.mixed?'混合系':'',...resultTerms(w),...(groupedWorks.get(w.id)||[]).flatMap(o=>[o.name,o.abbr,...o.aliases]),dateOf(w),...w.events,...people.flatMap(a=>[a.name,a.sortName,...a.aliases]));
+    matches(w.title, w.subtitle,...Object.values(w.linkTitles||{}), kindOf(w)==='still'?'静止画MAD 静止系':workTypes[kindOf(w)],w.mixed?'混合系':'',...resultTerms(w),...(groupedWorks.get(w.id)||[]).flatMap(o=>[o.name,o.abbr,...o.aliases]),dateOf(w),...w.events,...people.flatMap(a=>[a.name,a.sortName,...a.aliases]));
 }
 function byline(w) {
   const people=creditsByWork.get(w.id);
@@ -987,7 +993,8 @@ function card(w,selected,board) {
   const cover=safe(w.cover,true);
   const visual=`<span class="missing">${icon('film',30)}</span>${photo(cover,'cover',w.links,w.linkRoles,w.coverSources)}`;
   const linkGap=!w.links.some(l=>safe(l))?fillBadge('链接待补','目前仅有比赛展映定位，尚缺独立投稿链接'):'';
-  const first=w.links.find(l=>safe(l)&&w.linkRoles?.[l]==='作者投稿')||w.links.find(l=>safe(l)&&w.linkRoles?.[l]!=='转载')||w.links.find(l=>safe(l))||w.screenings?.[selected]||Object.values(w.screenings||{}).find(l=>safe(l));
+  const uploads=w.links.filter(l=>safe(l)).sort((a,b)=>sourceRank(a,w.linkRoles?.[a])-sourceRank(b,w.linkRoles?.[b]));
+  const first=safe(w.titleSource)||uploads[0]||w.screenings?.[selected]||Object.values(w.screenings||{}).find(l=>safe(l));
   const title=(readOnly||w.kind==='team')?`<a class="worktitle" href="${esc(safe(first))}" rel="noopener noreferrer" target="_blank">${esc(w.title)}</a>`:
     `<button type="button" class="worktitle" data-action="editWork" data-id="${esc(w.id)}" title="${esc(w.title)}">${esc(w.title)}</button>`;
   return `<article class="work${tier}" data-work="${esc(w.id)}" data-type="${kindOf(w)}"><div class="visual">${first?`<a class="cover" href="${esc(safe(first))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(w.title)}">${visual}</a>`:`<div class="cover">${visual}</div>`}
@@ -996,7 +1003,7 @@ function card(w,selected,board) {
     <div class="meta">${title}${w.subtitle&&w.subtitle!==w.title?`<span class="translated-title" lang="zh-CN">${esc(w.subtitle)}</span>`:''}
     <div class="attribution"><div class="byline">${byline(w)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
     ${w.support?.length?`<div class="assists">辅助制作　${w.support.map(esc).join("、")}</div>`:""}
-    ${performance(w,selected,board)}<div class="linkrow">${linksHTML(w.links,w.linkRoles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
+    ${performance(w,selected,board)}<div class="linkrow">${linksHTML(uploads,w.linkRoles,w.linkTitles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
 }
 function fillBadge(text,reason){
   return text?`<span class="fill-badge" title="${esc(reason)}" aria-label="${esc(reason)}">${esc(text)}</span>`:'';
@@ -1110,7 +1117,10 @@ document.addEventListener('keydown',e=>{
 });
 document.addEventListener('error',e=>{
   if(e.target instanceof HTMLImageElement&&e.target.classList.contains('org-banner')){
-    e.target.closest('.group-header')?.classList.remove('with-banner');e.target.remove();return;
+    if(e.target.dataset.backup){
+      e.target.src=e.target.dataset.backup;delete e.target.dataset.backup;return;
+    }
+    e.target.closest('.hero')?.classList.remove('with-banner');e.target.remove();return;
   }
   if(e.target instanceof HTMLImageElement && e.target.closest('.cover,.avatar,.edition-logo')) {
     const button=e.target.closest('.zoom-poster');
