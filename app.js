@@ -1120,7 +1120,8 @@ document.addEventListener('error',e=>{
     if(e.target.dataset.backup){
       e.target.src=e.target.dataset.backup;delete e.target.dataset.backup;return;
     }
-    e.target.closest('.hero')?.classList.remove('with-banner');e.target.remove();return;
+    // Keep the custom header even if the CDN is unavailable.
+    e.target.remove();return;
   }
   if(e.target instanceof HTMLImageElement && e.target.closest('.cover,.avatar,.edition-logo')) {
     const button=e.target.closest('.zoom-poster');
