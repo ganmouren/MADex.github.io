@@ -667,10 +667,6 @@ a.worktitle:hover{color:var(--brand)}
 @media(max-width:980px){.friend-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.friend-grid{grid-template-columns:1fr;gap:9px}.friend{padding:14px 17px}.friends>section{margin-top:22px}.friends h2{font-size:16px}}
 
-.owner-badge{display:inline-flex;vertical-align:middle;border-radius:7px;background:#fff0cb;color:#845300;padding:4px 8px;line-height:1.4;font-size:12px;font-weight:650;letter-spacing:0;white-space:nowrap}
-.entry strong .owner-badge{margin-left:9px;font-size:11px;padding:2px 6px}
-.title:has(.owner-badge){flex-wrap:wrap}
-
 @media(min-width:996px){
   .team-match .work{grid-template-columns:minmax(0,54%) minmax(0,1fr);padding:10px;gap:17px;align-items:start}
   .team-match .meta{align-self:center;gap:12px;padding-right:5px}
@@ -809,3 +805,110 @@ button.zoom-poster{cursor:zoom-in}
 @media(min-width:761px) and (max-width:1019px){.works.list .cover{width:184px}.event-works .work{grid-template-columns:219px minmax(0,1fr)}}
 @media(max-width:760px){.hero.with-banner p,.hero.with-banner .bio{max-width:100%}.hero .org-banner{opacity:.27;mask-image:none}.works.list .cover{width:clamp(114px,33vw,195px)}.author-gaps{max-width:100%}}
 @media(max-width:520px){.gap-column{gap:3px}.gap-column+svg{display:none}}
+
+/* MyGO!!!!! — local profile skin. Keep the official banner intact, with a separate paper mount. */
+.hero.mygo-card{
+  --ink-blue:#083c68;--sky:#38bceb;--paper:#f9fdff;
+  position:relative;isolation:isolate;overflow:hidden;color:var(--paper);
+  background:linear-gradient(110deg,#07385e 0%,#09578b 38%,#1c97c3 70%,#96edfa 130%);
+  box-shadow:0 10px 22px -15px #02618e99,inset 0 1px #b2f5ff69;
+  border-color:#267fac}
+.hero.mygo-card::after,.hero.mygo-card::before{content:none}
+.hero.mygo-card{padding:24px 3.4% 27px;gap:13px;min-height:clamp(255px,23vw,325px)}
+.hero.mygo-card .title{max-width:46%;flex-wrap:wrap;gap:16px}
+.mygo-card .title h1{letter-spacing:.015em;font-weight:850}
+.mygo-card .avatar{outline:1px solid #a3efff;outline-offset:4px;border:2px solid #fff;box-shadow:0 0 0 4px #1582b8,0 4px 16px #0435517d}
+.hero.mygo-card .avatar{width:68px;height:68px;margin:3px 5px 3px 3px}
+.mygo-card .numbers b,.mygo-card .icon{color:white}
+.mygo-card .profile-info,.mygo-card .numbers,.mygo-card small{color:#e4f5ff}
+.mygo-card .crumb,.mygo-card .keylabel{color:#afeaff}
+.mygo-card .out{background:#f5fdff;color:#095280;font-weight:600}
+.mygo-card .out:hover,.mygo-card .icon:hover{background:#b7efff}
+.mygo-card .fill-badge{color:#ffedbd;background:#103959b8;box-shadow:inset 0 0 0 1px #ffde8c80}
+.mygo-card .profile-links{margin-top:2px}
+.mygo-photo{display:block;position:absolute;top:50%;right:3.5%;width:53%;max-width:690px;
+  transform:translateY(-50%) rotate(-3deg);padding:7px;background:#fff;
+  box-shadow:0 10px 23px -7px #04436fa8,0 1px 3px #062b5544;outline-offset:4px}
+.mygo-photo img{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain}
+.mygo-fallback{display:grid;place-items:center;position:absolute;inset:7px;background:#3388bb;color:white;font:italic 800 clamp(22px,4vw,55px) Georgia,serif}
+.mygo-photo:not(:has(img)){aspect-ratio:3/1}
+.mygo-photo:before,.mygo-photo:after{position:absolute;content:"";width:19%;height:clamp(12px,1.5vw,22px);
+  background:repeating-linear-gradient(120deg,#ffffff50 0 2px,transparent 2px 6px),#c4edffb8;z-index:1;pointer-events:none;
+  clip-path:polygon(0 0,100% 0,98% 26%,100% 39%,98% 67%,100% 100%,0 100%,2% 85%,0 60%,2% 47%)}
+.mygo-photo:before{top:-7px;left:6%;transform:rotate(8deg)}
+.mygo-photo:after{bottom:-7px;right:7%;transform:rotate(7deg)}
+.mygo-accent{pointer-events:none;position:absolute;z-index:-1;inset:0;display:flex;gap:4px;justify-content:flex-end;align-items:flex-end;padding-right:7%;padding-bottom:6px;
+  background:radial-gradient(#bce8ff38 .85px,transparent 1px) 0 0/6px 6px,linear-gradient(119deg,transparent 43%,#9adeff42 43.1% 43.3%,transparent 43.4% 44.2%,#9adeff2e 44.3% 49%,transparent 49.1%);
+  mask-image:linear-gradient(90deg,transparent 13%,#0006 36%,black 58%)}
+.mygo-accent i{display:block;background:#77bbdd;width:7px;height:36px;transform:skewX(-13deg);clip-path:polygon(0 0,100% 0,82% 73%,15% 73%,0 0,0 81%,100% 81%,100% 100%,0 100%)}
+.mygo-accent i:nth-child(2){background:#ff8899}
+.mygo-accent i:nth-child(3){background:#77dd77}
+.mygo-accent i:nth-child(4){background:#ffdd88}
+.mygo-accent i:nth-child(5){background:#bb88dd}
+.hero.mygo-card .mygo-accent{justify-content:flex-start;padding:0 0 0 35%;align-items:center;gap:1.2%}
+.hero.mygo-card .mygo-accent i{height:140%;width:3%;opacity:.22;transform:skewX(-22deg) translateY(-13%)}
+@media(prefers-reduced-motion:no-preference){
+  .mygo-photo{transition:transform .38s ease}
+  .mygo-photo:is(:hover,:focus-visible){transform:translateY(-50%) rotate(-1deg) scale(1.025)}
+  .mygo-card .mygo-accent i{animation:mygo-up 4.8s ease-in-out infinite}
+  .mygo-card .mygo-accent i:nth-child(2){animation-delay:.12s}
+  .mygo-card .mygo-accent i:nth-child(3){animation-delay:.24s}
+  .mygo-card .mygo-accent i:nth-child(4){animation-delay:.36s}
+  .mygo-card .mygo-accent i:nth-child(5){animation-delay:.48s}
+}
+@keyframes mygo-up{0%,28%,100%{translate:0 0}14%{translate:0 -6px}}
+@media(max-width:960px){
+ .hero.mygo-card .title{gap:11px;max-width:49%}
+ .hero.mygo-card .avatar{width:52px;height:52px}
+ .mygo-photo{width:48%}
+}
+@media(max-width:720px){
+ .hero.mygo-card{padding:19px 22px 24px;gap:10px}
+ .hero.mygo-card .title{max-width:100%;gap:11px}
+ .hero.mygo-card .title h1{font-size:28px}
+ .hero.mygo-card .avatar{width:46px;height:46px}
+ .hero.mygo-card .mygo-photo,.hero.mygo-card .mygo-photo:hover,.hero.mygo-card .mygo-photo:focus-visible{
+    position:relative;inset:auto;order:4;align-self:center;transform:rotate(-2deg);width:98%;padding:5px;margin:16px 0 10px}
+ .hero.mygo-card .mygo-accent{padding-left:65%;gap:4%}
+ .hero.mygo-card .mygo-accent i{width:8%}
+ .hero.mygo-card .numbers{max-width:100%;display:flex}
+ .hero.mygo-card .profile-links{margin:0}
+}
+@media(max-width:380px){.hero.mygo-card{padding:17px 16px 24px}}
+.hero.mygo-card{
+ background:radial-gradient(ellipse at 91% -42%,#dffeff 0,transparent 55%),
+            linear-gradient(114deg,#062f56 0%,#085487 33%,#1993bd 58%,#80d8e9 100%)}
+.hero.mygo-card .mygo-accent{padding-left:37%;gap:1.1%}
+.hero.mygo-card .mygo-accent i{width:2.2%;opacity:.29}
+.mygo-lines{position:absolute;z-index:-1;pointer-events:none;left:33%;top:50%;transform:translate(-37%,-50%);height:100%;overflow:visible;color:#d0f9ff}
+.mygo-card .out .icon{color:inherit}
+.mygo-card .title h1{position:relative}
+.mygo-card .title h1:after{content:"";position:absolute;inset:auto -2% -6% 0;height:10%;background:#78e8ff;clip-path:polygon(0 86%,26% 24%,63% 6%,98% 18%,100% 42%,62% 46%,31% 73%,16% 74%,4% 100%);transform:rotate(-1deg)}
+.mygo-photo{border-radius:1px}
+.mygo-photo img{background:#3388bb}
+.mygo-photo:before{left:3.6%;transform:rotate(-9deg)}
+.mygo-photo:after{right:4.5%;transform:rotate(-6deg)}
+.mygo-sticker{position:absolute;bottom:-.68em;left:4%;color:#147baf;background:white;font:italic 900 clamp(19px,2.3vw,35px)/1 Georgia,serif;letter-spacing:-.055em;transform:rotate(-4deg);padding:.06em .48em .17em .32em;box-shadow:0 3px 5px #063d6744;border-radius:2px 6px 2px 3px}
+.mygo-sticker:after{content:"";position:absolute;bottom:.06em;left:4%;width:91%;height:.09em;transform:rotate(-1deg);background:linear-gradient(90deg,#77bbdd 20%,#ff8899 20% 40%,#77dd77 40% 60%,#ffdd88 60% 80%,#bb88dd 80%)}
+.mygo-photo:not(:has(img)) .mygo-sticker{display:none}
+@media(min-width:721px) and (max-width:1060px){
+ .hero.mygo-card .title{gap:10px;max-width:48%}
+ .mygo-photo{width:48%}
+ .mygo-lines{left:35%;height:78%}
+ .hero.mygo-card .title h1{font-size:28px}}
+@media(max-width:720px){
+ .mygo-lines{height:67%;left:65%;top:28%}
+ .hero.mygo-card .mygo-accent{padding-left:72%;gap:5%}
+ .hero.mygo-card .mygo-accent i{width:8%}
+ .mygo-sticker{font-size:clamp(15px,4vw,22px)}
+ .mygo-photo:before,.mygo-photo:after{height:12%}}
+.mygo-lines{mask-image:linear-gradient(90deg,transparent 8%,black 36%);overflow:visible}
+.hero.mygo-card .mygo-photo{top:48%}
+.mygo-sticker{font-size:clamp(18px,1.98vw,29px);bottom:-.55em}
+@media(min-width:721px) and (max-width:1060px){.mygo-lines{left:39%;top:42%;height:68%}}
+@media(max-width:720px){.hero.mygo-card .mygo-photo{top:auto}.mygo-lines{left:67%;top:29%;height:59%}}
+@media(prefers-reduced-motion:no-preference){
+ .mygo-lines g:nth-child(2) path{transform-box:fill-box;transform-origin:center;animation:mygo-star 5s ease-in-out infinite}
+ .mygo-lines g:nth-child(2) path:nth-child(2){animation-delay:-3.2s}
+ .mygo-lines g:nth-child(2) path:nth-child(3){animation-delay:-2.6s}}
+@keyframes mygo-star{0%,35%,100%{opacity:.8}16%{opacity:1;transform:rotate(10deg) scale(1.16)}}

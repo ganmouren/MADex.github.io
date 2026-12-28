@@ -304,7 +304,28 @@ function findAuthor(name) {
 }
 const toOrg=id=>pathsOn?linkFor('orgs',id):linkFor('org',id);
 const orgLabel=o=>o.abbr||o.name;
-const ownerBadge=a=>a?.id==='90623254'?'<span class="owner-badge">高贵的站主（</span>':'';
+
+const mygoProfile=a=>a?.id==='90623254';
+function mygoArt(){
+  const accents='<span class="mygo-accent" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>';
+  const header=staticSite?'https://anime.bang-dream.com/mygo/wordpress/wp-content/uploads/2023/05/23114232/anime_MyGO_hedder_0623.jpg':'/preview/mygo-street.jpg';
+  return `${accents}
+    <svg class="mygo-lines" aria-hidden="true" viewBox="0 0 330 300" fill="none">
+      <g stroke="currentColor" stroke-width="1.2" opacity=".43" transform="rotate(-28 150 150)">
+        ${[0,8,16,24,32].map(y=>`<path transform="translate(0 ${y})" d="M-150 100 Q-42 85 85 153 T450 89"/>`).join('')}
+      </g>
+      <g stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+        <path stroke-width="2.5" d="m158 52 8 11 15-5-9 13 9 11-15-4-9 13 1-15-16-4 16-5Z"/>
+        <path stroke-width="2" d="m117 190 3 10 11 1-10 5-1 11-5-10-11 1 10-6Z"/>
+        <path d="m144 224 2 4 5 1-4 2-1 6-2-5-5-1 5-2Z" fill="currentColor"/>
+      </g>
+    </svg>
+    <a class="mygo-photo" href="https://anime.bang-dream.com/mygo/special/present/post-1" target="_blank" rel="noopener noreferrer" aria-label="在动画官网查看 MyGO!!!!! 纪念横幅">
+      <span class="mygo-fallback" aria-hidden="true">MyGO!!!!!</span>
+      <img class="mygo-image" width="1500" height="500" src="${esc(header)}" alt="MyGO!!!!! 五人街头合照" referrerpolicy="no-referrer" fetchpriority="high">
+      <span class="mygo-sticker" aria-hidden="true">MyGO!!!!!</span>
+    </a>`;
+}
 const spelling={emc:'Rishi Zu',savs:'Xidian Shaini Shipin Zu',pldj:'Penglai Dianji',trmad:'Tianran MAD Zu'};
 const orgOrder=o=>({name:orgLabel(o),sortName:spelling[o.id]||orgLabel(o)});
 const orgTag=o=>`<a class="org-pill" href="${esc(toOrg(o.id))}">${esc(orgLabel(o))}${icon('right',12)}</a>`;
@@ -867,9 +888,10 @@ function route(reset=true) {
       extras=fieldsForAuthor(subject);
     } else if (page==='authors') counts='';
   }
-  const banner=safe(subject?.cover,true);
-  main.innerHTML=`<section class="hero ${detail?'detail':''}${banner?' with-banner':''}">${banner?`<img class="org-banner" src="${esc(banner)}" alt="" referrerpolicy="no-referrer">`:''}${detail?`<a class="crumb" href="${linkFor(page)}">${icon('back',16)}${titles[page]}</a>`:''}
-    <div class="title">${subject?avatar(subject):''}<h1>${esc(heading)}</h1>${ownerBadge(subject)}${authorGap(subject,true)}${subject?button('editAuthor','编辑作者','edit','icon',subject.id):''}</div>${extras}${counts}</section>
+  const banner=mygoProfile(subject)?'':safe(subject?.cover,true);
+  const themed=mygoProfile(subject);
+  main.innerHTML=`<section class="hero ${detail?'detail':''}${banner?' with-banner':''}${themed?' mygo-card':''}">${banner?`<img class="org-banner" src="${esc(banner)}" alt="" referrerpolicy="no-referrer">`:''}${themed?mygoArt():''}${detail?`<a class="crumb" href="${linkFor(page)}">${icon('back',16)}${titles[page]}</a>`:''}
+    <div class="title">${subject?avatar(subject):''}<h1>${esc(heading)}</h1>${authorGap(subject,true)}${subject?button('editAuthor','编辑作者','edit','icon',subject.id):''}</div>${extras}${counts}</section>
     <section id="content" aria-label="${esc(heading)}"></section>`;
   const content=$('#content');
   if (page==='authors'&&detail&&!subject) {
@@ -1031,7 +1053,7 @@ function indexCard(row) {
   const a=row.author;
   return `<a class="entry" href="${esc(a?toAuthor(row.name):toEvent(row.name))}">
     ${a?avatar(a):`<span class="avatar">${icon('folder',25)}</span>`}
-    <div><strong>${esc(row.name)}${ownerBadge(a)}</strong><small>${a?orgsFor(a).map(o=>`<span class="member-tile">${esc(orgLabel(o))}</span>`).join(''):''}${esc([a?.country,row.count?row.count+' 部作品':'暂无作品'].filter(Boolean).join(' · '))}</small></div>${authorGap(a)}${icon('right',19)}</a>`;
+    <div><strong>${esc(row.name)}</strong><small>${a?orgsFor(a).map(o=>`<span class="member-tile">${esc(orgLabel(o))}</span>`).join(''):''}${esc([a?.country,row.count?row.count+' 部作品':'暂无作品'].filter(Boolean).join(' · '))}</small></div>${authorGap(a)}${icon('right',19)}</a>`;
 }
 function directory(rows,{label=row=>row.author,render=indexCard,unit='位',className=''}={}) {
   const grouped=new Map();
@@ -1116,6 +1138,12 @@ document.addEventListener('keydown',e=>{
   }
 });
 document.addEventListener('error',e=>{
+  if(e.target instanceof HTMLImageElement && e.target.classList.contains('mygo-image')){
+    const img=e.target;
+    if(staticSite&&img.src.startsWith('https://anime.bang-dream.com/'))img.src=new URL('mygo-street.jpg',document.baseURI).href;
+    else img.remove();
+    return;
+  }
   if(e.target instanceof HTMLImageElement&&e.target.classList.contains('org-banner')){
     if(e.target.dataset.backup){
       e.target.src=e.target.dataset.backup;delete e.target.dataset.backup;return;
