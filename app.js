@@ -53,6 +53,7 @@ function sourceRank(link,role){
     const site=platform(link);
     return site==='哔哩哔哩'?0:site==='YouTube'?1:2;
   }
+  if(role==='原稿暂不可用')return 5;
   return role==='转载'?4:3;
 }
 function imageSources(src,format,links=[],roles={},covers={}){
@@ -1014,12 +1015,13 @@ function performance(w,selected,board){
     const isGold=event.startsWith('黄金祭 '),isMax=event.startsWith('MADMAX ');
     const status=r.status||'';
     const anipafe=db.editions?.[event]?.slug==='anipafe';
+    const windRank=db.editions?.[event]?.slug==='fhhz'||event.startsWith('风华回战 ');
     const current=anipafe&&board&&board!=='all'?aniRank(r,board):0;
     const rankName=aniLists.find(([key])=>key===board)?.[1]||'综合奖';
     const position=current||r.rank;
     const podium=Boolean(podiumNames[Number(position)]);
     const place=esc(rankLabel(position));
-    const ranked=position?(anipafe?esc(current?rankName:'综合奖')+' · ':'')+place:r.rankRange?`第 ${esc(r.rankRange)} 名`:'';
+    const ranked=position?(anipafe||windRank?esc(current?rankName:'综合奖')+' · ':'')+place:r.rankRange?`第 ${esc(r.rankRange)} 名`:'';
     const label=isGold&&r.group?r.group+'组'+(r.result?' · '+r.result:''):r.preStatus||r.result||status;
     const summary=ranked||esc(label);
     const state=current&&board!=='overall'&&r.rank?`<span>综合奖 · ${esc(rankLabel(r.rank))}</span>`:(ranked||isMax)&&status&&!(anipafe&&status==='参赛')?`<span>${esc(status)}</span>`:'';
@@ -1035,7 +1037,7 @@ function performance(w,selected,board){
     const info=[state,pre,score,duel,group,teamRank,day,serial,date,submitted].filter(Boolean).join('');
     const awards=(r.awards||[]).filter(n=>!current||!aniRankTerms[board]?.test(n)).map(n=>`<span class="award-${awardTier(n)}">${esc(n)}</span>`).join('');
     const nominations=(r.nominations||[]).map(esc).join('、');
-    const emphasis=podium?'place-title'+(medalEditions.has(event)?'':' place-'+position):isWin(r.result)?'victory':isGold&&['朝','夕'].includes(r.group)?r.group==='朝'?'morning':'evening':'';
+    const emphasis=podium?'place-title'+(!windRank&&medalEditions.has(event)?'':' place-'+position):isWin(r.result)?'victory':isGold&&['朝','夕'].includes(r.group)?r.group==='朝'?'morning':'evening':'';
     return `<section class="result-record" data-edition="${esc(event)}"${event===windEdition?` data-review="${esc(r.preStatus||'待公布')}"`:''}>
       <div class="result-heading"><a class="event-chip" href="${esc(toEvent(event))}">${esc(event)}</a>${summary?`<strong class="result-position ${emphasis}"${r.rankBasis?` title="按主办方公告列序标注"`:'' }>${summary}</strong>`:''}</div>
       ${info?`<div class="result-status">${info}</div>`:''}
