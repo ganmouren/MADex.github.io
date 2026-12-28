@@ -981,7 +981,17 @@ function workMatches(w) {
     (!filters.country || people.some(a=>a.country===filters.country)) &&
     matches(w.title, w.subtitle,...Object.values(w.linkTitles||{}), kindOf(w)==='still'?'静止画MAD 静止系':workTypes[kindOf(w)],w.mixed?'混合系':'',...resultTerms(w),...(groupedWorks.get(w.id)||[]).flatMap(o=>[o.name,o.abbr,...o.aliases]),dateOf(w),...w.events,...people.flatMap(a=>[a.name,a.sortName,...a.aliases]));
 }
-function byline(w) {
+function byline(w,selected) {
+  if(w.parts?.length){
+    const parts=w.parts.map(p=>{
+      const author=findAuthor(p.name);
+      const name=author?`<a class="credit" href="${esc(toAuthor(author.name))}">${esc(p.name)}</a>`:esc(p.name);
+      return `<span><b>P${esc(p.part)}</b> ${name}${p.lead?' <small>主催</small>':''}</span>`;
+    });
+    const lines=`<span class="part-credits">${parts.join('')}</span>`;
+    if(selected)return lines;
+    return `<details class="credits"><summary>${parts[0]} · 共 ${parts.length} 段 ${icon('arrow',14)}</summary>${lines}</details>`;
+  }
   const people=creditsByWork.get(w.id);
   const html=people.map(a=>a.id?`<a class="credit" href="${esc(toAuthor(a.name))}">${esc(a.name)}</a>`:`<span class="credit">${esc(a.name)}</span>`);
   if(html.length<=3 && people.map(a=>a.name).join('、').length<=30 || html.length===1) return html.join('、');
@@ -1055,7 +1065,7 @@ function card(w,selected,board) {
     ${badge}<span class="work-kind">${typeLabel(w)}${kindOf(w)==='collab'&&typeLabel(w)!=='合作'?' · 合作':''}</span>
     ${w.kind==='team'?'':button('editWork','编辑作品','edit','icon float',w.id)}</div>
     <div class="meta">${title}${w.subtitle&&w.subtitle!==w.title?`<span class="translated-title" lang="zh-CN">${esc(w.subtitle)}</span>`:''}
-    <div class="attribution"><div class="byline">${byline(w)}${windTags(w,selected)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
+    <div class="attribution"><div class="byline">${byline(w,selected)}${windTags(w,selected)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
     ${w.support?.length?`<div class="assists">辅助制作　${w.support.map(esc).join("、")}</div>`:""}
     ${performance(w,selected,board)}<div class="linkrow">${linksHTML(uploads,w.linkRoles,w.linkTitles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
 }

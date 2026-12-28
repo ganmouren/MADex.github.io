@@ -926,3 +926,10 @@ button.zoom-poster{cursor:zoom-in}
 .submitted-list{margin-top:25px}
 .submitted-list h2{font-size:18px;margin:0 0 14px}
 @media(max-width:600px){.hero.detail .numbers{flex-wrap:wrap;row-gap:7px}.wind-summary{display:block}}
+
+.part-credits{display:flex;flex-wrap:wrap;gap:6px 14px;line-height:1.65}
+.part-credits>span{max-width:100%;overflow-wrap:anywhere}
+.part-credits b{font-size:11px;font-weight:600;color:#657591}
+.part-credits>span small{display:inline-block;margin:0 0 0 2px;font-size:11px;color:#315f81;background:#e3f3ff;border-radius:4px;padding:1px 4px}
+.credits[open] .part-credits{margin-top:7px}
+.event-works .attribution:has(.part-credits){align-items:flex-start;flex-direction:column;gap:8px}
