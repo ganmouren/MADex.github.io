@@ -1137,3 +1137,7 @@ body:has(dialog[open],.art-hover) .anon-dock{visibility:hidden}
 .result-status .did-not-qualify,.medals span.did-not-qualify{color:#924540;font-weight:650}
 .medals span.qualified{background:#def4eb}
 .medals span.did-not-qualify{background:#f8e9e8}
+.round-replay{display:inline-flex;align-items:center;gap:5px;margin-left:auto;padding:6px 10px;border-radius:8px;color:#324fc4;background:#eff4ff;font-size:13px;font-weight:600}
+.round-replay:hover,.round-replay:focus-visible{background:#dfe9ff;text-decoration:underline}
+.extra-screenings{margin:18px 0 24px}
+@media(max-width:380px){.round-replay{font-size:12px;padding:5px 7px}}

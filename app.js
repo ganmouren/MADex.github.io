@@ -578,14 +578,8 @@ function inCategory(w,category){
 }
 function categoryTabs(works) {
   if(page!=='works'&&!subject)return '';
-  if(subject&&!works.length&&windGaps(subject).length)return '';
-  const entries=subject?[['amv','AMV'],['still','静止画MAD'],['collab','参与合作']]:[['','全部'],...Object.entries(workTypes)];
-  if(subject&&(windGaps(subject).length||works.some(w=>kindOf(w)==='unknown')))entries.unshift(['','全部']);
+  const entries=[['','全部'],...(subject?[['amv','AMV'],['still','静止画MAD'],['collab','参与合作']]:Object.entries(workTypes))];
   const totals=Object.fromEntries(Object.keys(workTypes).map(k=>[k,works.filter(w=>inCategory(w,k)).length]));
-  if(subject&&filters.category===undefined) {
-    const preferred=['still','amv','collab'].find(k=>totals[k])||'still';
-    filters.category=entries[0][0]===''?'':preferred;
-  }
   return `<div class="org-tabs author-types work-types${subject?' personal-tabs':''}" role="group" aria-label="作品类型">${entries.map(([value,label])=>{
      const count=value?totals[value]:works.length+(subject?windGaps(subject).length:0);
      return `<button type="button" data-category="${value}" aria-pressed="${(filters.category||'')===value}">${label}<b>${count}</b></button>`;
@@ -757,6 +751,8 @@ function voteSummary(m,key){
 function matchCard(edition,m){
   const team=!!(m.leftLabel||m.rightLabel);
   const extent=Math.max(m.left.length,m.right.length);
+  const chapter=safe(m.chapterURL);
+  const jump=chapter?`<a class="round-replay" target="_blank" rel="noopener noreferrer" href="${esc(chapter)}" aria-label="回看${esc(m.day)}">回看本组 ${icon('up',13)}</a>`:'';
   const date=m.eventDate?`<time datetime="${esc(m.eventDate)}">${contestDate(m.eventDate)}</time>`:'';
   const round=m.round?`<span>第 ${esc(m.round)} 场</span>`:'';
   const status=edition.label.startsWith('MADMAX')?m.status?.replaceAll('未交稿','未提出'):m.status;
@@ -776,7 +772,7 @@ function matchCard(edition,m){
       ${players.map(x=>matchSlot(x,edition,m)).join('')}</div>`;
   };
   return `<section class="match-round ${team?'team-match':'solo-match'}" aria-label="${esc(edition.label+' '+m.day)}">
-    <header class="round-heading"><h2>${esc(m.day)}</h2>${round}${group}${m.voteSources?'<span>B 站与 X 按组计票</span>':team?'<span>按组计票</span>':''}${date}</header>
+    <header class="round-heading"><h2>${esc(m.day)}</h2>${round}${group}${m.voteSources?'<span>B 站与 X 按组计票</span>':team?'<span>按组计票</span>':''}${date}${jump}</header>
     <div class="match-sides">${side('left')}<span class="versus">VS</span>${side('right')}</div>
   </section>`;
 }
@@ -1028,7 +1024,7 @@ function showTournaments(detail,section){
     const term=compactContest(q?.value);
     const words=norm(q?.value).split(' ').map(compactContest).filter(Boolean);
     const order=sort?.value||'order';
-    let markup='',count=0;
+    let markup='',count=0,matchCount='';
     if(!detail){
       const rows=[...groups.values()].filter(g=>years(g).some(y=>matchesYear(g,y,words)));
       const latest=g=>years(g)[0]+'-'+(infoFor(g).start||'');
@@ -1042,6 +1038,22 @@ function showTournaments(detail,section){
       const matches=editionMatches(edition,words,order);
       count=matches.length;
       markup=`<div class="match-list">${matches.join('')}</div>`;
+      if(ed.slug==='hongbai-mad'){
+        const paired=new Set(ed.matches.flatMap(m=>matchWorks(edition,m).map(w=>w.id)));
+        const extra=[...edition.works.values()].filter(w=>{
+          if(paired.has(w.id))return false;
+          const people=(creditsByWork.get(w.id)||[]).flatMap(a=>[a.name,...(a.aliases||[])]);
+          const text=compactContest([w.title,w.subtitle,...(w.credits||[]),...people,...resultTerms(w),...Object.values(w.linkTitles||{})].join(' '));
+          return words.every(word=>text.includes(word));
+        });
+        const opening=extra.filter(w=>w.results?.[title]?.section==='开场合作');
+        const rest=extra.filter(w=>!opening.includes(w));
+        const extraSection=(name,items)=>items.length?`<section class="track-section extra-screenings"><h2>${name}<small>${items.length} 部</small></h2><div class="works event-works">${items.map(w=>card(w,title)).join('')}</div></section>`:'';
+        const prelude=extraSection('开场合作',opening);
+        markup=(order==='reverse'?'':prelude)+markup+(order==='reverse'?prelude:'')+extraSection('其他参赛作品',rest);
+        if(extra.length)matchCount=[count?count+' 组对阵':'',extra.length+' 部其他作品'].filter(Boolean).join('、');
+        count+=extra.length;
+      }
     }else{
       const pending=(ed.pending||[]).map(r=>({placeholder:true,...r,events:[title],results:{[title]:r.result||{}},authors:[],tags:[],kind:'unknown'}));
       const rows=[...edition.works.values(),...pending].filter(w=>{
@@ -1074,9 +1086,15 @@ function showTournaments(detail,section){
         const items=rows.filter(w=>trackOf(position(w))===id);
         return items.length?`<section class="track-section" data-track-list="${id}"><h2>${name}<small>${items.length} 部</small></h2>${sections(items)}</section>`:'';
       }).join(''):sections(rows);
+      if(ed.slug==='hongbai-mad'&&rankedEntries.some(r=>r.group==='表演组')){
+        markup=['参赛组','表演组'].map(name=>{
+          const items=rows.filter(w=>(position(w).group==='表演组')===(name==='表演组'));
+          return items.length?`<section class="track-section"><h2>${name}<small>${items.length} 部</small></h2>${cards(items)}</section>`:'';
+        }).join('');
+      }
     }
     if(!count)markup=term?empty('没有匹配的记录','换个关键词试试。'):ed?.slug==='tos'?empty('本届作品暂未整理','') : empty('暂无收录作品','');
-    results.innerHTML=(term?`<div class="matchline"><span role="status">找到 ${count} ${!detail?'项赛事':mode==='matches'?'组对阵':'部作品'}</span><button class="plain" type="button" id="tour-reset">${icon('close',14)}清空搜索</button></div>`:'')+markup;
+    results.innerHTML=(term?`<div class="matchline"><span role="status">找到 ${matchCount||(count+' '+(!detail?'项赛事':mode==='matches'?'组对阵':'部作品'))}</span><button class="plain" type="button" id="tour-reset">${icon('close',14)}清空搜索</button></div>`:'')+markup;
     if(term)$('#tour-reset').onclick=()=>{q.value='';render();q.focus();};
   }
   if(q)q.oninput=render;
@@ -1537,6 +1555,7 @@ function renderResults() {
     if(rows.length>limit) markup+=`<div class="more">${button('more',`查看更多（还有 ${rows.length-limit} 项）`,'arrow')}</div>`;
   }
   else if(filtering) markup+=empty('没有匹配的记录','换个关键词或调整筛选条件试试。');
+  else if(subject&&!filters.category) markup+=empty('暂未收录作品','这位作者的作品还在整理中。');
   else if(subject) markup+=empty('暂未收录'+(filters.category==='collab'?'合作':workTypes[filters.category])+'作品','可以切换到其他类型查看。');
   else if(readOnly) markup+=empty('暂无记录','可在顶部切换其他栏目。');
   else if(page==='authors'&&!detail) markup+=empty('收录第一位作者','录入主显示名，也可以补充其他平台的别名。',button('addAuthor','添加作者','plus','primary'));
