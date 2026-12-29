@@ -68,8 +68,19 @@ if(parent!==window){
  // centre. Feed the widget's focus controller the bounded eye-relative vector.
  function attached(view){
    if(!view?.internalModel?.focusController?.focus)return;
-   const controller=view.internalModel.focusController;
+   const model=view.internalModel;
+   const controller=model.focusController;
    focus=({x,y})=>controller.focus(x,-y);
+   // This outfit's idle preset puts the screen-left sleeve in front of the
+   // jacket. Use the same rear draw layer as the other sleeve. Cubism
+   // restores the preset on update, so apply only this display switch last.
+   const core=model.coreModel;
+   if(typeof core?.getParamIndex==='function'&&typeof core.setParamFloat==='function'&&typeof model.on==='function'){
+     const layer=core.getParamIndex('PARAM_ARM_R_CHANGE');
+     if(Number.isInteger(layer)&&layer>=0){
+       model.on('beforeModelUpdate',()=>core.setParamFloat(layer,1));
+     }
+   }
    // A fully clipped cross-origin frame can have its animation frames suspended.
    // Notify the parent on attachment so that it can expose the renderer's first frame.
    setTimeout(ready,0);
