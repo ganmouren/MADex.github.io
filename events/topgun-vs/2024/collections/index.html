@@ -24,15 +24,45 @@
   const url=root+path+location.search+hash;
   if(url!==location.pathname+location.search+location.hash)history.replaceState(null,'',url);
 })();
+// Start only this profile's external viewer while the catalogue is loading.
+// The frame stays isolated. The site never needs to give it microphone or camera access.
+window.madexStage=()=>{
+  let dock=document.querySelector('.anon-dock');
+  if(dock)return dock;
+  dock=document.querySelector('.anon-parked');
+  if(dock){clearTimeout(dock.expiry);dock.className='anon-dock';return dock}
+  dock=document.createElement('aside');
+  dock.className='anon-dock';
+  dock.setAttribute('aria-label','千早爱音 · Live2D');
+  const stage=document.createElement('iframe');
+  stage.title='千早爱音 · 醒来时的哈欠时光';
+  stage.setAttribute('sandbox','allow-scripts');
+  stage.setAttribute('allow',"camera 'none'; microphone 'none'; autoplay 'none'; geolocation 'none'");
+  stage.referrerPolicy='no-referrer';stage.tabIndex=-1;
+  stage.src=new URL('anon-viewer.html?v=29.5',document.querySelector('base')?.href||location.origin+'/').href;
+  dock.appendChild(stage);document.body.appendChild(dock);
+  return dock;
+};
+if(/^https?:$/.test(location.protocol)&&/\/authors\/90623254(?:\/|$)/.test(location.pathname)){
+  const startFrame=()=>{
+    if(!document.body)return false;
+    if(/\/authors\/90623254(?:\/|$)/.test(location.pathname))window.madexStage();
+    return true;
+  };
+  if(!startFrame()){
+    const observer=new MutationObserver(()=>{if(startFrame())observer.disconnect()});
+    observer.observe(document.documentElement,{childList:true});
+  }
+}
 </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="no-referrer">
   <title>MAD 图鉴</title>
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
-  <link rel="stylesheet" href="./style.css?v=3cf058b15ff4">
-  <script src="./catalog.js?v=3cf058b15ff4" defer></script>
-  <script src="./app.js?v=3cf058b15ff4" defer></script>
+  <link rel="stylesheet" href="./style.css?v=e06a65713a84">
+  <script src="./catalog.js?v=e06a65713a84" defer></script>
+  <script src="./app.js?v=e06a65713a84" defer></script>
 </head>
 <body>
   <header class="mast">

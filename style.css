@@ -923,8 +923,6 @@ button.zoom-poster{cursor:zoom-in}
 .wind-orgs .org-pill{font-size:11px;padding:2px 6px}
 .wind-orgs .org-pill svg{width:10px;height:10px}
 .wind-summary{font-size:13px;color:#41547c}
-.submitted-list{margin-top:25px}
-.submitted-list h2{font-size:18px;margin:0 0 14px}
 @media(max-width:600px){.hero.detail .numbers{flex-wrap:wrap;row-gap:7px}.wind-summary{display:block}}
 
 .part-credits{display:flex;flex-wrap:wrap;gap:6px 14px;line-height:1.65}
@@ -1087,3 +1085,55 @@ body:has(.judge-dialog[open]){overflow:hidden}
 .search-recent [data-clear]{font-size:12px;padding:6px;color:#325aaa}
 .search-recent svg{flex-shrink:0;color:#889ab4}
 .search-recent button:hover,.search-recent button:hover svg{color:#1744a1}
+.org-entry .org-location{display:inline-block;vertical-align:middle;padding:2px 7px;margin:1px 0 3px 7px;font:500 11px/1.5 "Microsoft YaHei",sans-serif;color:#42608d;background:#eef3fc;border-radius:6px;white-space:nowrap}
+.org-entry>div>strong:has(+.org-location){display:inline;vertical-align:middle;overflow-wrap:anywhere}
+.match-round[aria-label^="红白 MAD 合战"] .match-side.left .match-track{background:#fef0f3;color:#b42451;border-color:#f8cad6}
+.match-round[aria-label^="红白 MAD 合战"] .match-side.right .match-track{background:#fff;color:#283d58;border:1px solid #d5dfef}
+.match-round[aria-label^="红白 MAD 合战"] .versus{color:#c93462}
+.about strong{font-weight:690;color:#233450}
+.about-body .rights-note{margin-top:6px;padding:12px 16px;background:#f1f6ff;border-left:3px solid #7096de;border-radius:3px 9px 9px 3px;line-height:1.85}
+.rights-note strong,.about-body .out{font-weight:720}
+.rights-note a{color:#2453aa;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;font-weight:inherit}
+.about-body section[id]{scroll-margin-top:86px}
+.about-body strong a:focus-visible{outline-offset:4px}
+.about-body small strong{color:#485977;font-weight:650}
+/* The original stage print stays whole. */
+@media(prefers-reduced-motion:no-preference){
+ .mygo-pass .ticket-orbit g ellipse:nth-child(2){animation:ticket-track 24s linear infinite}
+ .mygo-pass .ticket-orbit>path:nth-child(4),.mygo-pass .ticket-orbit>path:nth-child(5){transform-box:fill-box;transform-origin:center;animation:ticket-star 6.5s ease-in-out infinite}
+ .mygo-pass .ticket-orbit>path:nth-child(5){animation-delay:-2.3s;animation-duration:7.4s}
+ .mygo-pass .ticket-bars i{transform-origin:center bottom;animation:ticket-note 5.4s ease-in-out infinite}
+ .mygo-pass .ticket-bars i:nth-child(2){animation-delay:.14s}
+ .mygo-pass .ticket-bars i:nth-child(3){animation-delay:.28s}
+ .mygo-pass .ticket-bars i:nth-child(4){animation-delay:.42s}
+ .mygo-pass .ticket-bars i:nth-child(5){animation-delay:.56s}
+ @keyframes ticket-track{to{stroke-dashoffset:-144}}
+ @keyframes ticket-note{0%,20%,100%{transform:none}9%{transform:translateY(-2px) scaleY(1.42)}}
+ @keyframes ticket-star{0%,100%{opacity:.77;transform:scale(.88) rotate(-4deg)}45%{opacity:1;transform:scale(1.05) rotate(4deg)}}
+}
+/* The character widget lives only on the owner's profile. */
+.anon-dock{position:fixed;right:0;bottom:0;z-index:7;pointer-events:none;width:min(23vw,43vh,368px);height:min(34.5vw,64.5vh,552px)}
+.anon-dock iframe{border:0;width:100%;height:100%;display:block;pointer-events:none;color-scheme:light}
+.anon-dock button{position:absolute;right:7px;top:5px;width:25px;height:25px;min-height:0;min-width:0;display:grid;place-items:center;background:#ffffffea;color:#536990;box-shadow:0 1px 5px #15304d25;border:1px solid #c5d9f0;border-radius:50%;padding:4px;pointer-events:auto;cursor:pointer;opacity:.72}
+.anon-dock button:is(:focus-visible,:hover){opacity:1}
+body:has(dialog[open],.art-hover) .anon-dock{visibility:hidden}
+@media (max-width:700px){body:has(input:focus,select:focus,textarea:focus) .anon-dock{visibility:hidden}}
+@media(max-width:700px){.anon-dock{width:min(37vw,25vh);height:min(55.5vw,37.5vh);bottom:env(safe-area-inset-bottom)}.anon-dock button{right:1px;top:0;padding:3px}}
+@media(prefers-reduced-motion:reduce){.anon-dock{transition:none}}
+.anon-parked{display:none!important}
+.anon-dock:not(.is-present){clip-path:inset(0 0 calc(100% - 2px))}
+@keyframes dock-arrival{
+  0%{transform:translateY(103%)}
+  72%{transform:translateY(-2.8%)}
+  90%{transform:translateY(.5%)}
+  100%{transform:translateY(0)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .anon-dock.is-present{animation:dock-arrival .47s cubic-bezier(.22,.72,.37,1) both}
+}
+.result-heading .result-position.qualified{background:#def4eb;color:#14664f}
+.result-heading .result-position.did-not-qualify{background:#f8e9e8;color:#924540}
+.result-status .qualified,.medals span.qualified{color:#14664f;font-weight:650}
+.result-status .did-not-qualify,.medals span.did-not-qualify{color:#924540;font-weight:650}
+.medals span.qualified{background:#def4eb}
+.medals span.did-not-qualify{background:#f8e9e8}
