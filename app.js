@@ -371,6 +371,7 @@ function recentSearches(){
 }
 recentSearches();
 function secondaryTitles(w){
+  if(w.events?.some(e=>/^MADMAX \d{4}$/.test(e)))return w.subtitle?[w.subtitle]:[];
   const normalize=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
   const seen=new Set([normalize(w.title),'']);
   const reposts=(w.links||[]).filter(l=>w.linkRoles?.[l]==='转载'&&/(?:^|\.)bilibili\.com$/i.test(safe(l)?new URL(l).hostname:'')).map(l=>w.linkTitles?.[l]);
@@ -423,6 +424,7 @@ function coHostedView(input){
   return {...input,works,editions};
 }
 function indexLibrary(data) {
+  authorRows=null;
   data=coHostedView(data);
   if (!Array.isArray(data?.authors) || !Array.isArray(data?.works)) throw new Error('作品库格式有误');
   series=data.works.filter(w=>w.kind==='team');
@@ -493,7 +495,7 @@ const toOrg=id=>pathsOn?linkFor('orgs',id):linkFor('org',id);
 const orgLabel=o=>o.abbr||o.name;
 
 const profileArt={
-  '90623254':staticSite?'https://anime.bang-dream.com/mygo/wordpress/wp-content/uploads/2023/05/23114232/anime_MyGO_hedder_0623.jpg':'/preview/mygo-street.jpg'
+  '90623254':'https://anime.bang-dream.com/mygo/wordpress/wp-content/uploads/2023/05/23114232/anime_MyGO_hedder_0623.jpg'
 };
 const stockCovers=new Set([
  'cb1c3ef50e22b6096fde67febe863494caefebad','cd52d4ac1d336c940cc4958120170f7928d9e606',
@@ -512,7 +514,7 @@ function profileBanner(entry){
   if(!entry)return '';
   const banner=profileArt[entry.id]||originalBanner(entry.cover)||originalBanner(entry.fallbackCover);
   if(!banner)return blankBanner();
-  const other=profileArt[entry.id]&&staticSite?new URL('mygo-street.jpg',document.baseURI).href:originalBanner(entry.fallbackCover);
+  const other=originalBanner(entry.fallbackCover);
   if(entry.id==='90623254')return `<div class="org-banner mygo-pass" aria-hidden="true">
     <div class="ticket-art">
       <svg class="ticket-orbit" viewBox="0 0 460 265" preserveAspectRatio="xMinYMid slice" fill="none">
@@ -526,7 +528,7 @@ function profileBanner(entry){
       <span class="ticket-type">MyGO<span>!!!!!</span></span>
       <span class="ticket-bars"><i></i><i></i><i></i><i></i><i></i></span>
     </div>
-    <div class="band-print"><img class="band-photo" src="${esc(banner)}" data-backup="${esc(other!==banner?other:'')}" alt="" referrerpolicy="no-referrer" fetchpriority="high"></div>
+    <div class="band-print"><img class="band-photo" src="${esc(banner)}" alt="" referrerpolicy="no-referrer" fetchpriority="high"></div>
   </div>`;
   const rest=uniq([other,...(entry.coverAlternates||[]).map(originalBanner)]).filter(x=>x&&x!==banner);
   return `<img class="org-banner" src="${esc(banner)}" data-backup="${esc(rest[0]||'')}" data-more-art="${esc(JSON.stringify(rest.slice(1)))}" alt="" referrerpolicy="no-referrer" fetchpriority="high">`;
@@ -1226,6 +1228,7 @@ function showAnon(visible){
   stage.addEventListener('load',check,{signal});check();
 }
 function route(reset=true) {
+  releaseDirectory();
   const [raw,...parts]=routeParts();
   const eventTab=raw==='event'&&parts.length>1&&['announcements','collections'].includes(parts.at(-1))?parts.pop():'works';
   if(raw==='author'&&parts.length>1&&parts.at(-1)==='pv'){
@@ -1403,7 +1406,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button[data-pre-number]');
   if(b)showReview(b.dataset.preEvent,b.dataset.preNumber);
 });
-function performance(w,selected,board){
+function resultMeta(w,selected,board){
   if(selected===false)return '';
   const events=typeof selected==='string'&&selected?w.events.filter(n=>n===selected):w.events;
   if(!events.length)return '';
@@ -1456,7 +1459,7 @@ function missingCard(w,title,board){
   return `<article class="work no-upload${tier}"><div class="visual"><div class="cover vacant-cover" aria-label="暂无公开链接">${icon('film',23)}<span>暂无公开链接</span></div></div>
     <div class="meta"><span class="worktitle">${esc(w.title||'作品名待核实')}</span>
     <div class="attribution"><div class="byline">${people}${windTags(w,title)}</div></div>
-    ${performance(w,title,board)}${w.note&&!/^(链接待补|暂无公开链接|暂未收录)$/.test(w.note)?`<div class="no-source-note">${esc(w.note)}</div>`:''}</div></article>`;
+    ${resultMeta(w,title,board)}${w.note&&!/^(链接待补|暂无公开链接|暂未收录)$/.test(w.note)?`<div class="no-source-note">${esc(w.note)}</div>`:''}</div></article>`;
 }
 function card(w,selected,board) {
   if(typeof board!=='string')board='';
@@ -1475,7 +1478,7 @@ function card(w,selected,board) {
     <div class="meta">${title}${secondaryTitles(w).map(t=>`<span class="translated-title">${esc(t)}</span>`).join('')}
     <div class="attribution"><div class="byline">${byline(w,selected)}${windTags(w,selected)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
     ${w.support?.length?`<div class="assists">辅助制作　${w.support.map(esc).join("、")}</div>`:""}
-    ${performance(w,selected,board)}<div class="linkrow">${linksHTML(uploads,w.linkRoles,w.linkTitles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
+    ${resultMeta(w,selected,board)}<div class="linkrow">${linksHTML(uploads,w.linkRoles,w.linkTitles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
 }
 function fillBadge(text,reason){
   return text?`<span class="fill-badge" title="${esc(reason)}" aria-label="${esc(reason)}">${esc(text)}</span>`:'';
@@ -1506,19 +1509,101 @@ function indexCard(row) {
     ${a?avatar(a):`<span class="avatar">${icon('folder',25)}</span>`}
     <div><strong>${esc(row.name)}</strong><small>${a?orgsFor(a).map(o=>`<span class="member-tile">${esc(orgLabel(o))}</span>`).join(''):''}${esc([a?.country,row.count?row.count+' 部作品':a&&windGaps(a).length?windGaps(a).length+' 份交稿':'暂无作品'].filter(Boolean).join(' · '))}</small></div>${authorGap(a)}${icon('right',19)}</a>`;
 }
-function directory(rows,{label=row=>row.author,render=indexCard,unit='位',className=''}={}) {
+let authorRows,activeDirectory=null;
+function matchingAuthors(){
+  // One searchable, sorted index per catalogue. Search never depends on mounted cards.
+  if(!authorRows){
+    authorRows=db.authors.map(author=>{
+      const memberships=orgsFor(author).flatMap(o=>[o.abbr,o.name,...o.aliases]);
+      const text=norm([author.name,author.sortName,...author.aliases,...memberships].join(' '));
+      return {author,name:author.name,count:authorWorks.get(author.id).length,text,
+        compact:text.replace(/[-_‐‑–—·]/g,''),letter:sortKey(author)};
+    }).sort((a,b)=>letterOrder.indexOf(a.letter)-letterOrder.indexOf(b.letter)||
+      zh.compare(a.author.sortName||a.name,b.author.sortName||b.name)||zh.compare(a.name,b.name));
+  }
+  const terms=norm(filters.q).split(' ').filter(Boolean).map(s=>[s,s.replace(/[-_‐‑–—·]/g,'')]);
+  let rows=terms.length||filters.country?authorRows.filter(r=>
+    (!filters.country||r.author.country===filters.country)&&terms.every(([key,alt])=>
+      r.text.includes(key)||(alt&&r.compact.includes(alt)))):authorRows;
+  return filters.sort==='count'?rows.slice().sort((a,b)=>b.count-a.count):rows;
+}
+function releaseDirectory(){
+  activeDirectory?.stop();
+  activeDirectory=null;
+}
+function authorBlocks(){
+  // A block spans complete rows in all three grid layouts.
+  const chunks=[],size=24;
+  let observer=null;
+  function group(arr){
+    const html=[];
+    for(let i=0;i<arr.length;i+=size){
+      const rows=arr.slice(i,i+size),n=rows.length,key=chunks.length;
+      chunks.push(rows);
+      const heights='--rows3:'+Math.ceil(n/3)+';--rows2:'+Math.ceil(n/2)+';--rows1:'+n;
+      html.push('<div class="entries author-block" data-block="'+key+'" style="'+heights+'">'+(key===0?rows.map(indexCard).join(''):'')+'</div>');
+    }
+    return '<div class="author-blocks">'+html.join('')+'</div>';
+  }
+  function mount(node){
+    if(node&&!node.firstElementChild&&node.isConnected){
+      node.innerHTML=chunks[Number(node.dataset.block)].map(indexCard).join('');
+    }
+  }
+  function start(list){
+    const blocks=$$('.author-block',list);
+    if(!('IntersectionObserver' in window)){blocks.forEach(mount);return}
+    observer=new IntersectionObserver(entries=>{
+      if(!observer)return;
+      for(const {target,isIntersecting,boundingClientRect:rect} of entries){
+        if(isIntersecting)mount(target);
+        else if(target.firstElementChild&&!target.contains(document.activeElement)){
+          if(rect.height)target.style.setProperty('--last-height',rect.height+'px');
+          target.replaceChildren();
+        }
+      }
+    },{rootMargin:'760px 0px'});
+    blocks.forEach(b=>observer.observe(b));
+    // Keep adjacent blocks reachable with Tab even across a section boundary.
+    list.onfocusin=e=>{
+      const node=e.target.closest('.author-block');
+      if(!node)return;
+      const i=Number(node.dataset.block);
+      mount(blocks[i-1]);mount(blocks[i+1]);
+    };
+    list.onfocusout=e=>{
+      const b=e.target.closest('.author-block');
+      if(b&&observer){observer.unobserve(b);observer.observe(b)}
+    };
+    // Only viewport width changes invalidate previously measured heights.
+    let width=list.clientWidth;
+    const resetWidth=()=>{
+      if(width===list.clientWidth)return;
+      width=list.clientWidth;
+      blocks.forEach(b=>b.style.removeProperty('--last-height'));
+    };
+    window.addEventListener('resize',resetWidth,{passive:true});
+    cleanup=()=>{list.onfocusin=list.onfocusout=null;window.removeEventListener('resize',resetWidth)};
+  }
+  let cleanup=()=>{};
+  return {group,start,reveal:target=>mount(target.querySelector('.author-block')),stop(){
+    observer?.disconnect();observer=null;cleanup();
+  }};
+}
+function directory(rows,{label=row=>row.author,render=indexCard,unit='位',className='',blocks=null}={}) {
   const grouped=new Map();
   for (const row of rows) {
-    const letter=sortKey(label(row));
+    const letter=row.letter||sortKey(label(row));
     if (!grouped.has(letter)) grouped.set(letter,[]);
     grouped.get(letter).push(row);
   }
   const links=Array.from(letterOrder,letter=>grouped.has(letter)?
     `<button type="button" data-action="letter" data-id="${letter}" aria-controls="letter-${letter}">${letter}</button>`:`<span>${letter}</span>`).join('');
   return `<div class="alphabet" role="group" aria-label="首字母索引">${links}</div>`+
-    [...grouped].map(([letter,arr])=>`<section class="letter-group" id="letter-${letter}"><h2>${letter}<small>${arr.length} ${unit}</small></h2><div class="entries ${className}">${arr.map(render).join('')}</div></section>`).join('');
+    [...grouped].map(([letter,arr])=>`<section class="letter-group" id="letter-${letter}"><h2>${letter}<small>${arr.length} ${unit}</small></h2>${blocks?blocks.group(arr):`<div class="entries ${className}">${arr.map(render).join('')}</div>`}</section>`).join('');
 }
 function renderResults() {
+  releaseDirectory();
   const list=$('#results');
   const isWorks=page==='works'||detail;
   let rows;
@@ -1539,17 +1624,19 @@ function renderResults() {
     });
     $$('.toggle button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.action===layout));
   } else {
-    rows=page==='authors'?db.authors.filter(a=>matches(a.name,a.sortName,...a.aliases,...orgsFor(a).flatMap(o=>[o.abbr,o.name,...o.aliases]))&&(!filters.country||a.country===filters.country))
-      .map(a=>({name:a.name,author:a,count:authorWorks.get(a.id).length})):
-      [...eventWorks].filter(([name])=>matches(name)).map(([name,works])=>({name,count:works.length}));
-    rows.sort((a,b)=>(filters.sort==='count'?b.count-a.count:0)||(a.author?compareAuthors(a.author,b.author):zh.compare(a.name,b.name)));
+    if(page==='authors')rows=matchingAuthors();
+    else{
+      rows=[...eventWorks].filter(([name])=>matches(name)).map(([name,works])=>({name,count:works.length}));
+      rows.sort((a,b)=>(filters.sort==='count'?b.count-a.count:0)||zh.compare(a.name,b.name));
+    }
   }
   const filtering=Boolean(filters.work||filters.q||filters.year||filters.country);
   const count=rows.length+(isWorks?' 部作品':page==='authors'?' 位作者':' 场比赛');
   let markup=filtering?`<div class="matchline"><span role="status">找到 ${count}</span>${button('clear','清空筛选','close','plain')}</div>`:'';
   if(filters.work)markup=`<div class="matchline"><span>单件作品</span><a href="${linkFor('works')}" class="event-chip">返回作品库</a></div>`;
   if (rows.length && page==='authors'&&!detail&&filters.sort==='name') {
-    markup+=directory(rows);
+    if(rows.length>72)activeDirectory=authorBlocks();
+    markup+=directory(rows,{blocks:activeDirectory});
   } else if (rows.length) {
     markup+=`<div class="${isWorks?'works '+layout:'entries'}">${rows.slice(0,limit).map(w=>isWorks?(w.placeholder?missingCard(w,windEdition,''):card(w)):indexCard(w)).join('')}</div>`;
     if(rows.length>limit) markup+=`<div class="more">${button('more',`查看更多（还有 ${rows.length-limit} 项）`,'arrow')}</div>`;
@@ -1562,6 +1649,7 @@ function renderResults() {
   else if(page==='events'&&!detail) markup+=empty('暂时没有比赛记录','收录作品时填写比赛名称，即可在这里查看。',button('addWork','收录作品','plus','primary'));
   else markup+=empty(detail?'这里还没有作品':'收录第一部作品','为一部作品保存所有发布链接，挑一张喜欢的封面。',button('addWork','收录作品','plus','primary')+button('data','导入数据','upload'));
   list.innerHTML=markup;
+  activeDirectory?.start(list);
 }
 let busy=false;
 
@@ -1575,6 +1663,7 @@ document.addEventListener('click',e=>{
       const target=document.getElementById('letter-'+id);
       if(!target)break;
       for(const item of $$('.alphabet button')) item===control?item.setAttribute('aria-current','true'):item.removeAttribute('aria-current');
+      activeDirectory?.reveal(target);
       target.scrollIntoView({block:'start'});
       if(pathsOn&&!detail)history.replaceState(null,'',directoryPath(page,id));
       break;
