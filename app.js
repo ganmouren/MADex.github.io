@@ -244,6 +244,128 @@ const orgsFor=a=>affiliations.get(a.id)||[];
 let page='works', detail='', subject=null, timer, layout='grid';
 try { if(localStorage.getItem('mad-layout')==='list') layout='list'; } catch { /* Storage can be disabled for local previews. */ }
 let filters={}, limit=36;
+// A delayed, non-interactive preview. It never takes focus or intercepts a click.
+function coverHover(){
+  const mouse=matchMedia('(any-hover: hover) and (any-pointer: fine)');
+  let active=null,timer=0,box=null;
+  function hide(){
+    clearTimeout(timer);
+    box?.remove();box=null;active=null;
+  }
+  function reveal(card){
+    if(card!==active||!card.isConnected||!card.matches(':hover')||document.querySelector('dialog[open]'))return hide();
+    const img=card.querySelector('img');
+    if(!img)return;
+    if(!img.complete){
+      img.addEventListener('load',()=>{if(active===card&&!box)reveal(card)},{once:true});
+      return;
+    }
+    if(!img.naturalWidth||img.naturalWidth<110)return;
+    const figure=document.createElement('div'),pic=new Image();
+    figure.className='art-hover';figure.setAttribute('aria-hidden','true');
+    pic.alt='';pic.referrerPolicy='no-referrer';
+    const ratio=img.naturalWidth/img.naturalHeight;
+    const w=Math.floor(Math.min(innerWidth*.91,innerHeight*.89*ratio));
+    if(w<=img.getBoundingClientRect().width*1.02)return;
+    const h=Math.round(w/ratio);
+    Object.assign(figure.style,{width:w+'px',height:h+'px',left:Math.round((innerWidth-w)/2)+'px',top:Math.round((innerHeight-h)/2)+'px'});
+    pic.src=img.currentSrc||img.src;
+    figure.appendChild(pic);document.body.appendChild(figure);box=figure;
+  }
+  document.addEventListener('pointerover',e=>{
+    if(e.pointerType!=='mouse'||!mouse.matches||e.buttons)return;
+    const card=e.target.closest('.work:not(.no-upload) .cover:not(.vacant-cover)');
+    if(!card||card===active)return;
+    hide();active=card;timer=setTimeout(()=>reveal(card),520);
+  });
+  document.addEventListener('pointerout',e=>{
+    if(active&&(!e.relatedTarget||!active.contains(e.relatedTarget)))hide();
+  });
+  for(const name of ['scroll','pointerdown','resize','blur','pagehide','keydown','hashchange','popstate'])window.addEventListener(name,hide,true);
+  document.addEventListener('visibilitychange',hide);
+  new MutationObserver(()=>{if(active&&!active.isConnected)hide()}).observe(main,{childList:true,subtree:true});
+}
+coverHover();
+// Store only confirmed catalogue queries in this browser. Management fields are excluded.
+function recentSearches(){
+  const isQuery=el=>el instanceof HTMLInputElement&&el.id==='q'&&el.type==='search'&&!!el.closest('main .search');
+  let el,panel,key,idx=-1;
+  function values(){
+    try{
+      const rows=JSON.parse(localStorage.getItem(key)||'[]');
+      return Array.isArray(rows)?rows.filter(x=>typeof x==='string'&&x.length<=100).slice(0,8):[];
+    }catch{return []}
+  }
+  function write(rows){
+    try{if(rows.length)localStorage.setItem(key,JSON.stringify(rows.slice(0,8)));else localStorage.removeItem(key)}catch{}
+  }
+  function remember(){
+    const q=el?.value.trim().replace(/\s+/g,' ');
+    if(q&&q.length<=100)write([q,...values().filter(v=>v.toLowerCase()!==q.toLowerCase())]);
+  }
+  function close(){
+    panel?.remove();panel=null;idx=-1;
+    el?.setAttribute('aria-expanded','false');el?.removeAttribute('aria-activedescendant');
+  }
+  function choose(q){
+    el.value=q;el.dispatchEvent(new Event('input',{bubbles:true}));remember();el.focus();close();
+  }
+  function open(){
+    close();
+    if(!el||!el.isConnected||document.activeElement!==el||el.value.trim())return;
+    const rows=values();if(!rows.length)return;
+    const rect=el.closest('.search').getBoundingClientRect();
+    panel=document.createElement('section');panel.className='search-recent';panel.id='search-recent';
+    const up=innerHeight-rect.bottom<205&&rect.top>innerHeight-rect.bottom;
+    Object.assign(panel.style,{width:rect.width+'px',left:rect.left+'px',maxHeight:Math.max(75,(up?rect.top:innerHeight-rect.bottom)-18)+'px',[up?'bottom':'top']:((up?innerHeight-rect.top:rect.bottom)+6)+'px'});
+    panel.innerHTML='<header>最近搜索<button type="button" data-clear>清空</button></header><div id="query-suggestions" role="listbox" aria-label="最近搜索">'+rows.map((q,i)=>'<div id="query-hist-'+i+'" role="option" aria-selected="false"><button type="button" data-use="'+i+'">'+icon('search',15)+'<span>'+esc(q)+'</span></button><button type="button" aria-label="删除这条搜索记录" data-remove="'+i+'">'+icon('close',15)+'</button></div>').join('')+'</div>';
+    panel.addEventListener('pointerdown',ev=>ev.preventDefault());
+    panel.onclick=ev=>{
+      const b=ev.target.closest('button');if(!b)return;
+      if(b.hasAttribute('data-use'))return choose(rows[Number(b.dataset.use)]);
+      write(b.hasAttribute('data-clear')?[]:rows.filter((v,i)=>i!==Number(b.dataset.remove)));open();
+    };
+    document.body.appendChild(panel);el.setAttribute('aria-expanded','true');
+  }
+  document.addEventListener('focusin',ev=>{
+    if(!isQuery(ev.target))return;
+    el=ev.target;key='madex-recent-1-'+(detail&&page!=='events'?'works':page);
+    el.setAttribute('role','combobox');el.setAttribute('aria-autocomplete','list');el.setAttribute('aria-controls','query-suggestions');open();
+  });
+  document.addEventListener('pointerdown',ev=>{if(el&&!panel?.contains(ev.target)&&ev.target!==el){if(document.activeElement===el)remember();close()}},true);
+  document.addEventListener('click',ev=>{if(el&&ev.target===el&&!panel)open()});
+  document.addEventListener('input',ev=>{if(ev.target===el)open()});
+  document.addEventListener('focusout',ev=>{if(ev.target===el){remember();close()}});
+  document.addEventListener('keydown',ev=>{
+    if(!el||ev.target!==el||ev.isComposing||ev.keyCode===229)return;
+    if(ev.key==='Enter'){
+      if(panel&&idx>=0)choose(values()[idx]);else{remember();close()}ev.preventDefault();return;
+    }
+    if(ev.key==='Escape'&&panel){close();ev.preventDefault();ev.stopImmediatePropagation();return}
+    if(!['ArrowDown','ArrowUp'].includes(ev.key)||el.value)return;
+    if(!panel)open();if(!panel)return;
+    const opts=[...panel.querySelectorAll('[role=option]')];
+    ev.preventDefault();
+    idx=idx===-1?(ev.key==='ArrowDown'?0:opts.length-1):(idx+(ev.key==='ArrowDown'?1:-1)+opts.length)%opts.length;
+    opts.forEach((x,i)=>x.setAttribute('aria-selected',String(i===idx)));
+    el.setAttribute('aria-activedescendant',opts[idx].id);opts[idx].scrollIntoView({block:'nearest'});
+  },true);
+  window.addEventListener('resize',close);
+  window.addEventListener('scroll',ev=>{if(panel&&!panel.contains(ev.target))close()},true);
+  window.addEventListener('pagehide',()=>{if(document.activeElement===el)remember();close()});
+  new MutationObserver(()=>{if(el&&!el.isConnected){close();el=null}}).observe(main,{childList:true,subtree:true});
+}
+recentSearches();
+function secondaryTitles(w){
+  const normalize=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
+  const seen=new Set([normalize(w.title),'']);
+  const reposts=(w.links||[]).filter(l=>w.linkRoles?.[l]==='转载'&&/(?:^|\.)bilibili\.com$/i.test(safe(l)?new URL(l).hostname:'')).map(l=>w.linkTitles?.[l]);
+  return [...reposts,w.subtitle].filter(t=>{
+    const k=normalize(t);
+    if(seen.has(k))return false;
+    seen.add(k);return true;
+  });
+}
 function indexLibrary(data) {
   if (!Array.isArray(data?.authors) || !Array.isArray(data?.works)) throw new Error('作品库格式有误');
   series=data.works.filter(w=>w.kind==='team');
@@ -313,26 +435,43 @@ function findAuthor(name) {
 const toOrg=id=>pathsOn?linkFor('orgs',id):linkFor('org',id);
 const orgLabel=o=>o.abbr||o.name;
 
-const mygoProfile=a=>a?.id==='90623254';
-function mygoArt(){
-  const accents='<span class="mygo-accent" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>';
-  const header=staticSite?'https://anime.bang-dream.com/mygo/wordpress/wp-content/uploads/2023/05/23114232/anime_MyGO_hedder_0623.jpg':'/preview/mygo-street.jpg';
-  return `${accents}
-    <svg class="mygo-lines" aria-hidden="true" viewBox="0 0 330 300" fill="none">
-      <g stroke="currentColor" stroke-width="1.2" opacity=".43" transform="rotate(-28 150 150)">
-        ${[0,8,16,24,32].map(y=>`<path transform="translate(0 ${y})" d="M-150 100 Q-42 85 85 153 T450 89"/>`).join('')}
-      </g>
-      <g stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
-        <path stroke-width="2.5" d="m158 52 8 11 15-5-9 13 9 11-15-4-9 13 1-15-16-4 16-5Z"/>
-        <path stroke-width="2" d="m117 190 3 10 11 1-10 5-1 11-5-10-11 1 10-6Z"/>
-        <path d="m144 224 2 4 5 1-4 2-1 6-2-5-5-1 5-2Z" fill="currentColor"/>
-      </g>
-    </svg>
-    <a class="mygo-photo" href="https://anime.bang-dream.com/mygo/special/present/post-1" target="_blank" rel="noopener noreferrer" aria-label="在动画官网查看 MyGO!!!!! 纪念横幅">
-      <span class="mygo-fallback" aria-hidden="true">MyGO!!!!!</span>
-      <img class="mygo-image" width="1500" height="500" src="${esc(header)}" alt="MyGO!!!!! 五人街头合照" referrerpolicy="no-referrer" fetchpriority="high">
-      <span class="mygo-sticker" aria-hidden="true">MyGO!!!!!</span>
-    </a>`;
+const profileArt={
+  '90623254':staticSite?'https://anime.bang-dream.com/mygo/wordpress/wp-content/uploads/2023/05/23114232/anime_MyGO_hedder_0623.jpg':'/preview/mygo-street.jpg'
+};
+const stockCovers=new Set([
+ 'cb1c3ef50e22b6096fde67febe863494caefebad','cd52d4ac1d336c940cc4958120170f7928d9e606',
+ '9ccc0447aebf0656809b339b41aa5b3705f27c47','f49642b3683a08e3190f29d5a095386451f8952c',
+ '44873d3568bdcb3d850d234e02a19602972450f1','70ce28bcbcb4b7d0b4f644b6f082d63a702653c1','PbkbCjh7cV'
+]);
+function originalBanner(raw){
+  const link=safe(raw,true);
+  if(!link||(/hdslb\.com\//i.test(link)&&stockCovers.has(link.split('/').pop().split('.')[0])))return '';
+  return link;
+}
+function blankBanner(){
+  return '<span class="org-banner atlas-banner" aria-hidden="true"><i></i></span>';
+}
+function profileBanner(entry){
+  if(!entry)return '';
+  const banner=profileArt[entry.id]||originalBanner(entry.cover)||originalBanner(entry.fallbackCover);
+  if(!banner)return blankBanner();
+  const other=profileArt[entry.id]&&staticSite?new URL('mygo-street.jpg',document.baseURI).href:originalBanner(entry.fallbackCover);
+  if(entry.id==='90623254')return `<div class="org-banner mygo-pass" aria-hidden="true">
+    <div class="ticket-art">
+      <svg class="ticket-orbit" viewBox="0 0 460 265" preserveAspectRatio="xMinYMid slice" fill="none">
+        <path d="M-26 200L190 -5H302L47 267H-26" fill="#0f4776"/>
+        <path d="M-26 202L193 -8M36 272L305 -10M316 -12L56 272" stroke="#50a9d2" stroke-width="1.6"/>
+        <g transform="rotate(-18 170 130)" stroke="#9bdcf4" opacity=".65"><ellipse cx="170" cy="130" rx="181" ry="54"/><ellipse cx="170" cy="130" rx="216" ry="76" stroke-dasharray="2 7" stroke-width="2"/></g>
+        <path d="M253 21Q250 48 217 54Q250 55 254 86Q259 56 285 52Q256 47 253 21" fill="#d5f3ff"/>
+        <path d="M293 62Q291 74 278 76Q291 79 293 90Q295 78 309 76Q295 75 293 62M304 174L309 191L326 195L309 199L304 215L300 199L283 195L300 191Z" fill="#f8bbcd"/>
+        <path d="M18 258L121 155M0 252L107 145" stroke="#c6ebff" stroke-width="2"/>
+      </svg>
+      <span class="ticket-type">MyGO<span>!!!!!</span></span>
+      <span class="ticket-bars"><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+    <div class="band-print"><img class="band-photo" src="${esc(banner)}" data-backup="${esc(other!==banner?other:'')}" alt="" referrerpolicy="no-referrer" fetchpriority="high"></div>
+  </div>`;
+  return `<img class="org-banner" src="${esc(banner)}" data-backup="${esc(other!==banner?other:'')}" alt="" referrerpolicy="no-referrer" fetchpriority="high">`;
 }
 const spelling={emc:'Rishi Zu',savs:'Xidian Shaini Shipin Zu',pldj:'Penglai Dianji',trmad:'Tianran MAD Zu'};
 const orgOrder=o=>({name:orgLabel(o),sortName:spelling[o.id]||orgLabel(o)});
@@ -359,11 +498,13 @@ function fieldsForAuthor(a) {
      name!==windEdition&&!/不收录|未单独收录|不是完整|为练习|手书/.test(row.note||'')&&row.credits?.some(n=>findAuthor(n)?.id===a.id)
    ).map(row=>({name,title:row.title})));
   const holders=gaps.length?`<details class="author-gaps"><summary>比赛名单中还有 ${gaps.length} 条作品待补</summary><div>${gaps.map(g=>`<a href="${esc(toEvent(g.name))}">${esc(g.name)} · ${esc(g.title||'作品名待核实')}</a>`).join('')}</div></details>`:'';
+  const altNames=Object.values(a.accountLabels||{}).filter(v=>v.startsWith('小号 · ')).map(v=>v.slice(5));
+  const aliases=a.aliases.filter(v=>!altNames.includes(v));
   const badges=related.length?`<div class="profile-group"><span class="keylabel">所属组织</span>${related.map(orgTag).join('')}</div>`:'';
   return `<div class="profile-info">
     ${badges}
-    ${a.aliases.length?`<div class="profile-alias"><span class="keylabel">别名</span>${a.aliases.map(n=>esc(n)).join('、')}</div>`:''}
-    <div class="profile-links">${a.country?`<span>${esc(a.country)}</span>`:''}${linksHTML(a.profiles)}</div>${hostedEvents("author",a.id)}${holders}
+    ${aliases.length?`<div class="profile-alias"><span class="keylabel">别名</span>${aliases.map(n=>esc(n)).join('、')}</div>`:''}
+    <div class="profile-links">${a.country?`<span>${esc(a.country)}</span>`:''}${linksHTML(a.profiles,a.accountLabels)}${authorGap(a,true)}</div>${hostedEvents("author",a.id)}${holders}
   </div>`;
 }
 const workTypes={amv:'AMV',still:'静止画',collab:'合作'};
@@ -374,12 +515,15 @@ function kindOf(w){
   if (Object.hasOwn(workTypes,w.kind))return w.kind;
   return w.authors.length>1 || (w.credits||[]).length>0 || /MEP/i.test(w.title)?'collab':'still';
 }
+function inCategory(w,category){
+  return !category||kindOf(w)===category||!!w.mixed&&(category==='amv'||category==='still');
+}
 function categoryTabs(works) {
   if(page!=='works'&&!subject)return '';
   if(subject&&!works.length&&windGaps(subject).length)return '';
   const entries=subject?[['amv','AMV'],['still','静止画MAD'],['collab','参与合作']]:[['','全部'],...Object.entries(workTypes)];
   if(subject&&(windGaps(subject).length||works.some(w=>kindOf(w)==='unknown')))entries.unshift(['','全部']);
-  const totals=Object.fromEntries(Object.keys(workTypes).map(k=>[k,works.filter(w=>kindOf(w)===k).length]));
+  const totals=Object.fromEntries(Object.keys(workTypes).map(k=>[k,works.filter(w=>inCategory(w,k)).length]));
   if(subject&&filters.category===undefined) {
     const preferred=['still','amv','collab'].find(k=>totals[k])||'still';
     filters.category=entries[0][0]===''?'':preferred;
@@ -421,11 +565,11 @@ function renderOrg(detail) {
   const members=new Set(people.map(a=>a.id));
   const catalogue=db.works.filter(w=>w.authors.some(id=>members.has(id))&&!org.works.includes(w.id)).sort((a,b)=>dateOf(b).localeCompare(dateOf(a)));
   document.title=orgLabel(org)+' · MAD 图鉴';
-  const banner=safe(org.cover,true);
-  const profile=uniq(org.profiles).map((link,i)=>anchor(link,org.id==='tbmt'?'荆棘鸟_Official':platform(link))).join('');
+  const banner=profileBanner(org);
+  const profile=uniq(org.profiles.map(u=>u.replace(/\/$/,''))).map((link,i)=>anchor(link,org.id==='tbmt'?'荆棘鸟_Official':platform(link))).join('');
   const ref=org.id!=='tbmt'&&org.source&&!org.profiles.includes(org.source)?anchor(org.source,org.id==='hakoniwa'?'活动介绍':'组织资料'):'';
   const tabs=[['group','组织作品',worklist],['people','成员',people],['edits','成员作品',catalogue]].filter(t=>t[2].length);
-  main.innerHTML=`<section class="hero detail group-header${banner?' with-banner':''}">${banner?`<img class="org-banner" src="${esc(banner)}" data-backup="${esc(safe(org.fallbackCover,true))}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<a class="crumb" href="${linkFor('orgs')}">${icon('back',16)}组织</a>
+  main.innerHTML=`<section class="hero detail group-header with-banner">${banner}<a class="crumb" href="${linkFor('orgs')}">${icon('back',16)}组织</a>
     <div class="title">${avatar(org)}<h1>${esc(orgLabel(org))}</h1></div>
     <p>${esc([(org.name!==orgLabel(org)?org.name:''),org.summary].filter(Boolean).join(' · '))}</p>
     <div class="bio">${profile}${ref}</div>${hostedEvents("org",org.id)}</section>
@@ -487,6 +631,25 @@ function contestMaterials(group,ed,tab){
 }
 function matchWorks(edition,round){
   return [...round.left,...round.right].map(p=>edition.works.get(p.workId)).filter(Boolean);
+}
+function screeningDay(result){
+  const value=String(result?.day||'').trim();
+  const m=value.match(/^(?:day\s*|第\s*)?(\d{1,3})(?:\s*[日天]|\s*[-–]\s*\d+)?$/i);
+  return m?'Day '+Number(m[1]):value;
+}
+function daySections(rows,position,cards){
+  const days=new Map();
+  for(const row of rows){
+    const key=screeningDay(position(row));
+    if(!days.has(key))days.set(key,[]);
+    days.get(key).push(row);
+  }
+  return [...days].sort(([a],[b])=>Number(!a)-Number(!b)||a.localeCompare(b,'zh-CN',{numeric:true})).map(([label,items])=>{
+    if(!label)return '<section class="screen-day undated"><header><h2>其他作品</h2><small>'+items.length+' 部</small></header>'+cards(items)+'</section>';
+    const dates=uniq(items.map(w=>position(w).eventDate).filter(Boolean));
+    const when=dates.length===1?'<time datetime="'+esc(dates[0])+'">'+contestDate(dates[0])+'</time>':'';
+    return '<section class="screen-day" data-day="'+esc(label)+'"><header><h2>'+esc(label)+'</h2>'+when+'<small>'+items.length+' 部</small></header>'+cards(items)+'</section>';
+  }).join('');
 }
 function matchSlot(player,edition,m){
   const work=edition.works.get(player.workId);
@@ -616,8 +779,13 @@ document.addEventListener('click',e=>{
   document.body.append(modal);
   modal.showModal();
 });
-const aniLists=[['overall','综合奖'],['music','选曲奖'],['structure','结构奖'],['humor','幽默奖'],['creative','创意奖'],['theme','主题奖']];
-const aniRankTerms={music:/选曲|選曲/,structure:/结构|構成|构成/,humor:/幽默|諧謔|诙谐|谐谑|ユーモア/,creative:/创意|創意|クリエイティブ/,theme:/主题|テーマ|主題/};
+const aniLists=[['overall','综合奖'],['music','选曲奖'],['structure','结构奖'],['humor','幽默奖'],['creative','创意奖'],['direction','演出奖'],['theme','主题奖']];
+const aniRankTerms={music:/选曲|選曲/,structure:/结构|構成|构成/,humor:/幽默|諧謔|诙谐|谐谑|ユーモア/,creative:/创意|創意|クリエイティブ/,direction:/演出/,theme:/主题|テーマ|主題/};
+function localizedAniAward(raw){
+  const m=String(raw).match(/第\s*(\d+)\s*[名位]/);
+  const category=aniLists.find(([key])=>aniRankTerms[key]?.test(raw));
+  return category&&m?category[1]+'第 '+Number(m[1])+' 名':raw;
+}
 function aniRank(result,field){
   if(field==='overall')return result.rank||0;
   if(!aniRankTerms[field])return 0;
@@ -627,7 +795,7 @@ function aniRank(result,field){
 
 function awardTier(text){
   if(!text)return 0;
-  const rules=[/(?:金奖|金獎|金賞|\bGold (?:Medal|Award)\b|^Gold$)/i,/(?:银奖|銀獎|銀賞|\bSilver (?:Medal|Award)\b|^Silver$)/i,/(?:铜奖|銅獎|銅賞|\bBronze (?:Medal|Award)\b|^Bronze$)/i];
+  const rules=[/(?:[一1]等[奖獎賞]|金奖|金獎|金賞|\bGold (?:Medal|Award)\b|^Gold$)/i,/(?:[二2]等[奖獎賞]|银奖|銀獎|銀賞|\bSilver (?:Medal|Award)\b|^Silver$)/i,/(?:[三3]等[奖獎賞]|铜奖|銅獎|銅賞|\bBronze (?:Medal|Award)\b|^Bronze$)/i];
   if(/提名|入围|候选|入圍|候補/.test(text))return 0;
   return rules.findIndex(re=>re.test(text))+1;
 }
@@ -693,8 +861,9 @@ function showTournaments(detail,section){
   const calendar=`<a class="out" href="https://madproducer.cn/event" target="_blank" rel="noopener noreferrer">麦德工坊 · 赛事日历${icon('up',14)}</a>`;
   const sum=[...groups.values()].reduce((n,g)=>n+g.editions.size,0);
   const title=edition?.label||'MAD 比赛';
-  const isWind=title==='风华回战 2026'&&tab==='works';
-  const linkToMonitor=isWind?`<span class="wind-summary">交稿 ${edition.works.size+(ed.pending?.length||0)} 份 · 已有播放链接 ${edition.works.size} 份</span>`:'';
+  const isWind=!!ed.preliminary&&tab==='works';
+  const infoRows=Object.values(ed.preliminary?.entries||{});
+  const linkToMonitor=isWind?`<span class="wind-summary">交稿表 ${infoRows.length} 份 · 初审已出 ${infoRows.filter(x=>x.status&&x.status!=='审核中').length} 份</span>`:'';
   const nav=active&&active.editions.size>1?`<div class="tour-years tour-nav" role="navigation" aria-label="选择比赛年份">${years(active).map(y=>yearLink(active,y,y===current)).join('')}</div>`:'';
   const choices=edition?[[mode==='matches'?'对阵':'参赛作品','works'],['公告','announcements'],['合集','collections']].filter(([,k])=>k==='works'?hasWorks:ed[k]?.length):[];
   const sections=choices.map(([txt,k])=>`<a href="${link(active,current,k)}" data-section="${k}" ${tab===k?'aria-current="page"':''}>${txt}${k!=='works'?`<span>${ed[k].length}</span>`:''}</a>`).join('');
@@ -713,19 +882,29 @@ function showTournaments(detail,section){
     mode==='matches'?[['order','按展映顺序'],['reverse','按展映倒序']]:
     [['order','按比赛顺序'],['recent','最新发布'],['old','最早发布'],['name','按标题排序']];
   const isRose=!!(detail&&ed.slug==='rose'&&tab==='works');
-  if(isWind)sortOptions.unshift(['submit','按交稿顺序'],['last-submit','最近交稿'],['screen-score','初审分数优先']);
+  if(isWind)sortOptions.splice(title===windEdition?0:1,0,['submit','按交稿顺序'],['last-submit','最近交稿'],['screen-score','初审分数优先']);
   if(isRose)sortOptions.unshift(['award','按奖项排序']);
+  else if(ed.slug==='moon-dream'||ed.slug==='nanjing-mad')sortOptions.splice(1,0,['award','按奖项排序']);
   const canFilter=isRose||isWind||!detail||mode==='matches'||edition.works.size+(ed.pending?.length||0)>4;
   const byLocation=uniq([...groups.values()].flatMap(g=>years(g).map(y=>fallbackRegion(g.editions.get(y).info)))).sort((a,b)=>{const order=c=>c==='中国大陆'?0:c==='日本'?1:2;return order(a)-order(b)||zh.compare(a,b)});
   const byYear=uniq([...groups.values()].flatMap(years)).sort().reverse();
   const params=new URLSearchParams(location.search);
   const pick=(tag,label,choices)=>`<label class="select"><select aria-label="${label}" id="tour-${tag}">${options([['',label],...choices],params.get(tag)||'')}</select>${icon('arrow',15)}</label>`;
-  const quick=isWind?pick('review','全部初审状态',['通过初审','初审落选','拒稿','待公布'].map(x=>[x,x])):detail?'':pick('region','全部地区',byLocation.map(name=>[regionSlug(name),name]))+pick('year','全部年份',byYear);
+  const quick=isWind?pick('review','全部初审状态',['通过初审','初审落选','拒稿','审核中','待公布'].filter(s=>infoRows.some(x=>(x.status||'待公布')===s)).map(x=>[x,x])):detail?'':pick('region','全部地区',byLocation.map(name=>[regionSlug(name),name]))+pick('year','全部年份',byYear);
 
   const isAni=detail&&ed.slug==='anipafe'&&tab==='works';
-  const rankedEntries=isAni||isRose?[...edition.works.values()].map(w=>w.results?.[title]||{}).concat((ed.pending||[]).map(r=>r.result||{})):[];
+  const moon=ed.slug==='moon-dream'&&String(current)==='2026';
+  const isTracks=detail&&(moon||ed.slug==='fhhz'&&['2020','2021'].includes(String(current)))&&tab==='works';
+  const rankedEntries=detail&&tab==='works'&&mode!=='matches'?[...edition.works.values()].map(w=>w.results?.[title]||{}).concat((ed.pending||[]).map(r=>r.result||{})):[];
+  const scheduled=rankedEntries.filter(r=>screeningDay(r)).length;
+  const dayDefault=scheduled>0&&!isWind&&!isTracks&&!isAni&&!isRose&&!rankedEntries.some(r=>r.rank);
+  if(scheduled&&!dayDefault)sortOptions.push(['day','按展映日分组']);
   const menu=isAni?aniLists.map(([id,label])=>[id,label,rankedEntries.filter(r=>aniRank(r,id)).length]).filter(r=>r[2]):[];
   const branches=isRose?[['all','全部'],['red','红蔷薇'],['white','白蔷薇']].map(([id,label])=>[id,label,rankedEntries.filter(r=>id==='all'||roseBranch(r)===id).length]).filter(b=>b[2]):[];
+  const tracks=isTracks?[['amv',moon?'动画赛道':'动画组'],['still',moon?'静止与 PV 赛道':'静止组'],['other','其他参赛作品']].map(([id,label])=>[id,label,rankedEntries.filter(r=>trackOf(r)===id).length]).filter(r=>r[2]):[];
+  function trackOf(r){return /^动画(?:组|赛道)$/.test(r?.group)?'amv':/^静止(?:组|与 PV 赛道)$/.test(r?.group)?'still':'other'}
+  let track=tracks.some(([id])=>params.get('group')===id)?params.get('group'):'all';
+  const trackNav=isTracks?`<div class="board-nav track-nav" role="group" aria-label="选择赛道">${[['all','全部',rankedEntries.length],...tracks].map(([id,label,n])=>`<button type="button" aria-pressed="${id===track}" data-track="${id}">${label}<small>${n}</small></button>`).join('')}</div>`:'';
   let branch=branches.some(([id])=>params.get('group')===id)?params.get('group'):'all';
   const roseNav=branches.length?`<div class="board-nav rose-nav" role="group" aria-label="蔷薇宴赛区">${branches.map(([id,label,n])=>`<button type="button" aria-pressed="${id===branch}" data-branch="${id}">${label}<small>${n}</small></button>`).join('')}</div>`:'';
   let board=menu.some(([id])=>params.get('ranking')===id)?params.get('ranking'):'all';
@@ -741,7 +920,7 @@ function showTournaments(detail,section){
   main.innerHTML=`<section class="hero ${detail?'detail edition-hero':''}">
     ${detail?`<a class="crumb" href="${linkFor('events')}">${icon('back',16)}MAD 比赛</a>`:''}
     <div class="title"><h1>${esc(title)}</h1></div>${overview}</section>${context}
-    <section id="content" class="tournaments" aria-label="${esc(title)}">${toolbar}${aniNav}${roseNav}${tab==='works'?tools:''}<div id="results"></div></section>`;
+    <section id="content" class="tournaments" aria-label="${esc(title)}">${toolbar}${aniNav}${roseNav}${trackNav}${tab==='works'?tools:''}<div id="results"></div></section>`;
   const q=$('#q'),sort=$('#tour-sort'),review=$('#tour-review'),results=$('#results'),region=$('#tour-region'),yr=$('#tour-year');
   if(tab!=='works'){
     results.innerHTML=contestMaterials(active,ed,tab);
@@ -789,11 +968,13 @@ function showTournaments(detail,section){
       const pending=(ed.pending||[]).map(r=>({placeholder:true,...r,events:[title],results:{[title]:r.result||{}},authors:[],tags:[],kind:'unknown'}));
       const rows=[...edition.works.values(),...pending].filter(w=>{
         if(isWind&&review?.value&&(w.results?.[title]?.preStatus||'待公布')!==review.value)return false;
+        if(isTracks&&track!=='all'&&trackOf(w.results?.[title])!==track)return false;
         if(isRose&&branch!=='all'&&roseBranch(w.results?.[title]||{})!==branch)return false;
         if(isAni&&board!=='all'&&!aniRank(w.results?.[title]||{},board))return false;
         const people=(isWind?windPeople(w):creditsByWork.get(w.id)||[]).flatMap(a=>[a.name,a.sortName,...(a.aliases||[])]);
+        if(isWind){const row=ed.preliminary.entries[w.results?.[title]?.number];if(row)people.push(row.title,row.author)}
         if(isWind)people.push(...windGroups(w).flatMap(o=>[o.name,o.abbr,...(o.aliases||[])]));
-        const text=compactContest([title,w.title,w.subtitle,...Object.values(w.linkTitles||{}),...(w.credits||[]),...people,workTypes[kindOf(w)],w.mixed?'混合系':'',...resultTerms(w)].join(' '));
+        const text=compactContest([title,w.title,w.subtitle,...Object.values(w.linkTitles||{}),...(w.credits||[]),...people,workTypes[kindOf(w)],w.mixed?'混合系 AMV 静止画MAD 静止系':'',...resultTerms(w)].join(' '));
         return words.every(s=>text.includes(s));
       });
       const position=w=>w.results?.[title]||{};
@@ -802,14 +983,19 @@ function showTournaments(detail,section){
       const submission=w=>Number(position(w).number||0);
       const reviewScore=w=>position(w).preScore!=null?Number(position(w).preScore):-1;
       rows.sort((a,b)=>order==='name'?zh.compare(a.title,b.title):
-        order==='submit'?submission(a)-submission(b):
+        order==='submit'?(submission(a)||Infinity)-(submission(b)||Infinity):
         order==='last-submit'?submission(b)-submission(a):
         order==='screen-score'?reviewScore(b)-reviewScore(a)||submission(a)-submission(b):
         (order==='award'&&(awardPriority(position(a))-awardPriority(position(b))||stamp(a).localeCompare(stamp(b))))||
         (order==='order'&&((rank(a)-rank(b))||stamp(a).localeCompare(stamp(b))||zh.compare(position(a).day||'',position(b).day||'')||Number(position(a).number||999999)-Number(position(b).number||999999)))||
         Number(!dateOf(a))-Number(!dateOf(b))||zh.compare(dateOf(a),dateOf(b))*(order==='old'?1:-1)||zh.compare(a.title,b.title));
       count=rows.length;
-      markup=`<div class="works event-works">${rows.map(w=>w.placeholder?missingCard(w,title,board):card(w,title,board)).join('')}</div>`;
+      const cards=items=>`<div class="works event-works">${items.map(w=>w.placeholder?missingCard(w,title,board):card(w,title,board)).join('')}</div>`;
+      const sections=items=>order==='day'||dayDefault&&order==='order'?daySections(items,position,cards):cards(items);
+      markup=isTracks?tracks.map(([id,name])=>{
+        const items=rows.filter(w=>trackOf(position(w))===id);
+        return items.length?`<section class="track-section" data-track-list="${id}"><h2>${name}<small>${items.length} 部</small></h2>${sections(items)}</section>`:'';
+      }).join(''):sections(rows);
     }
     if(!count)markup=term?empty('没有匹配的记录','换个关键词试试。'):empty('暂无收录作品','');
     results.innerHTML=(term?`<div class="matchline"><span role="status">找到 ${count} ${!detail?'项赛事':mode==='matches'?'组对阵':'部作品'}</span><button class="plain" type="button" id="tour-reset">${icon('close',14)}清空搜索</button></div>`:'')+markup;
@@ -830,6 +1016,16 @@ function showTournaments(detail,section){
     if(pathsOn){
       const next=new URL(location.href);
       if(review.value)next.searchParams.set('review',review.value);else next.searchParams.delete('review');
+      history.replaceState(null,'',next);
+    }
+    render();
+  };
+  for(const b of $$('button[data-track]'))b.onclick=()=>{
+    track=b.dataset.track;
+    for(const n of $$('button[data-track]'))n.setAttribute('aria-pressed',String(n===b));
+    if(pathsOn){
+      const next=new URL(location.href);
+      if(track==='all')next.searchParams.delete('group');else next.searchParams.set('group',track);
       history.replaceState(null,'',next);
     }
     render();
@@ -920,10 +1116,9 @@ function route(reset=true) {
       extras=fieldsForAuthor(subject);
     } else if (page==='authors') counts='';
   }
-  const banner=mygoProfile(subject)?'':safe(subject?.cover,true);
-  const themed=mygoProfile(subject);
-  main.innerHTML=`<section class="hero ${detail?'detail':''}${banner?' with-banner':''}${themed?' mygo-card':''}">${banner?`<img class="org-banner" src="${esc(banner)}" alt="" referrerpolicy="no-referrer">`:''}${themed?mygoArt():''}${detail?`<a class="crumb" href="${linkFor(page)}">${icon('back',16)}${titles[page]}</a>`:''}
-    <div class="title">${subject?avatar(subject):''}<h1>${esc(heading)}</h1>${authorGap(subject,true)}${subject?button('editAuthor','编辑作者','edit','icon',subject.id):''}</div>${extras}${counts}</section>
+  const banner=profileBanner(subject);
+  main.innerHTML=`<section class="hero ${detail?'detail':''}${banner?' with-banner':''}">${banner}${detail?`<a class="crumb" href="${linkFor(page)}">${icon('back',16)}${titles[page]}</a>`:''}
+    <div class="title">${subject?avatar(subject):''}<h1>${esc(heading)}</h1>${subject?button('editAuthor','编辑作者','edit','icon',subject.id):''}</div>${extras}${counts}</section>
     <section id="content" aria-label="${esc(heading)}"></section>`;
   const content=$('#content');
   if (page==='authors'&&detail&&!subject) {
@@ -973,14 +1168,14 @@ function matches(...fields) {
 const podiumNames=['','冠军','亚军','季军'];
 function rankLabel(n){return podiumNames[Number(n)]||(n?'第 '+n+' 名':'');}
 function resultTerms(w) {
-  return Object.values(w.results||{}).flatMap(r=>[r.status,r.preStatus,r.number,r.day,r.group,r.eventDate,r.opponent,r.rank?'第'+r.rank+'名':'',rankLabel(r.rank),...(r.awards||[]),...(r.nominations||[])]);
+  return Object.values(w.results||{}).flatMap(r=>[r.status,r.preStatus,r.number,r.day,r.group,r.eventDate,r.opponent,r.rank?'第'+r.rank+'名':'',rankLabel(r.rank),...(r.awards||[]).flatMap(n=>[n,localizedAniAward(n)]),...(r.nominations||[])]);
 }
 function workMatches(w) {
-  if(filters.category && kindOf(w)!==filters.category)return false;
+  if(!inCategory(w,filters.category))return false;
   const people=creditsByWork.get(w.id);
   return (!filters.year || yearOf(w)===filters.year) &&
     (!filters.country || people.some(a=>a.country===filters.country)) &&
-    matches(w.title, w.subtitle,...Object.values(w.linkTitles||{}), kindOf(w)==='still'?'静止画MAD 静止系':workTypes[kindOf(w)],w.mixed?'混合系':'',...resultTerms(w),...(groupedWorks.get(w.id)||[]).flatMap(o=>[o.name,o.abbr,...o.aliases]),dateOf(w),...w.events,...people.flatMap(a=>[a.name,a.sortName,...a.aliases]));
+    matches(w.title, w.subtitle,...Object.values(w.linkTitles||{}), kindOf(w)==='still'?'静止画MAD 静止系':workTypes[kindOf(w)],w.mixed?'混合系 AMV 静止画MAD 静止系':'',...resultTerms(w),...(groupedWorks.get(w.id)||[]).flatMap(o=>[o.name,o.abbr,...o.aliases]),dateOf(w),...w.events,...people.flatMap(a=>[a.name,a.sortName,...a.aliases]));
 }
 function byline(w,selected) {
   if(w.parts?.length){
@@ -1005,6 +1200,44 @@ function typeLabel(w){
   if((w.tags||[]).some(t=>/静止[画系]|靜止[畫系]/.test(t)))return '静止画';
   return workTypes[kindOf(w)]||'MAD';
 }
+function reviewLink(event,r){
+  const row=db.editions?.[event]?.preliminary?.entries?.[r.number];
+  if(!row?.status)return '';
+  const details=Object.values(row.judges||{});
+  if(!details.length)return '';
+  const n=details.filter(j=>j.comment).length;
+  return `<button class="judge-open" type="button" data-pre-event="${esc(event)}" data-pre-number="${esc(r.number)}" aria-haspopup="dialog">初审明细${n?' · '+n+' 条评语':''}${icon('right',13)}</button>`;
+}
+function showReview(event,no){
+  const info=db.editions?.[event]?.preliminary,row=info?.entries?.[no];
+  if(!row)return;
+  const grades=row.judges||{},items=Object.entries(grades);
+  const score=Number.isFinite(row.score)?row.score.toFixed(1):'';
+  const body=document.createElement('dialog');
+  body.className='judge-dialog';body.setAttribute('aria-labelledby','judge-title');
+  const tiles='ABCDEFG'.split('').map(id=>{
+    const p=grades[id]?.score;
+    return `<div data-points="${p??''}"><span>评委 ${id}</span><b>${Number.isFinite(p)?p.toFixed(1):'—'}</b></div>`;
+  }).join('');
+  body.innerHTML=`<header><span>${esc(event)} · 初审明细 · No.${esc(no)}</span><button type="button" aria-label="关闭初审明细">${icon('close',20)}</button></header>
+    <div class="judge-scroll">
+      <h2 id="judge-title">${esc(row.title)}</h2>
+      <p class="judge-author">交稿署名　${esc(row.author)}</p>
+      <div class="judge-summary">${score?`<strong>${score}</strong><span>/ 10.5</span>`:''}<b>${esc(row.status)}</b>${row.advance?`<span>${esc(row.advance)}</span>`:''}</div>
+      ${items.length?`<div class="judge-grid">${tiles}</div>`:''}
+      ${items.some(([,j])=>j.comment)?items.filter(([,j])=>j.comment).map(([id,s])=>`<section class="judge-comment"><h3>评委 ${esc(id)} ${Number.isFinite(s.score)?`<small>${s.score.toFixed(1)} 分</small>`:''}</h3><p>${esc(s.comment)}</p></section>`).join(''):'<p class="judge-empty">表中没有公开评语。</p>'}
+      <footer><span>分数和评语按主办方公开表展示</span><a href="${esc(safe(info.source))}" rel="noopener noreferrer" target="_blank">查看原表 ${icon('up',14)}</a></footer>
+    </div>`;
+  document.body.appendChild(body);
+  body.querySelector('header button').onclick=()=>body.close();
+  body.addEventListener('click',e=>{if(e.target===body)body.close()});
+  body.addEventListener('close',()=>body.remove(),{once:true});
+  body.showModal();
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-pre-number]');
+  if(b)showReview(b.dataset.preEvent,b.dataset.preNumber);
+});
 function performance(w,selected,board){
   if(selected===false)return '';
   const events=typeof selected==='string'&&selected?w.events.filter(n=>n===selected):w.events;
@@ -1021,12 +1254,12 @@ function performance(w,selected,board){
     const position=current||r.rank;
     const podium=Boolean(podiumNames[Number(position)]);
     const place=esc(rankLabel(position));
-    const ranked=position?(anipafe||windRank?esc(current?rankName:'综合奖')+' · ':'')+place:r.rankRange?`第 ${esc(r.rankRange)} 名`:'';
-    const label=isGold&&r.group?r.group+'组'+(r.result?' · '+r.result:''):r.preStatus||r.result||status;
+    const ranked=position?(anipafe?esc(current?rankName:'综合奖')+' · ':'')+place:r.rankRange?`第 ${esc(r.rankRange)} 名`:'';
+    const label=isGold&&r.group?r.group.trim().replace(/组*$/, '组')+(r.result?' · '+r.result:''):r.preStatus||r.result||status;
     const summary=ranked||esc(label);
     const state=current&&board!=='overall'&&r.rank?`<span>综合奖 · ${esc(rankLabel(r.rank))}</span>`:(ranked||isMax)&&status&&!(anipafe&&status==='参赛')?`<span>${esc(status)}</span>`:'';
     const group=uniq([!isGold&&r.group,r.section].filter(Boolean)).map(v=>`<span>${esc(v)}</span>`).join('');
-    const score=r.score&&!isMax?`<span class="points">${esc(r.score)}${/[分票%％]$/.test(r.score)?'':' 分'}</span>`:'';
+    const score=r.score&&!isMax?`<span class="points">${r.preStatus?'决赛 ':''}${esc(r.score)}${/[分票%％]$/.test(r.score)?'':' 分'}</span>`:'';
     const pre=r.preScore!=null?`<span class="points pre-score">初审 ${esc(r.preScore)} 分</span>`:'';
     const teamRank=r.teamRank?`<span>团队${esc(rankLabel(r.teamRank))}</span>`:'';
     const duel=isMax&&r.opponent?`<span class="rival">VS ${esc(r.opponent)}</span>`:'';
@@ -1035,12 +1268,16 @@ function performance(w,selected,board){
     const submitted=r.submittedDate?`<time datetime="${esc(r.submittedDate)}" title="交稿日期">交稿 ${contestDate(r.submittedDate)}</time>`:'';
     const serial=r.number?`<span>No.${esc(r.number)}</span>`:'';
     const info=[state,pre,score,duel,group,teamRank,day,serial,date,submitted].filter(Boolean).join('');
-    const awards=(r.awards||[]).filter(n=>!current||!aniRankTerms[board]?.test(n)).map(n=>`<span class="award-${awardTier(n)}">${esc(n)}</span>`).join('');
+    const awards=(r.awards||[]).filter(n=>!current||!aniRankTerms[board]?.test(n)).map(n=>{
+      const caption=anipafe?localizedAniAward(n):n;
+      const source=caption===n?'':' title="'+esc(n)+'"';
+      return '<span class="award-'+awardTier(n)+'"'+source+'>'+esc(caption)+'</span>';
+    }).join('');
     const nominations=(r.nominations||[]).map(esc).join('、');
     const emphasis=podium?'place-title'+(!windRank&&medalEditions.has(event)?'':' place-'+position):isWin(r.result)?'victory':isGold&&['朝','夕'].includes(r.group)?r.group==='朝'?'morning':'evening':'';
-    return `<section class="result-record" data-edition="${esc(event)}"${event===windEdition?` data-review="${esc(r.preStatus||'待公布')}"`:''}>
+    return `<section class="result-record" data-edition="${esc(event)}"${r.preStatus&&!position?` data-review="${esc(r.preStatus||'待公布')}"`:''}>
       <div class="result-heading"><a class="event-chip" href="${esc(toEvent(event))}">${esc(event)}</a>${summary?`<strong class="result-position ${emphasis}"${r.rankBasis?` title="按主办方公告列序标注"`:'' }>${summary}</strong>`:''}</div>
-      ${info?`<div class="result-status">${info}</div>`:''}
+      ${info?`<div class="result-status">${info}</div>`:''}${reviewLink(event,r)}
       ${awards?`<div class="prize-row"><b>获奖</b><div class="medals">${awards}</div></div>`:''}
       ${nominations?`<div class="prize-row shortlist"><b>提名</b><div>${nominations}</div></div>`:''}</section>`;
   });
@@ -1050,7 +1287,10 @@ function performance(w,selected,board){
 function missingCard(w,title,board){
   const people=w.credits.map(n=>findAuthor(n)?`<a class="credit" href="${esc(toAuthor(n))}">${esc(n)}</a>`:esc(n)).join('、');
   const {tier,badge}=cardTier(w,title,board);
-  return `<article class="entry-gap${tier}"><div class="entry-gap-label">${badge}${icon('film',22)}${esc(title===windEdition?'暂无公开链接':w.note||'暂未收录')}</div><div><strong>${esc(w.title||'作品名待核实')}</strong><div class="byline">${people}${windTags(w,title)}</div></div>${performance(w,title,board)}</article>`;
+  return `<article class="work no-upload${tier}"><div class="visual"><div class="cover vacant-cover" aria-label="暂无公开链接">${icon('film',23)}<span>暂无公开链接</span></div></div>
+    <div class="meta"><span class="worktitle">${esc(w.title||'作品名待核实')}</span>
+    <div class="attribution"><div class="byline">${people}${windTags(w,title)}</div></div>
+    ${performance(w,title,board)}${w.note&&!/^(链接待补|暂无公开链接|暂未收录)$/.test(w.note)?`<div class="no-source-note">${esc(w.note)}</div>`:''}</div></article>`;
 }
 function card(w,selected,board) {
   if(typeof board!=='string')board='';
@@ -1066,7 +1306,7 @@ function card(w,selected,board) {
   return `<article class="work${tier}" data-work="${esc(w.id)}" data-type="${kindOf(w)}"><div class="visual">${first?`<a class="cover" href="${esc(safe(first))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(w.title)}">${visual}</a>`:`<div class="cover">${visual}</div>`}
     ${badge}<span class="work-kind">${typeLabel(w)}${kindOf(w)==='collab'&&typeLabel(w)!=='合作'?' · 合作':''}</span>
     ${w.kind==='team'?'':button('editWork','编辑作品','edit','icon float',w.id)}</div>
-    <div class="meta">${title}${w.subtitle&&w.subtitle!==w.title?`<span class="translated-title" lang="zh-CN">${esc(w.subtitle)}</span>`:''}
+    <div class="meta">${title}${secondaryTitles(w).map(t=>`<span class="translated-title">${esc(t)}</span>`).join('')}
     <div class="attribution"><div class="byline">${byline(w,selected)}${windTags(w,selected)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
     ${w.support?.length?`<div class="assists">辅助制作　${w.support.map(esc).join("、")}</div>`:""}
     ${performance(w,selected,board)}<div class="linkrow">${linksHTML(uploads,w.linkRoles,w.linkTitles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
@@ -1186,18 +1426,11 @@ document.addEventListener('keydown',e=>{
   }
 });
 document.addEventListener('error',e=>{
-  if(e.target instanceof HTMLImageElement && e.target.classList.contains('mygo-image')){
-    const img=e.target;
-    if(staticSite&&img.src.startsWith('https://anime.bang-dream.com/'))img.src=new URL('mygo-street.jpg',document.baseURI).href;
-    else img.remove();
-    return;
-  }
-  if(e.target instanceof HTMLImageElement&&e.target.classList.contains('org-banner')){
+  if(e.target instanceof HTMLImageElement&&e.target.matches('.org-banner,.band-photo')){
     if(e.target.dataset.backup){
       e.target.src=e.target.dataset.backup;delete e.target.dataset.backup;return;
     }
-    // Keep the custom header even if the CDN is unavailable.
-    e.target.remove();return;
+    (e.target.closest(".org-banner")||e.target).outerHTML=blankBanner();return;
   }
   if(e.target instanceof HTMLImageElement && e.target.closest('.cover,.avatar,.edition-logo')) {
     const button=e.target.closest('.zoom-poster');
