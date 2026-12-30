@@ -1,0 +1,36 @@
+{
+  "Viewers' Choice Awards 2020": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "vca",
+    "series": "Viewers' Choice Awards",
+    "intro": "由 AnimeMusicVideos.org 社区提名、投票，评选上一年度发布的 AMV。",
+    "subtitle": "VCA 2020",
+    "organizer": "AnimeMusicVideos.org",
+    "description": "本届评选 2019 年公开的作品。提名、决赛入围和最终获奖按单项分别记录。年度作者为 JazzsVids。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "提名名单",
+        "url": "https://docs.google.com/spreadsheets/d/1VWIh5hJAMhHlm1piqIjjMLlUNQcljArDGgQeZjvz8ms/edit?usp=sharing"
+      },
+      {
+        "label": "决赛入围名单",
+        "url": "https://docs.google.com/spreadsheets/d/17_7cXH8VgdY78Cd7qr-p1UqvJMsuOioAktuUgb-54lw/edit?usp=sharing"
+      },
+      {
+        "label": "AMV Awards · 2020 年赛果",
+        "url": "https://www.amvawards.org/vcas/vca-winners#h.hdxo1mfemqkz"
+      },
+      {
+        "label": "社区公告",
+        "url": "https://www.animemusicvideos.org/forum/viewforum.php?f=150"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "观众投票",
+    "scope": ""
+  }
+}

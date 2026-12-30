@@ -1,0 +1,76 @@
+{
+  "Tracon AMV-luonnonvoimat 2023": {
+    "start": "2023-06-22",
+    "end": "2023-08-09",
+    "periodLabel": "征稿",
+    "slug": "tracon-luonnonvoimat",
+    "series": "Tracon AMV-luonnonvoimat",
+    "intro": "Tracon 以自然力为主题的限时长 AMV 比赛，分别评选不同主题的短片。",
+    "subtitle": "",
+    "organizer": "Tracon",
+    "description": "主题短片长度为 45 至 90 秒，9 月 8 日决赛，五个组别由观众分别票选优胜。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方章程与赛期",
+        "url": "https://2023.tracon.fi/ohjelma/amv-luonnonvoimat"
+      },
+      {
+        "label": "获奖名单",
+        "url": "https://2023.tracon.fi/blog/2023/09/09/amv-ja-cosplaykilpailuvoittajat",
+        "date": "2023-09-09"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "观众投票",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "intl23-e1356f12ebe96464",
+        "title": "Light It Up",
+        "credits": [
+          "luruplays"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2023-09-08",
+          "awards": [
+            "能量组优胜"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-86cd1fb1cd8d970b",
+        "title": "Metsän lapset",
+        "credits": [
+          "Vespera"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2023-09-08",
+          "awards": [
+            "土组优胜"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-7a1a5bf629312eb0",
+        "title": "Tuulen kuiskaus",
+        "credits": [
+          "Vespera"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2023-09-08",
+          "awards": [
+            "风组优胜"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

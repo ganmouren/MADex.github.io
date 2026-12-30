@@ -1,0 +1,328 @@
+{
+  "Anime Detour AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "anime-detour",
+    "series": "Anime Detour AMV Contest",
+    "intro": "Anime Detour 在明尼阿波利斯举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Detour",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "决赛、奖项及特别展映节目单",
+        "url": "https://www.reddit.com/r/amv/comments/1jq5v6v"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方列明决赛 29 部和特别展映 21 部。展映单独标记，不计作决赛入围。",
+    "pending": [
+      {
+        "slot": "naend-bbed8e44288cc588",
+        "title": "Look Ma, Zombie Brains!",
+        "credits": [
+          "DJ Chippy-Jack"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "6"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-c1952e4fe700cc67",
+        "title": "Bonafide Caffeinanigans",
+        "credits": [
+          "cocopan"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "8"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-101d1f73e71663e8",
+        "title": "Tomoyo's Fashion",
+        "credits": [
+          "Nekokitkat"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "9",
+          "awards": [
+            "Best Dance/Upbeat"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-d58290af6565d8c7",
+        "title": "MAID Shadow Legends",
+        "credits": [
+          "Winterblade AMVs"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "10"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-20bc0e1fca080ba8",
+        "title": "Shibuya Meme",
+        "credits": [
+          "Speedy180"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "11",
+          "awards": [
+            "Theme Award"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-3d436094967c8272",
+        "title": "Love Bite",
+        "credits": [
+          "SasukeChanx"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "12"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-23b50b0219a69802",
+        "title": "It's Kinda Psycho",
+        "credits": [
+          "James Blond"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "15"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-187ba85250f420ce",
+        "title": "Down in Dungeon",
+        "credits": [
+          "drohack"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "17",
+          "awards": [
+            "Judge’s Choice"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-2684764da99b707c",
+        "title": "Basketball (Kuroko's Version)",
+        "credits": [
+          "WannabeCartoonist"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "19"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-6b5ceca9e428e9e4",
+        "title": "S(k8) Club",
+        "credits": [
+          "ResyAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "20",
+          "awards": [
+            "Judge’s Choice"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-af53fb4af8c33854",
+        "title": "Cursed Eye Contact",
+        "credits": [
+          "Torenia"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Finalists",
+          "listOrder": "26",
+          "awards": [
+            "Fan Favorite"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-60df940ccf7a9d41",
+        "title": "Nights Like These",
+        "credits": [
+          "poodlekin500"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "31"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-e1a4d7691d53b5cf",
+        "title": "Un Ragazzo Una Ragazza",
+        "credits": [
+          "Alessandro Cubicciotti"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "32"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-f52b91e238163225",
+        "title": "Violet's Letter",
+        "credits": [
+          "Mystic"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "33"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-18de5b89353abd5e",
+        "title": "My Eyes",
+        "credits": [
+          "SilverMoonArtz"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "38"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-f4e60c9527abe807",
+        "title": "Come to Arlong Park",
+        "credits": [
+          "Scalfar"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "39"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-0e30fd7718c34375",
+        "title": "Control",
+        "credits": [
+          "NatanYael"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "41"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-6053e942bbb9b28c",
+        "title": "Picture Perfect",
+        "credits": [
+          "Darkcrescent"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "43"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-ed5bbba0acf9cda0",
+        "title": "What A Feeling",
+        "credits": [
+          "Griffin"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "45"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-f409c80ee256bd49",
+        "title": "Hate Me",
+        "credits": [
+          "Dinky Donk"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "46"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-d0ae19169903a59a",
+        "title": "Love Letter",
+        "credits": [
+          "Prostrate Constantly"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "47"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-b5fced0353129e1e",
+        "title": "If I Were A Bell",
+        "credits": [
+          "Recycledcontent"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "49"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-b9fd1b11e6be7175",
+        "title": "Blue Lock AMV - Game Over",
+        "credits": [
+          "Rye"
+        ],
+        "result": {
+          "section": "AMV Showcase Exhibition",
+          "listOrder": "50"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

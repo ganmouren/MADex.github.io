@@ -1,0 +1,76 @@
+{
+  "NärCon Sommar AMV Contest 2025": {
+    "start": "2025-07-24",
+    "end": "2025-07-27",
+    "periodLabel": "漫展会期",
+    "slug": "narcon-sommar",
+    "series": "NärCon Sommar AMV Contest",
+    "intro": "瑞典林雪平 NärCon 夏季展的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "NärCon Sommar",
+    "description": "主办方公布了前三名和观众选择奖，并在赛后发布所有参赛作品的连续展映。",
+    "logo": "",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "全部参赛作品与获奖名单",
+        "url": "https://www.youtube.com/watch?v=nCwtpW_fX-w"
+      }
+    ],
+    "region": "瑞典",
+    "format": "排名制",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "nr25-5198e6cd6ee5fda26",
+        "title": "",
+        "credits": [
+          "TheLoaLok"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 1
+        },
+        "note": "主办方展映简介列出作者和奖项，未单列作品名。"
+      },
+      {
+        "slot": "nr25-bc3c53c3ff2ff4cc3",
+        "title": "",
+        "credits": [
+          "Fooko"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 2
+        },
+        "note": "主办方展映简介列出作者和奖项，未单列作品名。"
+      },
+      {
+        "slot": "nr25-68d28f588ca2f4a36",
+        "title": "",
+        "credits": [
+          "xEliichanx"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": "主办方展映简介列出作者和奖项，未单列作品名。"
+      },
+      {
+        "slot": "nr25-a29f03029b72e0731",
+        "title": "",
+        "credits": [
+          "jadenvargen"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "观众选择奖"
+          ]
+        },
+        "note": "主办方展映简介列出作者和奖项，未单列作品名。"
+      }
+    ]
+  }
+}

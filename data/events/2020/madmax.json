@@ -1,0 +1,139 @@
+{
+  "MADMAX 2020": {
+    "start": "2020-12-25",
+    "end": "2020-12-29",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "winner": "right",
+        "eventDate": "2020-12-25",
+        "left": [
+          {
+            "title": "君と過ごすこの日々を",
+            "author": "もんもん",
+            "workId": "sm38012296",
+            "votes": 48
+          }
+        ],
+        "right": [
+          {
+            "title": "ワタリドリ",
+            "author": "yuukiザ",
+            "workId": "sm37997907",
+            "votes": 132
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "winner": "left",
+        "eventDate": "2020-12-26",
+        "left": [
+          {
+            "title": "BALANCE UNLIMITED",
+            "author": "VIVI",
+            "workId": "sm38016805",
+            "votes": 108
+          }
+        ],
+        "right": [
+          {
+            "title": "あの未来をなぞって",
+            "author": "ギールベルト",
+            "workId": "sm38017607",
+            "votes": 25
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "winner": "right",
+        "eventDate": "2020-12-27",
+        "left": [
+          {
+            "title": "アトリエ",
+            "author": "中野いち",
+            "workId": "sm38020810",
+            "votes": 82
+          }
+        ],
+        "right": [
+          {
+            "title": "ガチャン⇔パタン",
+            "author": "ゆっぴ",
+            "workId": "sm37997979",
+            "votes": 121
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "winner": "right",
+        "status": "プラ 未提出，あえる 不战而胜",
+        "eventDate": "2020-12-28",
+        "left": [
+          {
+            "title": "",
+            "author": "プラ"
+          }
+        ],
+        "right": [
+          {
+            "title": "心情",
+            "author": "あえる",
+            "workId": "sm38025721"
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "winner": "left",
+        "eventDate": "2020-12-29",
+        "left": [
+          {
+            "title": "起点",
+            "author": "Totori",
+            "workId": "sm38033798",
+            "votes": 148
+          }
+        ],
+        "right": [
+          {
+            "title": "夜の歌",
+            "author": "Nukaliad",
+            "workId": "sm38033849",
+            "votes": 42
+          }
+        ]
+      }
+    ],
+    "slug": "madmax",
+    "series": "MADMAX",
+    "intro": "日本的静止画 MAD 对战赛。每组作品同时公开，由观众投票决定胜负。赛程按日编排，作者的连胜记录还关系到赛事称号。",
+    "subtitle": "静止画 MAD 对战",
+    "organizer": "ぐんま",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方历年对战及票数",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/mad_max_date.htm"
+      },
+      {
+        "label": "赛程资料",
+        "url": "https://babanba-n.mydns.jp/blog/2020/12/24/%E4%BB%8A%E5%A4%9C%E3%82%88%E3%82%8A-mad-max-2020%E9%96%8B%E5%A7%8B",
+        "date": "2020-12-24"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方投稿",
+        "url": "https://www.nicovideo.jp/user/18317506/video"
+      }
+    ],
+    "region": "日本",
+    "format": "一对一对战",
+    "scope": ""
+  }
+}

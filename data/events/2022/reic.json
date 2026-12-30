@@ -1,0 +1,30 @@
+{
+  "REIC 2022": {
+    "start": "2022-01-01",
+    "end": "2022-01-07",
+    "periodLabel": "比赛",
+    "slug": "reic",
+    "series": "REIC",
+    "intro": "Rewind Studio 举办的限时 AMV 剪辑比赛。",
+    "subtitle": "第五届 · 新生 Shinsei",
+    "organizer": "Rewind Studio",
+    "description": "",
+    "logo": "https://i1.hdslb.com/bfs/archive/912bfdb7054b253021eb9bd5c9716e1ba4bedd8f.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/602936000166997037"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV1UP4y1P7kL/",
+        "date": "2022-01-24"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

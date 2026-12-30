@@ -1,0 +1,68 @@
+{
+  "MomoCon AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "momocon",
+    "series": "MomoCon AMV Contest",
+    "intro": "亚特兰大 MomoCon 的 AMV 比赛按题材设奖，另设评委、作者和主办方特别奖。",
+    "subtitle": "",
+    "organizer": "MomoCon",
+    "description": "包括 AMV Contest 和 V-MIX 两个单元，前者按类型选出各组优胜者，后者另有题材、创意与技术奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2025 年入围与获奖名单",
+        "url": "https://momo.amvawards.org/#h.mbjqeu57zqg4"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-21a9710a9ffd57648",
+        "title": "Rapid Unplanned Disassembly",
+        "credits": [
+          "Xophilarus"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "AMV Contest",
+          "awards": [
+            "Director's Choice #1"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-f9336d479e085564e",
+        "title": "Embers to Ashes",
+        "credits": [
+          "PantsAMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "V-MIX",
+          "awards": [
+            "Most Nostalgic"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-857a54967e5ea46a0",
+        "title": "JUST KISS ALREADY (Narrator - They actually had already kissed, technically)",
+        "credits": [
+          "KeiichiFace"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance / Sentimental"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Matsucon AMV Contest 2024": {
+    "start": "2024-08-11",
+    "end": "2024-08-11",
+    "periodLabel": "比赛日",
+    "slug": "matsucon",
+    "series": "Matsucon AMV Contest",
+    "intro": "芬兰奥卢 Matsucon 举办的动画音乐视频赛。",
+    "subtitle": "",
+    "organizer": "Matsucon",
+    "description": "本届于 8 月 11 日上午 11 点至 12 点半在主会场举行。参赛者可带来往年已展映的作品，另设喜剧与故事等奖项。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届节目单",
+        "url": "https://v2.kompassi.eu/matsucon2024/programs"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "分项评选",
+    "scope": ""
+  }
+}

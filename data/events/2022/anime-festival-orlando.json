@@ -1,0 +1,24 @@
+{
+  "Anime Festival Orlando AMV Contest 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-festival-orlando",
+    "series": "Anime Festival Orlando AMV Contest",
+    "intro": "Anime Festival Orlando 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Festival Orlando",
+    "description": "主办方收到 65 部以上投稿，展映 24 部，另列未展映的荣誉提名。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方的决赛名单与奖项",
+        "url": "https://afo.amvawards.org/#h.8il2pg5dogn"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

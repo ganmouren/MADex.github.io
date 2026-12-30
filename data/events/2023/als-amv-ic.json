@@ -1,0 +1,29 @@
+{
+  "ALS AMV IC 2023": {
+    "start": "2023-04-29",
+    "end": "2023-05-02",
+    "periodLabel": "比赛",
+    "slug": "als-amv-ic",
+    "series": "ALS AMV IC",
+    "intro": "AllLiver Studio 举办的限时 AMV 比赛，按当届发布的曲包选曲。",
+    "subtitle": "第七届 · 次新世代 Next Generation",
+    "organizer": "AllLiver Studio",
+    "description": "第七届以 Next Generation 为题。主办方 AllLiver Studio 于 4 月公布宣传片，五一假期举行限时创作。",
+    "logo": "https://i0.hdslb.com/bfs/archive/b330b890f4ba0d8e03084cc9b77e7cecf7540953.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/780593152152043528"
+      },
+      {
+        "label": "宣传片",
+        "url": "https://www.bilibili.com/video/BV1ik4y1v7ez/",
+        "date": "2023-04-08"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

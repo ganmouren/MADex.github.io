@@ -1,0 +1,65 @@
+name: MADex
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Validate records and test duplicate detection
+        run: |
+          python3 -B -m unittest -v test_madex
+          python3 -B madex.py build
+          node --check _site/catalog.js
+      - name: Summarize changed records
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: python3 -B madex.py diff "$BASE" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload only the generated site
+        if: github.repository == 'ganmouren/MADex.github.io' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    name: publish
+    needs: check
+    if: github.repository == 'ganmouren/MADex.github.io' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Verify main still points to this commit
+        id: latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          if [ "$latest" = "$GITHUB_SHA" ]; then echo "current=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Deploy Pages
+        if: steps.latest.outputs.current == 'yes'
+        id: deployment
+        uses: actions/deploy-pages@v4

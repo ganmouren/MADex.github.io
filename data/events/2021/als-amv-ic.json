@@ -1,0 +1,31 @@
+{
+  "ALS AMV IC 2021": {
+    "start": "2021-05-01",
+    "end": "2021-05-05",
+    "periodLabel": "比赛",
+    "slug": "als-amv-ic",
+    "series": "ALS AMV IC",
+    "intro": "AllLiver Studio 举办的限时 AMV 比赛，按当届发布的曲包选曲。",
+    "subtitle": "第五届 · 盛夏花火 Summer Sparks",
+    "organizer": "AllLiver Studio",
+    "description": "第五届按个人成绩排定前十名，同时设置双人组队玩法。两位成员分别制作一部 AMV，选择不同的曲包分类。",
+    "logo": "https://i2.hdslb.com/bfs/archive/d9aadc4fbb18f8a537cca185e3f818359f734217.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv10891545/",
+        "date": "2021-04-16"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV12g41137TX/",
+        "date": "2021-05-26"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

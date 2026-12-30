@@ -1,0 +1,289 @@
+{
+  "AMV France Online Contest 2020": {
+    "start": "2020-12-13",
+    "end": "",
+    "periodLabel": "截稿",
+    "slug": "online-contest",
+    "series": "AMV France Online Contest",
+    "intro": "AMV France 的匿名线上比赛，评委排名与观众投票分开公布。",
+    "subtitle": "AMV France Online Contest 2020",
+    "organizer": "AMV France",
+    "description": "",
+    "logo": "https://www.amv-france.com/images/contest/ban-online-2020.png",
+    "announcements": [
+      {
+        "label": "当届比赛页面",
+        "url": "https://www.amv-france.com/fr/contest/41"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://www.amv-france.com/fr/contest/41/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映作品",
+        "url": "https://www.amv-france.com/fr/contest/41/result"
+      }
+    ],
+    "region": "法国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "online-contest-20-0919ee87261d",
+        "title": "Jisedai",
+        "credits": [
+          "Hayasa"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 13
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-c0a953b5448e",
+        "title": "Escaping for my dreams",
+        "credits": [
+          "Celso"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 14
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-200502fdfbe4",
+        "title": "CRY",
+        "credits": [
+          "Another"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 17
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-e8463a8b1942",
+        "title": "Limitless",
+        "credits": [
+          "Terrae"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 20
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-1c2997894a8a",
+        "title": "Not sorry",
+        "credits": [
+          "Valter RCP"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 27
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-ebe809ab26e3",
+        "title": "Disaster Eve",
+        "credits": [
+          "NoraHine"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 31
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-8bd153d2f7ef",
+        "title": "Trance Time",
+        "credits": [
+          "Shine_AMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 32
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-fa31e441399e",
+        "title": "Sakuga",
+        "credits": [
+          "Steiner",
+          "Miracry",
+          "Ingokubleuxee"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 33
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-467a3776407f",
+        "title": "La Bagarre",
+        "credits": [
+          "DropEver"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 34
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-baa85de97715",
+        "title": "Mala suerte !",
+        "credits": [
+          "TSuaz'"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 35
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-04ca360e16eb",
+        "title": "Broken",
+        "credits": [
+          "EDDY AMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 36
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-9667d76ed862",
+        "title": "Glades of summer",
+        "credits": [
+          "Bigalaxy"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 37
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-a3e96fec6c03",
+        "title": "Light it up",
+        "credits": [
+          "Hope"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 39
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-7587fea8fd0e",
+        "title": "Run it !",
+        "credits": [
+          "14226161522"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 40
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-6f7d35212689",
+        "title": "VolTi",
+        "credits": [
+          "Kyutana"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 41
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-97821c76ba66",
+        "title": "[AMV OW] Hope symphony",
+        "credits": [
+          "Miracry"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 42
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-7cbef8fdcfd2",
+        "title": "Lilcyne maco",
+        "credits": [
+          "Ciarmenio"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 43
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-d671a2e66795",
+        "title": "THE WORLD OF EVANGELION",
+        "credits": [
+          "SERTBAS"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 44
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-25b36005e158",
+        "title": "Hang-on, everyone!",
+        "credits": [
+          "Joy Fellow"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 45
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-0b768d997d03",
+        "title": "-Firestorm-RE__",
+        "credits": [
+          "amvguru1"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 46
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "online-contest-20-867fa8d0e3b4",
+        "title": "tremblement",
+        "credits": [
+          "noAhMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 47
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

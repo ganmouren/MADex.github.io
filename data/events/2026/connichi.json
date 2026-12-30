@@ -1,0 +1,92 @@
+{
+  "Connichi AMV Contest 2026": {
+    "start": "2026-09-04",
+    "end": "2026-09-06",
+    "periodLabel": "漫展会期",
+    "slug": "connichi",
+    "series": "Connichi AMV Contest",
+    "intro": "德国 Connichi 的 AMV 正赛结合评委、观众与参赛作者的评分，AMV Expo 另列榜单。",
+    "subtitle": "",
+    "organizer": "Connichi",
+    "description": "正赛展映 21 部作品，另有 10 部进入 AMV Expo。正赛总分来自评委、现场观众和参赛作者三方评分。两组分别排名。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV 正赛与 Expo 成绩",
+        "url": "https://animemusikvideos.de/inhalt/events/connichi-amv-contest/connichi-amv-wettbewerb-2026/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://animemusikvideos.de/2026/09/07/connichi-2026-amv-wettbewerb-ergebnisse/",
+        "date": "2026-09-07"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方 AMV、GMV 与 Expo 展映",
+        "url": "https://www.youtube.com/playlist?list=PLVViyHhlNHvE"
+      }
+    ],
+    "region": "德国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu-5c2cf584e57b07e03",
+        "title": "Ein Ohrwurm für die Käsköpfe",
+        "credits": [
+          "Sonicfreak1111"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "7.596",
+          "section": "AMV 正赛",
+          "rank": 2
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-46c5937609cd95a8d",
+        "title": "SUNRISE",
+        "credits": [
+          "Arrow"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6.926",
+          "section": "AMV 正赛",
+          "rank": 5
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-524b9434780df7aa6",
+        "title": "WE’RE TALKIN‘",
+        "credits": [
+          "Moonpie"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6.466",
+          "section": "AMV 正赛",
+          "rank": 12
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-8db3440418f8863b0",
+        "title": "High Dimension Sports",
+        "credits": [
+          "Bale Wayner"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "5.727",
+          "section": "AMV 正赛",
+          "rank": 19
+        },
+        "note": ""
+      }
+    ]
+  }
+}

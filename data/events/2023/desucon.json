@@ -1,0 +1,42 @@
+{
+  "Desucon AMV Contest 2023": {
+    "start": "2023-06-16",
+    "end": "2023-06-18",
+    "periodLabel": "漫展会期",
+    "slug": "desucon",
+    "series": "Desucon AMV Contest",
+    "intro": "Desucon 在芬兰举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Desucon",
+    "description": "48 部来稿中有 25 部进入决赛。评分表首栏是展映编号，评委奖和观众奖按主办方公告收录。",
+    "logo": "https://desucon.fi/media/heros/tyleh.jpg",
+    "announcements": [
+      {
+        "label": "主办方赛果",
+        "url": "https://desucon.fi/desucon2023/uutiset/2023/06/amv-kilpailun-tulokset/",
+        "date": "2023-06-22"
+      },
+      {
+        "label": "决赛评分表",
+        "url": "https://desucon.fi/media/uploads/finalistien_pisteet_desucon23.xlsx"
+      },
+      {
+        "label": "会期",
+        "url": "https://desucon.fi/desucon2023/"
+      },
+      {
+        "label": "获奖作品回顾",
+        "url": "https://www.youtube.com/watch?v=nGLvYv8UGf8"
+      }
+    ],
+    "collections": [
+      {
+        "label": "决赛展映",
+        "url": "https://youtube.com/playlist?list=PL_N-pzUqkYlP0LND7qMbKlPB9vZRZoDl4"
+      }
+    ],
+    "region": "芬兰",
+    "format": "评奖",
+    "scope": ""
+  }
+}

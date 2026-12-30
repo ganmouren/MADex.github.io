@@ -1,0 +1,269 @@
+{
+  "MADMAX 2024": {
+    "start": "2024-12-23",
+    "end": "2024-12-29",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "winner": "right",
+        "eventDate": "2024-12-23",
+        "left": [
+          {
+            "title": "空っぽの町",
+            "author": "高橋Datto",
+            "workId": "sm44452448",
+            "votes": 39
+          }
+        ],
+        "right": [
+          {
+            "title": "Demisexual",
+            "author": "YakiYaki",
+            "workId": "sm44451215",
+            "votes": 153
+          }
+        ]
+      },
+      {
+        "day": "Day 2-1",
+        "winner": "left",
+        "eventDate": "2024-12-24",
+        "left": [
+          {
+            "title": "書く、読む、伝う。",
+            "author": "Wandered",
+            "workId": "sm44456678",
+            "votes": 114
+          }
+        ],
+        "right": [
+          {
+            "title": "翔ける",
+            "author": "L2S",
+            "workId": "sm44456169",
+            "votes": 14
+          }
+        ]
+      },
+      {
+        "day": "Day 2-2",
+        "winner": "left",
+        "eventDate": "2024-12-24",
+        "left": [
+          {
+            "title": "No title",
+            "author": "皐月零",
+            "workId": "sm44450238",
+            "votes": 85
+          }
+        ],
+        "right": [
+          {
+            "title": "About me",
+            "author": "柳",
+            "workId": "sm44459515",
+            "votes": 35
+          }
+        ]
+      },
+      {
+        "day": "Day 3-1",
+        "winner": "right",
+        "eventDate": "2024-12-25",
+        "left": [
+          {
+            "title": "白色蜉蝣",
+            "author": "Samurai",
+            "workId": "sm44460348",
+            "votes": 21
+          }
+        ],
+        "right": [
+          {
+            "title": "はなれたふたり",
+            "author": "prayl1ng",
+            "workId": "sm44450261",
+            "votes": 57
+          }
+        ]
+      },
+      {
+        "day": "Day 3-2",
+        "winner": "right",
+        "eventDate": "2024-12-25",
+        "left": [
+          {
+            "title": "いつか、雪が溶けるまで",
+            "author": "Kostar",
+            "workId": "sm44459791",
+            "votes": 44
+          }
+        ],
+        "right": [
+          {
+            "title": "おとめ_かいぼう",
+            "author": "KLN",
+            "workId": "sm44450287",
+            "votes": 78
+          }
+        ]
+      },
+      {
+        "day": "Day 4-1",
+        "winner": "right",
+        "eventDate": "2024-12-26",
+        "left": [
+          {
+            "title": "輝く透明な冬",
+            "author": "承諾言",
+            "workId": "sm44459918",
+            "votes": 48
+          }
+        ],
+        "right": [
+          {
+            "title": "GoodNight",
+            "author": "ND-NHK",
+            "workId": "sm44463637",
+            "votes": 57
+          }
+        ]
+      },
+      {
+        "day": "Day 4-2",
+        "winner": "right",
+        "eventDate": "2024-12-26",
+        "left": [
+          {
+            "title": "Indigo Blue Garden",
+            "author": "Rsyci",
+            "workId": "sm44467237",
+            "votes": 21
+          }
+        ],
+        "right": [
+          {
+            "title": "蜘蛛之丝",
+            "author": "yyi",
+            "workId": "BV1a9ZZYNEGT",
+            "votes": 87
+          }
+        ]
+      },
+      {
+        "day": "Day 5-1",
+        "winner": "right",
+        "eventDate": "2024-12-27",
+        "left": [
+          {
+            "title": "海辺のモノローグ",
+            "author": "いざなぎ",
+            "workId": "sm44467864",
+            "votes": 37
+          }
+        ],
+        "right": [
+          {
+            "title": "I二情",
+            "author": "sAlmOn",
+            "workId": "sm44467847",
+            "votes": 42
+          }
+        ]
+      },
+      {
+        "day": "Day 5-2",
+        "winner": "right",
+        "status": "折木lz 未提出，ブラマン 不战而胜",
+        "eventDate": "2024-12-27",
+        "left": [
+          {
+            "title": "",
+            "author": "折木lz"
+          }
+        ],
+        "right": [
+          {
+            "title": "プロミネンスの再燃",
+            "author": "ブラマン",
+            "workId": "sm44470867"
+          }
+        ]
+      },
+      {
+        "day": "Day 6",
+        "winner": "left",
+        "eventDate": "2024-12-28",
+        "left": [
+          {
+            "title": "どうか、届きますように",
+            "author": "くろべ",
+            "workId": "sm44470989",
+            "votes": 77
+          }
+        ],
+        "right": [
+          {
+            "title": "作家へ",
+            "author": "ALINCO",
+            "workId": "sm44470920",
+            "votes": 44
+          }
+        ]
+      },
+      {
+        "day": "Day 7",
+        "winner": "right",
+        "eventDate": "2024-12-29",
+        "left": [
+          {
+            "title": "ごめんね　なんかうまく言えないよ",
+            "author": "明",
+            "workId": "sm44475437",
+            "votes": 84
+          }
+        ],
+        "right": [
+          {
+            "title": "刃となり、運命を断ち切るの物語",
+            "author": "Kumiko",
+            "workId": "sm44475420",
+            "votes": 162
+          }
+        ]
+      }
+    ],
+    "slug": "madmax",
+    "series": "MADMAX",
+    "intro": "日本的静止画 MAD 对战赛。每组作品同时公开，由观众投票决定胜负。赛程按日编排，作者的连胜记录还关系到赛事称号。",
+    "subtitle": "静止画 MAD 对战",
+    "organizer": "ぐんま",
+    "description": "七天共 11 组对战。第 5 天第二场折木lz 未提出，ブラマン 不战而胜。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方征稿与报名名单",
+        "url": "https://twipla.jp/events/624041"
+      },
+      {
+        "label": "赛程资料",
+        "url": "https://babanba-n.mydns.jp/blog/2024/12/22/mad-max-2024-%E6%97%A5%E7%A8%8B%E3%81%A8%E8%A7%A3%E8%AA%AC",
+        "date": "2024-12-22"
+      },
+      {
+        "label": "主办方历年对战及票数",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/mad_max_date.htm"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方投稿",
+        "url": "https://www.nicovideo.jp/user/18317506/video"
+      }
+    ],
+    "region": "日本",
+    "format": "一对一对战",
+    "scope": ""
+  }
+}

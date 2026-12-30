@@ -1,0 +1,51 @@
+{
+  "黄金祭 2024": {
+    "start": "2024-05-11",
+    "end": "2024-05-23",
+    "periodLabel": "展映",
+    "slug": "mmgc",
+    "series": "黄金祭",
+    "intro": "Mirai MAD Team 自 2013 年起举办的静止画 MAD 活动。历届有邀请展映、公开征稿和分组对战等不同安排，分组名称和投票规则随当届主题变化。",
+    "subtitle": "静止系 MAD 大赏",
+    "organizer": "Mirai MAD Team",
+    "description": "主办方分 13 天展映 84 部作品。首日可查到的其中一条 X 投票共 65 票，たう《希望ver》17 票、游子莹《al Fine》36 票、朝奈《Codex Regius》12 票。此投票只涉及三件作品，全日合计和分组胜负待核。",
+    "logo": "https://assets.mirai-mad.com/2024-05/a71aff14-efde-4210-b7c7-c6f47d52d149.png",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/863901825142620182"
+      },
+      {
+        "label": "赛制与投稿规则",
+        "url": "https://madproducer.cn/archives/209",
+        "date": "2023-11-15"
+      },
+      {
+        "label": "主办方展映与投票入口",
+        "url": "https://global.mirai-mad.com/cn/activity/2024/main"
+      },
+      {
+        "label": "首日 X 投票（三件作品）",
+        "url": "https://x.com/Mirai_MAD_Team/status/1789234105051492667",
+        "date": "2024-05-11"
+      }
+    ],
+    "collections": [
+      {
+        "label": "黄金祭 2024 · 哔哩哔哩合集",
+        "url": "https://www.bilibili.com/video/BV1Mr42177Dt/"
+      },
+      {
+        "label": "Mirai MAD Team · YouTube 播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLCcfdAUUr3qPtLc3LdgKIuPqqf-qQVzAd"
+      },
+      {
+        "label": "Niconico · MMGC2024",
+        "url": "https://www.nicovideo.jp/tag/MMGC2024"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分日展映",
+    "scope": ""
+  }
+}

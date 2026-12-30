@@ -1,0 +1,77 @@
+{
+  "Anime Festival Kassel AMV Contest 2024": {
+    "start": "2024-10-04",
+    "end": "2024-10-06",
+    "periodLabel": "漫展会期",
+    "slug": "anime-festival-kassel",
+    "series": "Anime Festival Kassel AMV Contest",
+    "intro": "Anime Festival Kassel 在德国卡塞尔举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "Anime Festival Kassel",
+    "description": "征稿截止日为 2024-09-27。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/09/19/anime-festival-kassel-2024-amv-wettbewerb/",
+        "date": "2024-09-19"
+      },
+      {
+        "label": "章程与分组成绩",
+        "url": "https://www.animefestival.de/en/programm/94/AMV-Contest-2024-presented-by-AnimeRadiode"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://www.animefestival.de/en/news/64/The-winners-of-our-competitions-Anime-Festival-Kassel-2024"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-20d65a3186d2010",
+        "title": "The Hell",
+        "credits": [
+          "Simon Godly"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "8.55",
+          "section": "首映组",
+          "rank": 1
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-78c4a29c4383014",
+        "title": "Awaken",
+        "credits": [
+          "Simon Godly"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "8.65",
+          "section": "公开组",
+          "rank": 1
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-e328b7ec9c7b2d7",
+        "title": "Break your vision",
+        "credits": [
+          "GodlyNova"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "7.65",
+          "section": "公开组",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

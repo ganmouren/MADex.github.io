@@ -1,0 +1,59 @@
+{
+  "ZS MAD CONTEST 2023": {
+    "start": "",
+    "end": "",
+    "periodLabel": "征稿",
+    "slug": "zs-mad-contest",
+    "series": "ZS MAD CONTEST",
+    "intro": "ZS-MAD-Club 举办的 MAD 创作比赛。",
+    "subtitle": "ZSMC 2023",
+    "organizer": "ZS-MAD-Club",
+    "description": "共收到 61 份稿件，24 部入围。主办方公布前十名的具体名次，第 11 至 24 名合列。",
+    "logo": "https://i1.hdslb.com/bfs/archive/0efc77bafb57319bcb4dbeaa4ba72c2316687bab.jpg",
+    "announcements": [
+      {
+        "label": "开赛公告",
+        "url": "https://www.bilibili.com/read/cv25104249/"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://www.bilibili.com/opus/837925489275306001",
+        "date": "2023-09-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1 · 虚与实",
+        "url": "https://www.bilibili.com/video/BV1PH4y1X7ho/",
+        "date": "2023-09-07"
+      },
+      {
+        "label": "Day 2 · 少女笑靥如花，倾诉翩跹心绪",
+        "url": "https://www.bilibili.com/video/BV14H4y1X7L4/",
+        "date": "2023-09-08"
+      },
+      {
+        "label": "Day 3 · 故事，娓娓道来",
+        "url": "https://www.bilibili.com/video/BV1Xp4y1L7vR/",
+        "date": "2023-09-09"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "排名赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-zs-mad-contest-23-2eb96b3059db358a",
+        "title": "迷失",
+        "credits": [
+          "匿名"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 5
+        },
+        "note": "匿名投稿，未公开独立链接"
+      }
+    ]
+  }
+}

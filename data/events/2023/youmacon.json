@@ -1,0 +1,29 @@
+{
+  "Youmacon Fan Art Theater 2023": {
+    "start": "2023-11-02",
+    "end": "2023-11-05",
+    "periodLabel": "漫展会期",
+    "slug": "youmacon",
+    "series": "Youmacon Fan Art Theater",
+    "intro": "美国底特律 Youmacon 的 Fan Art Theater 视频竞赛，主办方为作品颁发主题奖与全场大奖。",
+    "subtitle": "",
+    "organizer": "Youmacon",
+    "description": "9 月 30 日截稿。每位作者提交的作品总时长不得超过 15 分钟。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://youma.amvawards.org/#h.q0z5cb6m5hzt"
+      },
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/09/26/youmacon-2023-amv-wettbewerb/",
+        "date": "2023-09-26"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

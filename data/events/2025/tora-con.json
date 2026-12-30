@@ -1,0 +1,182 @@
+{
+  "Tora-Con AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "tora-con",
+    "series": "Tora-Con AMV Contest",
+    "intro": "Tora-Con 在罗切斯特举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Tora-Con",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方决赛与获奖名单",
+        "url": "https://toracon.org/amvwinners"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公布的入围作品及各项获奖结果。",
+    "pending": [
+      {
+        "slot": "na-148dc64fb486a801",
+        "title": "Break Your Vision",
+        "credits": [
+          "GodlyNova"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action",
+          "awards": [
+            "Best In Show"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-794cb6b56b71c6b8",
+        "title": "Masked Chaos",
+        "credits": [
+          "CpAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action",
+          "awards": [
+            "Best Editing Skills"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-06fb4607fe54f930",
+        "title": "Her - Jvke AMV Mix",
+        "credits": [
+          "Zen Alexis M. Dela Peña"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Romance",
+          "awards": [
+            "Artistic Merit"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-1b0962e51a0ab1e2",
+        "title": "MHA - Break My Face AMV",
+        "credits": [
+          "Vocalic"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-b9e10e62d6e0a158",
+        "title": "Finding Each Other",
+        "credits": [
+          "Lelani"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Romance"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-7885261dcf23568f",
+        "title": "Steenbeck",
+        "credits": [
+          "Prostrate Constantly"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Upbeat"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-dd3bea55ee6d8c97",
+        "title": "I Don't Wanna Wait",
+        "credits": [
+          "Anime Darling"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Upbeat"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-8bcf611a27a895d9",
+        "title": "Best Jobros",
+        "credits": [
+          "Vocalic"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Comedy/Parody"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-2fec5ea02b98df8d",
+        "title": "Hetalia! Paint it White!",
+        "credits": [
+          "MalloryC"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Comedy/Parody"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-203e523835111885",
+        "title": "Holding On To What I Haven't Got",
+        "credits": [
+          "GloryQuestor"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-525b86d3c680061e",
+        "title": "WcEva",
+        "credits": [
+          "GloryQuestor"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Trailer/Other",
+          "awards": [
+            "Trailer/Other Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-291ce5f8865b13f9",
+        "title": "Episode: Shinra",
+        "credits": [
+          "ResyAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Trailer/Other"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "J&Y MAD Active Season 2022": {
+    "start": "2022-03-26",
+    "end": "2022-06-15",
+    "periodLabel": "征稿",
+    "slug": "jy-mas",
+    "series": "J&Y MAD Active Season",
+    "intro": "长江大学 J&Y 动漫社后期班发起的社内 MAD 比赛，简称 MAS。",
+    "subtitle": "第三届",
+    "organizer": "长江大学 J&Y 动漫社",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/641954000010215424",
+        "date": "2022-03-26"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

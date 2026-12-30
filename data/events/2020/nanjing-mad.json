@@ -1,0 +1,153 @@
+{
+  "南京高校 MAD 大赛 2020": {
+    "start": "2020-06-28",
+    "end": "",
+    "periodLabel": "征稿",
+    "slug": "nanjing-mad",
+    "series": "南京高校 MAD 大赛",
+    "intro": "南京高校 MAD 研主办，面向各地作者征稿，以入围合集展映作品并公布排名和单项奖。",
+    "subtitle": "第六届",
+    "organizer": "南航流火学生动漫社",
+    "description": "第六届南高由南航流火学生动漫社发布初审通过的 20 部作品，赛后公布前十名和四项单项奖。《斬る》和《终有一日》各获两项单项奖。",
+    "logo": "https://i2.hdslb.com/bfs/archive/0d8ca0747daa3b34845027a5e6014d2bfb7fb83d.jpg",
+    "announcements": [
+      {
+        "label": "赛事预告",
+        "url": "https://www.bilibili.com/read/cv6385283/",
+        "date": "2020-06-11"
+      },
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv6574998/",
+        "date": "2020-06-28"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/read/cv7437235/",
+        "date": "2020-09-01"
+      }
+    ],
+    "collections": [
+      {
+        "label": "初审通过作品",
+        "url": "https://www.bilibili.com/video/BV1H54y1e7ya/",
+        "date": "2020-08-19"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1H54y1e7ya-p2",
+        "title": "evil",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "2"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p3",
+        "title": "It failed after all",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "3"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p4",
+        "title": "嗯！",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "4"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p5",
+        "title": "谎",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "5"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p6",
+        "title": "火时烧",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "6"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p10",
+        "title": "囚笼",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "10"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p11",
+        "title": "三生三世之鬼灭之刃",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "11"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p13",
+        "title": "结城友奈新op",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "13"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p14",
+        "title": "-遇",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "14"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1H54y1e7ya-p15",
+        "title": "斩尽杀绝，这是对一个人最高的重视",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2020-08-19",
+          "listOrder": "15"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      }
+    ]
+  }
+}

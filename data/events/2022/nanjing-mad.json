@@ -1,0 +1,136 @@
+{
+  "南京高校 MAD 大赛 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "征稿",
+    "slug": "nanjing-mad",
+    "series": "南京高校 MAD 大赛",
+    "intro": "南京高校 MAD 研主办，面向各地作者征稿，以入围合集展映作品并公布排名和单项奖。",
+    "subtitle": "第八届",
+    "organizer": "南京高校MAD研",
+    "description": "第八届南京高校 MAD 大赛公开了 22 部初审通过作品。除综合评奖外，另设剧情、动画、静止、意境、动作和情感等单项奖。",
+    "logo": "https://i0.hdslb.com/bfs/article/edc62106c9af7765d38178de76f81e2c436b0bff.png",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/read/cv17066929/",
+        "date": "2022-06-12"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/709464340476985377",
+        "date": "2022-09-24"
+      }
+    ],
+    "collections": [
+      {
+        "label": "初审通过稿件",
+        "url": "https://www.bilibili.com/video/BV1dG41137zL/"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "record-fce8b13b9e4e80",
+        "title": "战场飘红 雏罂花开",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "rankBasis": "公告列序",
+          "rank": 9
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "BV1dG41137zL-p6",
+        "title": "送葬",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2022-09-16",
+          "listOrder": "6"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1dG41137zL-p9",
+        "title": "初次见面的温柔",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2022-09-16",
+          "listOrder": "9"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1dG41137zL-p11",
+        "title": "拯救女朋友新动",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2022-09-16",
+          "listOrder": "11"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1dG41137zL-p12",
+        "title": "WARRIORS",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2022-09-16",
+          "listOrder": "12"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1dG41137zL-p14",
+        "title": "该减速了",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2022-09-16",
+          "listOrder": "14"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1dG41137zL-p17",
+        "title": "复健纯剪被薄纱",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2022-09-16",
+          "listOrder": "17"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1dG41137zL-p19",
+        "title": "雨上晴空",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2022-09-16",
+          "listOrder": "19"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1dG41137zL-p21",
+        "title": "我执我念，不枉轮回再见",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2022-09-16",
+          "listOrder": "21"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      }
+    ]
+  }
+}

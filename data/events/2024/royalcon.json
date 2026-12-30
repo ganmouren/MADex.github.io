@@ -1,0 +1,25 @@
+{
+  "RoyalCon AMV Contest 2024": {
+    "start": "2024-04-20",
+    "end": "2024-04-21",
+    "periodLabel": "漫展会期",
+    "slug": "royalcon",
+    "series": "RoyalCon AMV Contest",
+    "intro": "RoyalCon 在奥地利恩斯举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "RoyalCon",
+    "description": "征稿截止日为 2024-03-30。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/12/28/royalcon-2024-amv-wettbewerb/",
+        "date": "2023-12-28"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "",
+    "scope": "已收录本届赛事资料，参赛名单待补。"
+  }
+}

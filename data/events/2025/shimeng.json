@@ -1,0 +1,199 @@
+{
+  "拾梦祭 2025": {
+    "start": "2025-03-01",
+    "end": "",
+    "periodLabel": "征稿",
+    "slug": "shimeng",
+    "series": "拾梦祭",
+    "intro": "拾沿青主办的 MAD 比赛。参赛者可自由选题，入围作品分日公开，评委另设单项奖。",
+    "subtitle": "第三届 · 亘海拾梦",
+    "organizer": "拾沿青",
+    "description": "最后一届以「亘海拾梦」为题。作品分六天展映，主办方公布了入围前 25 名的分数、最佳情感表达及最佳画面编排奖。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/03/1742032115-1740901320-%E6%8B%BE%E6%A2%A6%E7%A5%AD%E4%B8%93%E6%A0%8F%E5%B0%81%E9%9D%A2-1536x864-1.webp",
+    "announcements": [
+      {
+        "label": "开赛公告",
+        "url": "https://www.bilibili.com/opus/1039576411439890455"
+      },
+      {
+        "label": "延期及公开细则",
+        "url": "https://www.bilibili.com/read/cv41875638/"
+      },
+      {
+        "label": "结果公开",
+        "url": "https://www.bilibili.com/opus/1086401154220294161",
+        "date": "2025-07-06"
+      },
+      {
+        "label": "宣传片 1",
+        "url": "https://www.bilibili.com/video/BV16uKMehEzM/",
+        "date": "2025-02-14"
+      },
+      {
+        "label": "宣传片 2",
+        "url": "https://www.bilibili.com/video/BV1kQA5eLEgH/",
+        "date": "2025-02-16"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第一日：破晓",
+        "url": "https://www.bilibili.com/video/BV1EvKhzHEoB/",
+        "date": "2025-06-23"
+      },
+      {
+        "label": "第二日：清波",
+        "url": "https://www.bilibili.com/video/BV1RDKGztEtP/",
+        "date": "2025-06-24"
+      },
+      {
+        "label": "第三日：流霞",
+        "url": "https://www.bilibili.com/video/BV1EZKnzdEAU/",
+        "date": "2025-06-25"
+      },
+      {
+        "label": "第四日：展翅",
+        "url": "https://www.bilibili.com/video/BV136KfzQE8A/",
+        "date": "2025-06-26"
+      },
+      {
+        "label": "第五日：共赴",
+        "url": "https://www.bilibili.com/video/BV1M3K6zfEfT/",
+        "date": "2025-06-27"
+      },
+      {
+        "label": "第六日：亘古",
+        "url": "https://www.bilibili.com/video/BV1FJ3czUEve/",
+        "date": "2025-06-29"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "shimeng-25-1625d2eb7273",
+        "title": "lijingxianyin",
+        "credits": [
+          "字符数三分钟"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "7.7",
+          "rank": 4,
+          "nominations": [
+            "最佳情感表达",
+            "最佳画面编排"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "shimeng-25-25b28d66c99e",
+        "title": "無聲痛共",
+        "credits": [
+          "世懿",
+          "白辰"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "7.15",
+          "rankRange": "6–10"
+        },
+        "note": ""
+      },
+      {
+        "slot": "shimeng-25-087d57e6a737",
+        "title": "邂逅",
+        "credits": [
+          "秋空雪羽"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6.575",
+          "rankRange": "11–25"
+        },
+        "note": ""
+      },
+      {
+        "slot": "shimeng-25-892ed95e36e2",
+        "title": "四叶草",
+        "credits": [
+          "四月"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6.35",
+          "rankRange": "11–25"
+        },
+        "note": ""
+      },
+      {
+        "slot": "shimeng-25-a105cf9ede8e",
+        "title": "独走の終焉、共鳴の始まり",
+        "credits": [
+          "ZyXiaorui"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6.2125",
+          "rankRange": "11–25"
+        },
+        "note": ""
+      },
+      {
+        "slot": "shimeng-25-3a11e7f6142d",
+        "title": "新时代之扉",
+        "credits": [
+          "天庭nya"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6",
+          "rankRange": "11–25"
+        },
+        "note": ""
+      },
+      {
+        "slot": "shimeng-25-238578aec2c3",
+        "title": "赛马娘x流光似箭",
+        "credits": [
+          "色气儿"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "5.975",
+          "rankRange": "11–25"
+        },
+        "note": ""
+      },
+      {
+        "slot": "shimeng-25-8c5d76483a8e",
+        "title": "绝杀",
+        "credits": [
+          "Jluo"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "5.9125",
+          "rankRange": "11–25"
+        },
+        "note": ""
+      },
+      {
+        "slot": "shimeng-25-fa52f76dd52a",
+        "title": "第二次呼吸",
+        "credits": [
+          "骐shiroal"
+        ],
+        "result": {
+          "status": "参赛",
+          "nominations": [
+            "最佳情感表达"
+          ]
+        },
+        "note": ""
+      }
+    ]
+  }
+}

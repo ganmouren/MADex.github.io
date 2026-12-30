@@ -1,0 +1,668 @@
+{
+  "bilibili MAD 创作大赛 2025": {
+    "start": "2025-03-15",
+    "end": "2025-06-01",
+    "periodLabel": "春季征稿",
+    "slug": "bilibili",
+    "series": "bilibili MAD 创作大赛",
+    "intro": "哔哩哔哩动画区面向 MAD 和 AMV 创作者举办的比赛。部分赛季和风华回战联合征稿，同年各赛季的投稿要求和获奖名单分别列出。",
+    "subtitle": "春季赛与夏季赛",
+    "organizer": "哔哩哔哩动画区",
+    "description": "春季赛于 3 月 15 日至 6 月 1 日征稿，7 月 1 日公布结果。夏季赛与第六届风华回战联办，征稿期为 7 月 6 日至 10 月 15 日，11 月 14 日公布获奖名单。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/03/1742021348-1.webp",
+    "announcements": [
+      {
+        "label": "春季赛征稿公告",
+        "url": "https://www.bilibili.com/opus/1044515928784502801",
+        "date": "2025-03-15"
+      },
+      {
+        "label": "春季赛获奖作品展映",
+        "url": "https://www.bilibili.com/blackboard/era/MADfes2025sp.html"
+      },
+      {
+        "label": "春季赛结果公告",
+        "url": "https://www.bilibili.com/opus/1084639577690341401",
+        "date": "2025-07-01"
+      },
+      {
+        "label": "夏季赛征稿公告",
+        "url": "https://madproducer.cn/archives/2097",
+        "date": "2025-07-06"
+      },
+      {
+        "label": "夏季赛获奖名单",
+        "url": "https://www.bilibili.com/blackboard/era/MADfes2025sm.html"
+      },
+      {
+        "label": "夏季赛投稿调整与延期",
+        "url": "https://www.bilibili.com/read/cv42802599/",
+        "date": "2025-08-24"
+      },
+      {
+        "label": "夏季赛结果公告",
+        "url": "https://www.bilibili.com/read/cv43734390/",
+        "date": "2025-11-14"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "征稿评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "bb25-su-4",
+        "title": "「烟花/AMV/4K/120FPS」：致那个没能成为的自己【AMV/MAD大赛2025夏季赛】",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-5",
+        "title": "转角之后（After the Bend.)",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-7",
+        "title": "还能回到，学习“回旋”的那一天吗？",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-10",
+        "title": "IN MY ZONE",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-15",
+        "title": "『新海诚/𝑀𝐴𝐷』“你与我 像是能跨越世间任何距离” -  【𝙇𝙤𝙨𝙚 𝙔𝙤𝙪 𝙉𝙤𝙬】",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-18",
+        "title": "主 与 仆",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-19",
+        "title": "【章鱼噼的原罪/剧情MAD】在世界的一隅哭泣、微笑，然后活下去吧 「never」",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-21",
+        "title": "【魔圆𝐌𝐀𝐃】“世界不会原谅她。”",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-23",
+        "title": "一个名字，两世因缘，归属两个偶遇的灵魂【凡人修仙传/ASMV】",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-29",
+        "title": "【假面骑士ZEZTZ//开播纪念】夺回「梦想」",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-30",
+        "title": "【MMV/MAD】\"电锯人チェンソーマン\"",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-37",
+        "title": "【MAD/伦太郎个人向/诗超绊】交织的剑与诗",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-38",
+        "title": "【现视妍/MVC/综漫MEP】落夏",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-42",
+        "title": "【桃健/胆大党MAD/boyfriend】所以胆大党其实是一部恋爱番对吗？",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-44",
+        "title": "【静止画MAD/伤物语】这是关于 救赎的故事",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-46",
+        "title": "【假面骑士加布/mad】六兆年と一夜物語",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-49",
+        "title": "【MAD/假面骑士加布】从彼方的宇宙中逃逸而出吧",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-55",
+        "title": "【静止系/彻夜之歌】幽灵东京",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-56",
+        "title": "【秦时明月//静止】明朝少年邀同醉，白头人间何处你",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-63",
+        "title": "由我来驾驶五条悟【EDIT/AMV/MEP】【Anar - Bulkz】",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-67",
+        "title": "【beastars/微恐】不要温和地走入那个良夜",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-68",
+        "title": "【AMV|闪光的哈萨维】Möbius/Mobius",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-69",
+        "title": "【青之箱MAD】爱我还是她",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-70",
+        "title": "【君名 𝑴𝑨𝑫】念念不忘，必有回响 | 𝑩𝒂𝒃𝒚 𝑰'𝒎 𝒍𝒆𝒂𝒗𝒊𝒏𝒈",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-76",
+        "title": "【新时代之门/MAD】2001年的回响【风华回战高校赛道】",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-77",
+        "title": "【七月新番混剪/风华回战】给过往一双翅膀，然后向着明天！",
+        "credits": [
+          "ohhana丶"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-su-79",
+        "title": "“混乱……我们的世界只是一场模拟。”《万神殿》",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "夏季赛",
+          "awards": [
+            "新人≠新手奖·必得奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-20",
+        "title": "【预告风MAD】闪光的哈萨维",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-21",
+        "title": "当Luther碰上赛博朋克",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-22",
+        "title": "【Savage_咒术回战】“领 域 展 开”",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-23",
+        "title": "【魔圆】“在我们苟活的地狱之中，悲叹不已”",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-24",
+        "title": "【MV】当华语经典歌曲遇上日本新（并非）动画",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-25",
+        "title": "【MAD/丰川祥子】所以我放弃了音乐",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-26",
+        "title": "【关于地球的运动/MAD】置我于死地者 必将赐我以后生",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-27",
+        "title": "【Ave Mujica/若叶睦/丰川祥子/MAD】《床》",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-29",
+        "title": "【黑子的篮球|青黄】诀别书-年少不更事 回首已惘然",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-30",
+        "title": "[sonny boy]Beast That Shouted Love At the Heart Of the World.",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-31",
+        "title": "【世界本就没有公平可言】",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-32",
+        "title": "【GBC｜MAD】\"I wanna chAngE\"",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-33",
+        "title": "【芦毛灰姑娘/剧情MAD】既然是灰姑娘的故事「小栗帽/赛马娘」",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-35",
+        "title": "[辛美尔/芙莉莲]\"I wanna see you in my dreames\"",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-36",
+        "title": "[Eyes On Me] 辛梅尔×芙莉莲 双视角 || 我们并不存在于梦中",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-37",
+        "title": "[𝒮ℴ𝓁ℴ ℒℯ𝓋ℯ𝓁𝒾𝓃𝑔 𝒜ℳ𝒱]ℋℯ𝒶𝓋𝓎 𝐼𝓈 𝓉𝒽ℯ 𝒞𝓇ℴ𝓌𝓃",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-38",
+        "title": "「4k/MAD」“遇见你我不再孑然一身”",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-39",
+        "title": "【Girls Band Cry/MAD】致我们的另一个童话",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-41",
+        "title": "【Mygo\\素祥\\剧情mad】究竟要流多少眼泪 才能够做你的宝贝",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "bb25-sp-42",
+        "title": "【全修。MAD/Da Capo】如果难以说出再见",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "春季赛",
+          "awards": [
+            "新人≠新手奖"
+          ]
+        },
+        "note": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "主办好可爱 AMV 周烧乐子大赛 2025": {
+    "start": "2025-11-21",
+    "end": "2025-11-28",
+    "periodLabel": "原定赛期",
+    "slug": "icic",
+    "series": "主办好可爱 AMV 周烧乐子大赛",
+    "intro": "参赛者在一周内完成 AMV 剪辑的趣味比赛。",
+    "subtitle": "ICIC-1 · 已取消",
+    "organizer": "神秘打牌男",
+    "description": "第一届原定 11 月 21 日至 28 日举行。主办方因报名人数不足宣布取消。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/10/1760707030-77cdb7b50f8fd2db66b025426e586f6b13222386.jpg@720w_404h_1e_1c.avif",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/1124660465182441475"
+      },
+      {
+        "label": "赛事公告与取消说明",
+        "url": "https://madproducer.cn/archives/2191",
+        "date": "2025-10-17"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "cancelled",
+    "scope": "已取消"
+  }
+}

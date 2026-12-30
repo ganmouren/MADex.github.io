@@ -1,0 +1,47 @@
+{
+  "MIDSUMMER MAD FESTIVAL 2025": {
+    "start": "2025-08-10",
+    "end": "2025-08-11",
+    "periodLabel": "展映",
+    "slug": "mdsm",
+    "series": "MIDSUMMER MAD FESTIVAL",
+    "intro": "HAKONIWA CREATORSRING 举办的夏季影像展。作者可在不同平台投稿，主办方通过直播集中放映。",
+    "subtitle": "MDSM AWARDS · PLAY WITH US!",
+    "organizer": "HAKONIWA CREATORSRING",
+    "description": "本届分两晚展映，42 组创作者参加。MDSM AWARDS 评出最有价值剪辑师、五项风格奖和观众选择奖，未设总排名。合作稿只参加展映，往年创作也可参赛。",
+    "logo": "https://cdn-ak.f.st-hatena.com/images/fotolife/H/HAKONIWA_CREATORSRING/20250618/20250618230429.png",
+    "announcements": [
+      {
+        "label": "征集规则、参展名单与获奖者",
+        "url": "https://hakoniwa-creatorsring.hateblo.jp/entry/MDSM2025",
+        "date": "2025-03-01"
+      },
+      {
+        "label": "获奖作者与作品对照（AMV JAPAN）",
+        "url": "https://amv-japan.org/contest/midsummer-mad-festival-2025-results",
+        "date": "2025-08-17"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLkj0UeRuzyPruO98Mxb4PiwMHziwty7r4"
+      },
+      {
+        "label": "Day 1 展映",
+        "url": "https://www.youtube.com/live/9ysGjaTBk4Q",
+        "date": "2025-08-10",
+        "daily": true
+      },
+      {
+        "label": "Day 2 展映",
+        "url": "https://www.youtube.com/live/n6ID-GA6ttM",
+        "date": "2025-08-11",
+        "daily": true
+      }
+    ],
+    "region": "日本",
+    "format": "",
+    "scope": ""
+  }
+}

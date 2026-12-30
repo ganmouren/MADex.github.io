@@ -1,0 +1,25 @@
+{
+  "LEVEL UP Salzburg AMV Contest 2026": {
+    "start": "2026-05-23",
+    "end": "2026-05-24",
+    "periodLabel": "漫展会期",
+    "slug": "level-up-salzburg",
+    "series": "LEVEL UP Salzburg AMV Contest",
+    "intro": "LEVEL UP Salzburg 在奥地利萨尔茨堡举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "LEVEL UP Salzburg",
+    "description": "持有效活动门票的参赛者可在 AMV 与 GMV 中选择一种形式，提交一部作品。已经发布的作品也可以参赛，投稿截至 5 月 10 日。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2026/04/16/level-up-2026-amv-wettbewerb/",
+        "date": "2026-04-16"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "作品评选",
+    "scope": ""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Anirevo Vancouver AMV Contest 2024": {
+    "start": "2024-08-09",
+    "end": "2024-08-11",
+    "periodLabel": "漫展会期",
+    "slug": "anirevo-vancouver",
+    "series": "Anirevo Vancouver AMV Contest",
+    "intro": "Anirevo Vancouver 在温哥华举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anirevo Vancouver",
+    "description": "AMV 征稿截止日为 2024-07-25。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方赛事公告",
+        "url": "https://vancouver.animerevolution.ca/2024/06/29/contests-and-events-update/",
+        "date": "2024-06-29"
+      },
+      {
+        "label": "会期公告",
+        "url": "https://vancouver.animerevolution.ca/2023/12/01/grab-your-early-bird-passes-to-anirevo-summer-2024/",
+        "date": "2023-12-01"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": "已收录本届赛事资料，参赛名单待补。"
+  }
+}

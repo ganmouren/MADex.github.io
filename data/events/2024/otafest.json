@@ -1,0 +1,34 @@
+{
+  "Otafest AMV Contest 2024": {
+    "start": "2024-05-10",
+    "end": "2024-05-12",
+    "periodLabel": "漫展会期",
+    "slug": "otafest",
+    "series": "Otafest AMV Contest",
+    "intro": "Otafest 在卡尔加里举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Otafest",
+    "description": "征稿截止日为 2024-04-05。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/02/29/otafest-2024-amv-wettbewerb/",
+        "date": "2024-02-29"
+      },
+      {
+        "label": "主办方征稿与赛果",
+        "url": "https://www.animemusicvideos.org/forum/viewtopic.php?t=133676",
+        "date": "2024-02-21"
+      },
+      {
+        "label": "历年会期记录",
+        "url": "https://stats.otafest.com/"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": ""
+  }
+}

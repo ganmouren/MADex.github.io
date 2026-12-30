@@ -1,0 +1,28 @@
+{
+  "AMV Awards 2025": {
+    "start": "",
+    "end": "2026-01-04",
+    "periodLabel": "截稿",
+    "slug": "amv-awards",
+    "series": "AMV Awards",
+    "intro": "AMV France 举办的作品评选，可提交此前公开的作品，由评委评选并发表排名。",
+    "subtitle": "",
+    "organizer": "AMV France",
+    "description": "协会年度评选允许已公开作品参赛，54 部作品同时公布评委总榜和观众榜。收稿截至 2026 年 1 月 4 日，按主办方标注归入 2025 届。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.amv-france.com/fr/contest/62"
+      },
+      {
+        "label": "官方排名与作品",
+        "url": "https://www.amv-france.com/fr/contest/62/result"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

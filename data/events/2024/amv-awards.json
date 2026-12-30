@@ -1,0 +1,34 @@
+{
+  "AMV Awards 2024": {
+    "start": "2024-11-09",
+    "end": "2024-12-29",
+    "periodLabel": "征稿公告至截稿",
+    "slug": "amv-awards",
+    "series": "AMV Awards",
+    "intro": "AMV France 举办的作品评选，可提交此前公开的作品，由评委评选并发表排名。",
+    "subtitle": "第一届",
+    "organizer": "AMV France",
+    "description": "",
+    "logo": "https://www.amv-france.com/images/contest/amw-award-2024.png",
+    "announcements": [
+      {
+        "label": "赛事说明",
+        "url": "https://www.amv-france.com/en/contest/56"
+      },
+      {
+        "label": "正式排名",
+        "url": "https://www.amv-france.com/en/contest/56/result",
+        "date": "2025-01-26"
+      },
+      {
+        "label": "赛果公告",
+        "url": "https://www.amv-france.com/en/news/2",
+        "date": "2025-01-26"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

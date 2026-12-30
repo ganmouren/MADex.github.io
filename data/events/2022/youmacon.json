@@ -1,0 +1,24 @@
+{
+  "Youmacon Fan Art Theater 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "youmacon",
+    "series": "Youmacon Fan Art Theater",
+    "intro": "美国底特律 Youmacon 的 Fan Art Theater 视频竞赛，主办方为作品颁发主题奖与全场大奖。",
+    "subtitle": "",
+    "organizer": "Youmacon",
+    "description": "收录官方公布的当届获奖作品。奖项保留原文。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届赛果",
+        "url": "https://youma.amvawards.org/#h.1nez4qagqr9i"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

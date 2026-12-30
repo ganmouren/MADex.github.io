@@ -1,0 +1,92 @@
+{
+  "Anime Festival Orlando AMV Contest 2023": {
+    "start": "2023-06-16",
+    "end": "2023-06-18",
+    "periodLabel": "漫展会期",
+    "slug": "anime-festival-orlando",
+    "series": "Anime Festival Orlando AMV Contest",
+    "intro": "Anime Festival Orlando 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Festival Orlando",
+    "description": "本届收到超过 76 件投稿，主办方安排 26 件作品现场展映。获奖名单中另有未展映作品。",
+    "logo": "https://www.eventeny.com/event-pics/4454-cover-9ntxnfxmjgvq1670196765-1200.jpg",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://afo.amvawards.org/#h.etgzkhoudcrn"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.eventeny.com/events/animefestivalorlando2023-4454/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-0ffed312d0347ae",
+        "title": "The Tragedy of Finis",
+        "credits": [
+          "EccentricPeacock"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Best Local Entry"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-f1a5e5c8af53c6f",
+        "title": "nakahara chuuya a lone sheep",
+        "credits": [
+          "rivalsPhD"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-ac538d0e2a0d1bf",
+        "title": "It Almost Worked (TV Girl) - Death Note AMV",
+        "credits": [
+          "0_0ghostkai"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-124dc08dceea21d",
+        "title": "Blue World",
+        "credits": [
+          "Triton"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-e7d003abea0f206",
+        "title": "Wish You The Best",
+        "credits": [
+          "NBXD"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

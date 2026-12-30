@@ -1,0 +1,36 @@
+{
+  "SWUST K.ing 暑假庆典 MAD 比赛 2022": {
+    "start": "2022-07-14",
+    "end": "2022-08-12",
+    "periodLabel": "征稿",
+    "slug": "swust-summer",
+    "series": "SWUST K.ing 暑假庆典 MAD 比赛",
+    "intro": "西南科技大学 K.ing 动漫社工作室在暑假举办的 MAD 视频制作比赛。",
+    "subtitle": "七夕庆典",
+    "organizer": "SWUST K.ing 动漫社工作室",
+    "description": "",
+    "logo": "https://i1.hdslb.com/bfs/archive/b0fd34c7838d1e0ed475269022b1236e8e5adea2.jpg",
+    "announcements": [
+      {
+        "label": "七夕庆典征稿",
+        "url": "https://www.bilibili.com/opus/678158199169220672",
+        "date": "2022-07-02"
+      },
+      {
+        "label": "暑假庆典结果",
+        "url": "https://www.bilibili.com/opus/697128571451211781",
+        "date": "2022-08-22"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛合集",
+        "url": "https://www.bilibili.com/video/BV1Na411d7E9/",
+        "date": "2022-08-17"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "AVCon AMV Competition 2024": {
+    "start": "2024-06-28",
+    "end": "2024-06-30",
+    "periodLabel": "漫展会期",
+    "slug": "avcon",
+    "series": "AVCon AMV Competition",
+    "intro": "AVCon 在阿德莱德举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "AVCon",
+    "description": "比赛采用预报名制，主办方在展会期间放映参赛作品。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方征稿章程",
+        "url": "https://www.avcon2024.avcon.org.au/content/competitions/amv-competition/"
+      },
+      {
+        "label": "官方会期说明",
+        "url": "https://www.avcon2024.avcon.org.au/frequently-asked-questions/"
+      }
+    ],
+    "collections": [],
+    "region": "澳大利亚",
+    "format": "",
+    "scope": "已收录本届赛事资料，参赛名单待补。"
+  }
+}

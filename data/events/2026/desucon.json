@@ -1,0 +1,81 @@
+{
+  "Desucon AMV Contest 2026": {
+    "start": "2026-06-12",
+    "end": "2026-06-14",
+    "periodLabel": "漫展会期",
+    "slug": "desucon",
+    "series": "Desucon AMV Contest",
+    "intro": "Desucon 在芬兰举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Desucon",
+    "description": "本届现场投票共 543 票。评委公布了修订后的前 15 名，现场票数和评委名次分别计算。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "本届活动",
+        "url": "https://desucon.fi/desucon2026/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://desucon.fi/desucon2026/tulokset/"
+      },
+      {
+        "label": "评委前 15 名（修订版）",
+        "url": "https://desucon.fi/media/uploads/tuomareiden_top15_korjattu.png"
+      },
+      {
+        "label": "观众票数",
+        "url": "https://desucon.fi/media/uploads/yleis%C3%B6%C3%A4%C3%A4net.jpg"
+      }
+    ],
+    "collections": [
+      {
+        "label": "决赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLRXEygmQMiYE"
+      }
+    ],
+    "region": "芬兰",
+    "format": "评奖",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu-bb7f2117dbd51a835",
+        "title": "String Theory",
+        "credits": [
+          "Lozzi"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "观众 53 票",
+          "rankBasis": "评委总分",
+          "rank": 4
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-417bd5b54711f3ddc",
+        "title": "Drag Path",
+        "credits": [
+          "luruplays"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "观众 6 票"
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-7d1ab43e5e425a5a6",
+        "title": "To You",
+        "credits": [
+          "WhiteDex"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "观众 5 票"
+        },
+        "note": ""
+      }
+    ]
+  }
+}

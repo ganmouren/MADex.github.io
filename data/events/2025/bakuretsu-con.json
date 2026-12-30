@@ -1,0 +1,50 @@
+{
+  "Bakuretsu Con AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "bakuretsu-con",
+    "series": "Bakuretsu Con AMV Contest",
+    "intro": "Bakuretsu Con 在佛蒙特州科尔切斯特举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Bakuretsu Con",
+    "description": "按剧情、动作、抒情、欢快、其他和喜剧六组展映。各组设优胜奖，另评全场最佳。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2025 年入围与获奖名单",
+        "url": "https://bakuretsu.amvawards.org/#h.mc090sxct8go"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-cc591166cc4dab327",
+        "title": "God valley",
+        "credits": [
+          "Ravv"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "ACTION"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-73d821a4ffdb22d46",
+        "title": "Red Alert",
+        "credits": [
+          "cocopan"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "SENTIMENTAL"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

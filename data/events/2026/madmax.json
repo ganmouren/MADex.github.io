@@ -1,0 +1,299 @@
+{
+  "MADMAX 2026": {
+    "start": "2026-12-22",
+    "end": "2026-12-29",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "winner": "left",
+        "status": "ALINCO 未提出，Kumiko 不战而胜",
+        "eventDate": "2026-12-22",
+        "left": [
+          {
+            "title": "瞳に映る物語",
+            "author": "Kumiko",
+            "workId": "sm47199185"
+          }
+        ],
+        "right": [
+          {
+            "title": "",
+            "author": "ALINCO"
+          }
+        ]
+      },
+      {
+        "day": "Day 2-1",
+        "winner": "left",
+        "eventDate": "2026-12-23",
+        "left": [
+          {
+            "title": "COLORLESS",
+            "author": "詩衣音",
+            "workId": "BV1CsU7zfEJ7",
+            "votes": 49
+          }
+        ],
+        "right": [
+          {
+            "title": "麦穂は、風のなかに——",
+            "author": "vtkee",
+            "workId": "BV1nQUDznE1b",
+            "votes": 42
+          }
+        ]
+      },
+      {
+        "day": "Day 2-2",
+        "winner": "right",
+        "eventDate": "2026-12-23",
+        "left": [
+          {
+            "title": "美食家 三虎",
+            "author": "TGGZLZ",
+            "workId": "BV1JVSsz5EHd",
+            "votes": 35
+          }
+        ],
+        "right": [
+          {
+            "title": "海与花束",
+            "author": "-Kira-R",
+            "workId": "BV1aMUQzzEne",
+            "votes": 60
+          }
+        ]
+      },
+      {
+        "day": "Day 3-1",
+        "status": "双方未提出，比赛取消",
+        "eventDate": "2026-12-24",
+        "left": [
+          {
+            "title": "",
+            "author": "零月无痕"
+          }
+        ],
+        "right": [
+          {
+            "title": "",
+            "author": "月鹿DRILL"
+          }
+        ]
+      },
+      {
+        "day": "Day 3-2",
+        "winner": "right",
+        "eventDate": "2026-12-24",
+        "left": [
+          {
+            "title": "供花。",
+            "author": "ゼロ剪塵",
+            "workId": "sm47210259",
+            "votes": 15
+          }
+        ],
+        "right": [
+          {
+            "title": "蝶々結び",
+            "author": "予告くん",
+            "workId": "BV1ERSVz2E66",
+            "votes": 56
+          }
+        ]
+      },
+      {
+        "day": "Day 4-1",
+        "winner": "left",
+        "eventDate": "2026-12-25",
+        "left": [
+          {
+            "title": "凪",
+            "author": "Oxoxxidane",
+            "workId": "BV1RoSuzfEbJ",
+            "votes": 49
+          }
+        ],
+        "right": [
+          {
+            "title": "apeiria",
+            "author": "ShanaZz",
+            "workId": "BV1MTShzCE5b",
+            "votes": 13
+          }
+        ]
+      },
+      {
+        "day": "Day 4-2",
+        "winner": "left",
+        "eventDate": "2026-12-25",
+        "left": [
+          {
+            "title": "好都合に未完成",
+            "author": "表表表面",
+            "workId": "BV1iGSuzfE6T",
+            "votes": 34
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】 “  ” 【青い空のカミュ】",
+            "author": "群青色的顔料",
+            "workId": "BV1LwSGzPEVq",
+            "votes": 30
+          }
+        ]
+      },
+      {
+        "day": "Day 5-1",
+        "winner": "right",
+        "eventDate": "2026-12-26",
+        "left": [
+          {
+            "title": "終末。",
+            "author": "sAlmOn",
+            "workId": "sm47211030",
+            "votes": 13
+          }
+        ],
+        "right": [
+          {
+            "title": "線は、僕らを描く",
+            "author": "MOTA",
+            "workId": "sm47210750",
+            "votes": 56
+          }
+        ]
+      },
+      {
+        "day": "Day 5-2",
+        "winner": "right",
+        "eventDate": "2026-12-26",
+        "left": [
+          {
+            "title": "桜並木ストーリー",
+            "author": "鮮血與榮耀",
+            "workId": "BV1gzS4zNEHu",
+            "votes": 21
+          }
+        ],
+        "right": [
+          {
+            "title": "if~prelude",
+            "author": "詩月",
+            "workId": "BV1vvSJzREyE",
+            "votes": 38
+          }
+        ]
+      },
+      {
+        "day": "Day 6-1",
+        "winner": "right",
+        "eventDate": "2026-12-27",
+        "left": [
+          {
+            "title": "Calendula in a Dream",
+            "author": "И愛ЯЦ",
+            "workId": "sm47216425",
+            "votes": 33
+          }
+        ],
+        "right": [
+          {
+            "title": "日常に生きる少女",
+            "author": "ND-NHK",
+            "workId": "BV182SJzjEVL",
+            "votes": 41
+          }
+        ]
+      },
+      {
+        "day": "Day 6-2",
+        "status": "赛果待公布",
+        "eventDate": "2026-12-27",
+        "left": [
+          {
+            "title": "おかえりの在り処",
+            "author": "れーぜろ",
+            "workId": "sm47221402"
+          }
+        ],
+        "right": [
+          {
+            "title": "燦々、空想。",
+            "author": "ビッド",
+            "workId": "sm47221454"
+          }
+        ]
+      },
+      {
+        "day": "Day 7",
+        "status": "赛果待公布",
+        "eventDate": "2026-12-28",
+        "left": [
+          {
+            "title": "Catch Wave",
+            "author": "奈无ナイウ",
+            "workId": "sm47221494"
+          }
+        ],
+        "right": [
+          {
+            "title": "Alice,Ailing Alice",
+            "author": "北穆__",
+            "workId": "sm47221527"
+          }
+        ]
+      },
+      {
+        "day": "Day 8",
+        "winner": "right",
+        "status": "ブラマン 未提出，ぼっくり 不战而胜",
+        "eventDate": "2026-12-29",
+        "left": [
+          {
+            "title": "",
+            "author": "ブラマン"
+          }
+        ],
+        "right": [
+          {
+            "title": "彗星起源感覚",
+            "author": "ぼっくり",
+            "workId": "sm47232232"
+          }
+        ]
+      }
+    ],
+    "slug": "madmax",
+    "series": "MADMAX",
+    "intro": "日本的静止画 MAD 对战赛。每组作品同时公开，由观众投票决定胜负。赛程按日编排，作者的连胜记录还关系到赛事称号。",
+    "subtitle": "静止画 MAD 对战 · 12 月 22 日至 29 日",
+    "organizer": "ぐんま",
+    "description": "本届安排了八天、十三场静止画 MAD 对决。主办方按场次在 Niconico 发布作品，观众投票决定每场胜负。页面按日本当地展映日期排列。",
+    "logo": "https://www7b.biglobe.ne.jp/~visitor/mad_max/2026.png",
+    "announcements": [
+      {
+        "label": "赛事官网",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/mad_max2026.html"
+      },
+      {
+        "label": "连胜与称号规则",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/mad_starr.html"
+      },
+      {
+        "label": "对阵、作品与票数",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/battle.html"
+      },
+      {
+        "label": "参加者募集",
+        "url": "https://twipla.jp/events/735936"
+      }
+    ],
+    "collections": [],
+    "region": "日本",
+    "format": "一对一对战",
+    "scope": ""
+  }
+}

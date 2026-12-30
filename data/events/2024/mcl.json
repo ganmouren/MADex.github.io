@@ -1,0 +1,45 @@
+{
+  "MAD CONTEST LIVE 2024": {
+    "start": "2024-04-27",
+    "end": "2024-09-30",
+    "periodLabel": "征稿",
+    "slug": "mcl",
+    "series": "MAD CONTEST LIVE",
+    "intro": "由てんくん发起的日本 MAD 与 AMV 比赛，作者向 YouTube 投稿，评委分组打分。不同届次的组别以当年公告为准。",
+    "subtitle": "第7届",
+    "organizer": "てんくん",
+    "description": "第七届设 Heaven 和 Hell 两种参加方式。Heaven 只展映，不评分。Hell 分剪辑组和静止画组，三位评委分别按百分制给分，合计满分 300 分。按主办方的安排，每组前十部完整放映，其余作品剪成集锦。",
+    "logo": "https://i.ytimg.com/vi/3TnXK1OmLCA/hqdefault.jpg",
+    "announcements": [
+      {
+        "label": "主办方赛事介绍",
+        "url": "https://mcl-mad-contest-live.webnode.jp/"
+      },
+      {
+        "label": "主办方征稿与评分规则",
+        "url": "https://www.youtube.com/watch?v=3TnXK1OmLCA",
+        "date": "2024-04-27"
+      },
+      {
+        "label": "第七届静止画组参赛手记",
+        "url": "https://note.com/blaamaan_mad/n/n2bd8c5209611",
+        "date": "2024-10-16"
+      },
+      {
+        "label": "《瑠璃の双子》参赛手记",
+        "url": "https://note.com/sitto748/n/nea387d646585",
+        "date": "2024-11-03"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Heaven & Hell 展映与评审结果",
+        "url": "https://www.youtube.com/watch?v=G8EZwCZBHJA",
+        "date": "2024-10-26"
+      }
+    ],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "仅列有当届参赛依据的公开作品，尚缺完整名单。"
+  }
+}

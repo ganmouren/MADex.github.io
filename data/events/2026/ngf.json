@@ -1,0 +1,80 @@
+{
+  "Novel Game Festival 2026": {
+    "start": "2026-01-31",
+    "end": "2026-02-08",
+    "periodLabel": "展映",
+    "slug": "ngf",
+    "series": "Novel Game Festival",
+    "intro": "日本的视觉小说静止画 MAD 展映活动。作者选取商业、同人或手机平台的文字冒险游戏制作短片，主办方按日发布。",
+    "subtitle": "NGF 3rd",
+    "organizer": "Pluvia / NGF 運営",
+    "description": "第三回于 1 月 31 日和 2 月 1、7、8 日分四天展映，每天三部作品。作品编号表示公开顺序，本届未设排名。总集篇于 2 月 15 日公开。",
+    "logo": "https://static.wixstatic.com/media/7828bb_4aef47592d0a457894ad084a0ac94951~mv2.png/v1/fill/w_1743,h_609,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/ngf_top.png",
+    "announcements": [
+      {
+        "label": "活动官网",
+        "url": "https://madevent6.wixsite.com/novelgamefes2026"
+      },
+      {
+        "label": "参加者募集",
+        "url": "https://twipla.jp/events/697854"
+      },
+      {
+        "label": "官方 X",
+        "url": "https://x.com/ErgMadevent"
+      }
+    ],
+    "collections": [
+      {
+        "label": "四日作品索引",
+        "url": "https://madevent6.wixsite.com/novelgamefes2026/ngf3rd-day1"
+      },
+      {
+        "label": "Niconico 合集",
+        "url": "https://www.nicovideo.jp/mylist/79171128"
+      },
+      {
+        "label": "总集篇",
+        "url": "https://www.nicovideo.jp/watch/sm45951903",
+        "date": "2026-02-15"
+      },
+      {
+        "label": "总集篇 · YouTube",
+        "url": "https://youtu.be/tRMzgirxQoc",
+        "date": "2026-02-15"
+      },
+      {
+        "label": "后夜祭",
+        "url": "https://live.nicovideo.jp/watch/lv349831822",
+        "date": "2026-02-15"
+      },
+      {
+        "label": "Day 1 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLjh1k07_yUnT3XdJLv67C9LZMrn46nZkE",
+        "date": "2026-01-31",
+        "daily": true
+      },
+      {
+        "label": "Day 2 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLjh1k07_yUnR1AMavLIDvP43Y2_K9v3jp",
+        "date": "2026-02-01",
+        "daily": true
+      },
+      {
+        "label": "Day 3 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLjh1k07_yUnR1nwd8Rpmu_L4LNNhNwCSG",
+        "date": "2026-02-07",
+        "daily": true
+      },
+      {
+        "label": "Day 4 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLjh1k07_yUnTQBdy0Up3E6-lLMaytkHlr",
+        "date": "2026-02-08",
+        "daily": true
+      }
+    ],
+    "region": "日本",
+    "format": "展映",
+    "scope": ""
+  }
+}

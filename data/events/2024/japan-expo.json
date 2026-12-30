@@ -1,0 +1,39 @@
+{
+  "Japan Expo AMV Contest 2024": {
+    "start": "",
+    "end": "2024-07-03",
+    "periodLabel": "交稿截止",
+    "slug": "japan-expo",
+    "series": "Japan Expo AMV Contest",
+    "intro": "由 AMV France 为法国 Japan Expo 举办。评审选出入围作品并排名，展会现场另设观众投票。",
+    "subtitle": "",
+    "organizer": "AMV France",
+    "description": "",
+    "logo": "https://www.amv-france.com/images/contest/je2024.png",
+    "announcements": [
+      {
+        "label": "赛事说明",
+        "url": "https://www.amv-france.com/en/contest/53"
+      },
+      {
+        "label": "正式排名",
+        "url": "https://www.amv-france.com/en/contest/53/result",
+        "date": "2024-07-14"
+      },
+      {
+        "label": "入围说明",
+        "url": "https://www.amv-france.com/en/news/3",
+        "date": "2024-07-05"
+      }
+    ],
+    "collections": [
+      {
+        "label": "B 站入围作品合集",
+        "url": "https://www.bilibili.com/video/BV11Raoe5ESA/"
+      }
+    ],
+    "region": "法国",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

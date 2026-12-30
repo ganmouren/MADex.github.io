@@ -1,0 +1,86 @@
+{
+  "成都 MAD 大赛 2023": {
+    "start": "",
+    "end": "2023-06-23",
+    "periodLabel": "征稿",
+    "slug": "chengdu-mad",
+    "series": "成都 MAD 大赛",
+    "intro": "成都地区发起的 MAD、AMV 创作比赛，在哔哩哔哩分日展映入围作品。",
+    "subtitle": "第二届",
+    "organizer": "",
+    "description": "",
+    "logo": "https://i0.hdslb.com/bfs/article/2f8b2229ff265b8067259308541d80b47914088c.png",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/read/cv21376940/",
+        "date": "2023-01-24"
+      },
+      {
+        "label": "延期通知",
+        "url": "https://www.bilibili.com/read/cv23368285/",
+        "date": "2023-04-28"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/836333224660566245",
+        "date": "2023-09-01"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1",
+        "url": "https://www.bilibili.com/video/BV1mF411C7NA/",
+        "date": "2023-08-26",
+        "daily": true
+      },
+      {
+        "label": "Day 2",
+        "url": "https://www.bilibili.com/video/BV1nm4y1u7Xv/",
+        "date": "2023-08-27",
+        "daily": true
+      },
+      {
+        "label": "Day 3",
+        "url": "https://www.bilibili.com/video/BV1Pz4y1g7gQ/",
+        "date": "2023-08-28",
+        "daily": true
+      },
+      {
+        "label": "Day 4",
+        "url": "https://www.bilibili.com/video/BV1h94y1z7kn/",
+        "date": "2023-08-29",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "record-3e336f72665d55",
+        "title": "ttk again！",
+        "credits": [
+          "大猫096"
+        ],
+        "result": {
+          "status": "入围",
+          "rankRange": "11–26"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-304cab568e1641",
+        "title": "自我了结",
+        "credits": [
+          "Shiki-daisiki"
+        ],
+        "result": {
+          "status": "入围",
+          "rankRange": "11–26"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

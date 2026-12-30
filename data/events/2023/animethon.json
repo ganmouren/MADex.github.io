@@ -1,0 +1,28 @@
+{
+  "Animethon AMV Contest 2023": {
+    "start": "2023-07-14",
+    "end": "2023-07-16",
+    "periodLabel": "漫展会期",
+    "slug": "animethon",
+    "series": "Animethon AMV Contest",
+    "intro": "Animethon 在埃德蒙顿举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Animethon",
+    "description": "常规 AMV 稿件时长须在 1 至 6 分钟之间。",
+    "logo": "https://asapa.ca/animethon/2023/images/logo_animethon_2023.png",
+    "announcements": [
+      {
+        "label": "当届征稿章程",
+        "url": "https://asapa.ca/animethon/2023/amv-contest"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://asapa.ca/animethon/2023/"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": ""
+  }
+}

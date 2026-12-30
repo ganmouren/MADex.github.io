@@ -1,0 +1,91 @@
+{
+  "Anime Central AMV Contest 2020": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-central",
+    "series": "Anime Central AMV Contest",
+    "intro": "Anime Central 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Central",
+    "description": "主办方列出六个组别的获奖与入围作品，另列评委选择奖及全场最佳。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2020 年获奖及入围名单",
+        "url": "https://acen.amvawards.org/#h.9ovoylxuk7qx"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "credit-e7996d3b5cbf",
+        "title": "Emiya and Rin Make Your Move",
+        "credits": [
+          "Jk the ripper"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "credit-e2153b7ece08",
+        "title": "When You’re In Prison School",
+        "credits": [
+          "Dariru Bideo"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Comedy"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "credit-6b8ea408a3fc",
+        "title": "Say What You Need to Say",
+        "credits": [
+          "Captain Drew"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Heartwarming Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "credit-0af78e65017b",
+        "title": "Infinity Slayers",
+        "credits": [
+          "MASK"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Parody",
+          "awards": [
+            "Parody Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "credit-fbe2fe81eca3",
+        "title": "Without Madoka",
+        "credits": [
+          "Dariru Bideo"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Best in Show"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

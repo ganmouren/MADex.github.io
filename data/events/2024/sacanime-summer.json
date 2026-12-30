@@ -1,0 +1,39 @@
+{
+  "SacAnime Summer AMV Contest 2024": {
+    "start": "2024-08-30",
+    "end": "2024-09-01",
+    "periodLabel": "漫展会期",
+    "slug": "sacanime-summer",
+    "series": "SacAnime Summer AMV Contest",
+    "intro": "SacAnime 在萨克拉门托举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "SacAnime",
+    "description": "征稿截止日为 2024-08-02。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/07/18/sacanime-2024-amv-wettbewerb/",
+        "date": "2024-07-18"
+      },
+      {
+        "label": "当届比赛获奖名单",
+        "url": "https://www.reddit.com/r/SacAnime/comments/1f6unwn",
+        "date": "2024-09-02"
+      },
+      {
+        "label": "分组名次与评委奖公告",
+        "url": "https://www.reddit.com/r/amv/comments/1f6v0ap"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方比赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL63HO9A7AEhQyBT6a7G0dVPu2z4A-t0VJ"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

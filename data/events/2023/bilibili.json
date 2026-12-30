@@ -1,0 +1,88 @@
+{
+  "bilibili MAD 创作大赛 2023": {
+    "start": "2023-11-25",
+    "end": "2023-12-03",
+    "periodLabel": "联办决赛展映",
+    "slug": "bilibili",
+    "series": "bilibili MAD 创作大赛",
+    "intro": "哔哩哔哩动画区面向 MAD 和 AMV 创作者举办的比赛。部分赛季和风华回战联合征稿，同年各赛季的投稿要求和获奖名单分别列出。",
+    "subtitle": "与第四届风华回战联办",
+    "organizer": "哔哩哔哩动画区、Initial MAD Team",
+    "description": "本届与第四届风华回战共同发布入围名单与决赛展映。所列为联办决赛的同一批作品，名次、分数与单项奖详见风华回战 2023。",
+    "logo": "https://i0.hdslb.com/bfs/article/cb675866eef27334d90f4c863d1337d42607918.jpg",
+    "announcements": [
+      {
+        "label": "赛制更新",
+        "url": "https://www.bilibili.com/opus/807760941813858357"
+      },
+      {
+        "label": "入围名单及节目单",
+        "url": "https://www.bilibili.com/opus/866020029996466226"
+      },
+      {
+        "label": "联办赛果、单项奖及提名",
+        "url": "https://www.bilibili.com/opus/873374195134758914",
+        "date": "2023-12-12"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第一日",
+        "url": "https://www.bilibili.com/video/BV17M411f7j3/",
+        "date": "2023-11-25",
+        "daily": true
+      },
+      {
+        "label": "第二日",
+        "url": "https://www.bilibili.com/video/BV1Lu4y157wp/",
+        "date": "2023-11-26",
+        "daily": true
+      },
+      {
+        "label": "第三日",
+        "url": "https://www.bilibili.com/video/BV1m64y1j75D/",
+        "date": "2023-11-27",
+        "daily": true
+      },
+      {
+        "label": "第四日",
+        "url": "https://www.bilibili.com/video/BV1XH4y127K2/",
+        "date": "2023-11-28",
+        "daily": true
+      },
+      {
+        "label": "第五日",
+        "url": "https://www.bilibili.com/video/BV1jM411f7fd/",
+        "date": "2023-11-29",
+        "daily": true
+      },
+      {
+        "label": "第六日",
+        "url": "https://www.bilibili.com/video/BV1734y1w7LP/",
+        "date": "2023-11-30",
+        "daily": true
+      },
+      {
+        "label": "第七日",
+        "url": "https://www.bilibili.com/video/BV16H4y127rg/",
+        "date": "2023-12-01",
+        "daily": true
+      },
+      {
+        "label": "第八日",
+        "url": "https://www.bilibili.com/video/BV1yC4y1P7dk/",
+        "date": "2023-12-02",
+        "daily": true
+      },
+      {
+        "label": "最终日",
+        "url": "https://www.bilibili.com/video/BV17C4y1P7JZ/",
+        "date": "2023-12-03",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "联合征稿",
+    "scope": ""
+  }
+}

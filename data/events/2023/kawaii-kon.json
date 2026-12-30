@@ -1,0 +1,28 @@
+{
+  "Kawaii Kon AMV Contest 2023": {
+    "start": "2023-03-31",
+    "end": "2023-04-02",
+    "periodLabel": "漫展会期",
+    "slug": "kawaii-kon",
+    "series": "Kawaii Kon AMV Contest",
+    "intro": "Kawaii Kon 在檀香山举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Kawaii Kon",
+    "description": "VAST 评出展映优胜和亚军，另设评委奖、导演奖和荣誉提名。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "VAST 历届获奖名单",
+        "url": "https://kawaiikon.com/vast/vast-winners/"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.hawaiitourismauthority.org/media/10479/board-packet-022323.pdf#page=192"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

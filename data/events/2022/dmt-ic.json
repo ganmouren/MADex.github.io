@@ -1,0 +1,35 @@
+{
+  "DMT IC 2022": {
+    "start": "2022-10-26",
+    "end": "2022-11-01",
+    "periodLabel": "比赛",
+    "slug": "dmt-ic",
+    "series": "DMT IC",
+    "intro": "Dream MAD Team 举办的限时 MAD 创作比赛。",
+    "subtitle": "第二届",
+    "organizer": "Dream MAD Team",
+    "description": "",
+    "logo": "https://i0.hdslb.com/bfs/archive/017200e1f076449044a6299a736d595718848bc9.png",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/717230350010417171"
+      }
+    ],
+    "collections": [
+      {
+        "label": "作品合集",
+        "url": "https://www.bilibili.com/video/BV1D24y1f7cK/",
+        "date": "2022-11-08"
+      },
+      {
+        "label": "SFS 组员参赛合集",
+        "url": "https://www.bilibili.com/video/BV1ve4y1a71A/",
+        "date": "2022-11-09"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Tampere Kuplii AMVplus 2024": {
+    "start": "2024-03-20",
+    "end": "2024-03-24",
+    "periodLabel": "漫展会期",
+    "slug": "tampere-kuplii",
+    "series": "Tampere Kuplii AMVplus",
+    "intro": "坦佩雷漫画节的 AMV 竞赛与展映。",
+    "subtitle": "",
+    "organizer": "Tampere Kuplii",
+    "description": "本届保留竞赛与展映两个单元，除动画、漫画、游戏之外，主办方也允许使用真人电影和电视剧素材。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "竞赛与展映日程",
+        "url": "https://2024.tamperekuplii.fi/amv.html"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

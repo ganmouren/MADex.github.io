@@ -1,0 +1,42 @@
+{
+  "Bakuretsu Con AMV Contest 2023": {
+    "start": "2023-10-27",
+    "end": "2023-10-29",
+    "periodLabel": "漫展会期",
+    "slug": "bakuretsu-con",
+    "series": "Bakuretsu Con AMV Contest",
+    "intro": "Bakuretsu Con 在佛蒙特州科尔切斯特举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Bakuretsu Con",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://bakuretsu.amvawards.org/#h.gtklxmd3k8mh"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.rostercon.com/en/event-convention/bakuretsu-con-2023"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-bakuretsu-con-2023-5ba050bb78ff",
+        "title": "Vash",
+        "credits": [
+          "BoxJoe"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Lelani"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

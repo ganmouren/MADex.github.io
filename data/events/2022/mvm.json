@@ -1,0 +1,216 @@
+{
+  "あなたが選ぶ静止画M@D大賞 2022": {
+    "start": "2023-01-21",
+    "end": "2023-02-05",
+    "periodLabel": "投票",
+    "slug": "mvm",
+    "series": "あなたが選ぶ静止画M@D大賞",
+    "intro": "日本静止画 MAD 年度票选。观众从前一年公开的作品中选出年度佳作，主办方另设作者榜。",
+    "subtitle": "年度静止画 MAD 票选",
+    "organizer": "baban",
+    "description": "观众从 2022 年公开的静止画 MAD 中选出喜爱的作品，2023 年投票。本页列年度作品榜，名次与票数按主办方的逐项结果保留。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "票选规则",
+        "url": "https://babanba-n.mydns.jp/mvm/2022/"
+      },
+      {
+        "label": "中国区投票",
+        "url": "https://www.bilibili.com/read/cv21336423"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://babanba-n.mydns.jp/mvm/2022/result.html"
+      },
+      {
+        "label": "中国区结果",
+        "url": "https://www.bilibili.com/read/cv21788561"
+      }
+    ],
+    "collections": [
+      {
+        "label": "年度作品榜",
+        "url": "https://babanba-n.mydns.jp/mvm/2022/result_works.html"
+      },
+      {
+        "label": "年度作者榜",
+        "url": "https://babanba-n.mydns.jp/mvm/2022/result_creater.html"
+      }
+    ],
+    "region": "日本",
+    "format": "年度票选",
+    "scope": "保留原榜并列名次。作者榜另见主办方原表。",
+    "pending": [
+      {
+        "slot": "mvm-2022-008",
+        "title": "【MAD】海岸線天使が行く含羞に頬染めて",
+        "credits": [
+          "てへ"
+        ],
+        "result": {
+          "score": "14 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 8
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm41521301",
+        "title": "【MAD】オチないあいつ【黒岩メダカに私の可愛いが通じない】",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "6 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 20
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm41103037",
+        "title": "【静止画MAD】ハイキュー!! / シアワセ",
+        "credits": [
+          "ぶるーべ"
+        ],
+        "result": {
+          "score": "6 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 20
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm41153755",
+        "title": "【MAD】超人X :abnormalize:",
+        "credits": [
+          "--Kei"
+        ],
+        "result": {
+          "score": "4 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 34
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm41440868",
+        "title": "【静止画MAD】恋する(おとめ)の作り方「それでも君といたい」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "3 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 42
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm40645215",
+        "title": "【静止画MAD】おかえりアリス「愛欲」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 54
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm40331321",
+        "title": "【静止画MAD】安達としまむら「特別でありたい」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 54
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "yt-_PUrzDGlFrg",
+        "title": "【AMV/MAD】恋する(おとめ)の作り方【Just】",
+        "credits": [
+          "Nanatsuki"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 54
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm40913237",
+        "title": "【静止画MAD】等身大【正反対な君と僕】",
+        "credits": [
+          "しもつき"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 54
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm41094316",
+        "title": "【静止画MAD】君の膵臓をたべたい「僕は選んだ、君みたいな人間になることを。」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm40482717",
+        "title": "【MAD】The First Step 【五等分の花嫁】",
+        "credits": [
+          "にーち。"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "yt-G881yKWo9Jk",
+        "title": "【MAD】ハウルの動く城　夜に駆ける",
+        "credits": [
+          "コメーズ"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "BV1De411w7oh",
+        "title": "【原神手书】流浪者「释 迦 殿 下」",
+        "credits": [
+          "哈米伦的弄笛者"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "非收录类型，仅保留年度榜记录"
+      }
+    ]
+  }
+}

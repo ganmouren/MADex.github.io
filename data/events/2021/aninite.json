@@ -1,0 +1,90 @@
+{
+  "AniNite AMV Contest 2021": {
+    "start": "2021-08-27",
+    "end": "2021-08-29",
+    "periodLabel": "漫展会期",
+    "slug": "aninite",
+    "series": "AniNite AMV Contest",
+    "intro": "AniNite 在奥地利维也纳举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "AniNite",
+    "description": "本届设新手、进阶、专业和 Big Editor’s Choice 四组，各组分别公布前三名和观众奖，另设评委推荐奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "大会日期",
+        "url": "https://2021.aninite.at/oeffnungszeiten/"
+      },
+      {
+        "label": "参赛规则",
+        "url": "https://2021.aninite.at/amv-wettbewerb/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://2021.aninite.at/platzierungen-der-wettbewerbe/"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "at-3210f13cb21892543",
+        "title": "",
+        "credits": [
+          "LilLauri"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "新手组",
+          "rank": 3
+        },
+        "note": ""
+      },
+      {
+        "slot": "at-1dad2ef0655611f3e",
+        "title": "",
+        "credits": [
+          "MrAuditore96"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "专业组",
+          "rank": 1
+        },
+        "note": ""
+      },
+      {
+        "slot": "at-f648863469e895caa",
+        "title": "",
+        "credits": [
+          "CSI"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "评委推荐",
+          "awards": [
+            "评委推荐奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "at-9d71b32b3772f3075",
+        "title": "",
+        "credits": [
+          "PinkYuki"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "评委推荐",
+          "awards": [
+            "评委推荐奖"
+          ]
+        },
+        "note": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Desucon AMV Contest 2024": {
+    "start": "2024-06-14",
+    "end": "2024-06-16",
+    "periodLabel": "漫展会期",
+    "slug": "desucon",
+    "series": "Desucon AMV Contest",
+    "intro": "Desucon 在芬兰举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Desucon",
+    "description": "征集到 35 部作品，20 部进入决赛。",
+    "logo": "https://desucon.fi/media/heros/Hero_nizku.jpg",
+    "announcements": [
+      {
+        "label": "官方获奖名单",
+        "url": "https://desucon.fi/desucon2024/uutiset/2024/06/AMV-voittajat/",
+        "date": "2024-06-16"
+      },
+      {
+        "label": "主办方会期记录",
+        "url": "https://desucon.fi/desucon2024/"
+      },
+      {
+        "label": "决赛作品与评委评语",
+        "url": "https://desucon.fi/desucon2024/uutiset/2024/06/palaa-amv-kilpailun-videokattaukseen/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "决赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL_N-pzUqkYlO66qXnyGF3QdVGQB0UyBuo"
+      }
+    ],
+    "region": "芬兰",
+    "format": "",
+    "scope": ""
+  }
+}

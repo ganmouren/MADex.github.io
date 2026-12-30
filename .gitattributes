@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.gz binary
+web/*.html text eol=crlf
+web/app.js text eol=crlf
+web/route-init.js text eol=crlf
+web/style.css text eol=crlf
+web/styles/*.css text eol=lf

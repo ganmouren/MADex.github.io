@@ -1,0 +1,37 @@
+{
+  "Japan Expo AMV Contest 2021": {
+    "start": "2021-06-20",
+    "end": "",
+    "periodLabel": "截稿",
+    "slug": "japan-expo",
+    "series": "Japan Expo AMV Contest",
+    "intro": "由 AMV France 为法国 Japan Expo 举办。评审选出入围作品并排名，展会现场另设观众投票。",
+    "subtitle": "Japan Expo 2021",
+    "organizer": "AMV France",
+    "description": "官方总榜列出 26 部入围作品，另收录主办方公开的评委推荐及其他展映作品。",
+    "logo": "https://www.amv-france.com/images/contest/je2021.png",
+    "announcements": [
+      {
+        "label": "当届比赛页面",
+        "url": "https://www.amv-france.com/fr/contest/42"
+      },
+      {
+        "label": "总榜和单项奖",
+        "url": "https://www.amv-france.com/fr/contest/42/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映作品",
+        "url": "https://www.amv-france.com/fr/contest/42/result"
+      },
+      {
+        "label": "B 站作品合集",
+        "url": "https://www.bilibili.com/video/BV1D64y1s7XA/"
+      }
+    ],
+    "region": "法国",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

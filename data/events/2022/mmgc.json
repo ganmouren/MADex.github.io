@@ -1,0 +1,62 @@
+{
+  "黄金祭 2022": {
+    "start": "2022-04-15",
+    "end": "2022-04-27",
+    "periodLabel": "展映",
+    "slug": "mmgc",
+    "series": "黄金祭",
+    "intro": "Mirai MAD Team 自 2013 年起举办的静止画 MAD 活动。历届有邀请展映、公开征稿和分组对战等不同安排，分组名称和投票规则随当届主题变化。",
+    "subtitle": "静止系 MAD 大赏 · 咏、宣、魅",
+    "organizer": "Mirai MAD Team",
+    "description": "13 天展映 42 部作品。第 7 天《略带真实般的梦境》有两个结局，第 8 天咏组的异空UU丶有两部作品。最后一天的 5 部作品分两张 X 投票表。咏、宣、魅三组按日展映。观众投票决定当日胜负，各组最终成绩按总票数计算。 主办方公开的 14 张 X 投票合计 509 票。B 站票数待核，最终日 Pluvia 的组别在投票与节目单中不一致，未汇总各组成绩。",
+    "logo": "https://assets.mirai-mad.com/mmgc/2023-04/56d151b2-2a5d-44b0-aa87-0cdd8d06f034.png",
+    "announcements": [
+      {
+        "label": "主办方当届规则",
+        "url": "https://global.mirai-mad.com/cn/activity/2022/about"
+      },
+      {
+        "label": "第一日投票说明",
+        "url": "https://www.nicovideo.jp/watch/sm40321528",
+        "date": "2022-04-15"
+      },
+      {
+        "label": "最终日两份投票说明",
+        "url": "https://www.nicovideo.jp/watch/sm40382457",
+        "date": "2022-04-27"
+      }
+    ],
+    "collections": [
+      {
+        "label": "哔哩哔哩 · 43 个分 P",
+        "url": "https://www.bilibili.com/video/BV1mY4y1e7mG/",
+        "date": "2022-04-15"
+      },
+      {
+        "label": "YouTube · 42 部作品",
+        "url": "https://www.youtube.com/playlist?list=PLCcfdAUUr3qN2W8QtbZnKEzPnVTOrMbd7"
+      },
+      {
+        "label": "主办方展映页",
+        "url": "https://global.mirai-mad.com/cn/activity/2022/main"
+      },
+      {
+        "label": "Niconico · MMGC2022",
+        "url": "https://www.nicovideo.jp/tag/MMGC2022"
+      },
+      {
+        "label": "第 7 天 · 结局 1",
+        "url": "https://www.bilibili.com/video/BV1mY4y1e7mG/?p=24",
+        "date": "2022-04-21"
+      },
+      {
+        "label": "第 7 天 · 结局 2",
+        "url": "https://www.bilibili.com/video/BV1mY4y1e7mG/?p=25",
+        "date": "2022-04-21"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "三组投票",
+    "scope": ""
+  }
+}

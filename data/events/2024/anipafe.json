@@ -1,0 +1,97 @@
+{
+  "AniPAFE 2024": {
+    "start": "2024-08-31",
+    "end": "2024-09-30",
+    "periodLabel": "投稿",
+    "slug": "anipafe",
+    "series": "AniPAFE",
+    "intro": "日本 Niconico 上的 AMV 和 MAD 投稿比赛。观众投票选出综合奖，并按选曲、结构、幽默、创意和主题分别评奖。",
+    "subtitle": "",
+    "organizer": "AniPAFE",
+    "description": "",
+    "logo": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AniPAFE/20220505/20220505105012.png",
+    "announcements": [
+      {
+        "label": "比赛规则",
+        "url": "https://anipafe.hatenablog.com/entry/AniPAFE2024"
+      },
+      {
+        "label": "综合奖与单项奖",
+        "url": "https://anipafe.hatenablog.com/entry/2024/11/03/234751",
+        "date": "2024-11-03"
+      },
+      {
+        "label": "综合奖与参赛作品点评",
+        "url": "https://anipafe.hatenablog.com/entry/AniPAFE2024kansou",
+        "date": "2024-12-03"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品目录",
+        "url": "https://anipafe.hatenablog.com/entry/2024/08/31/100529"
+      },
+      {
+        "label": "Niconico 播放列表",
+        "url": "https://www.nicovideo.jp/user/10504841/mylist/77022160"
+      }
+    ],
+    "region": "日本",
+    "format": "观众投票",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "sm44047391",
+        "title": "【複合MAD】夏のどこかへ/WANIMA",
+        "credits": [
+          "もちた"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "14"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "sm44074368",
+        "title": "【AniPAFE2024】アニメの偉人たち【複合MAD】",
+        "credits": [
+          "meme"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "31"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "sm44163466",
+        "title": "【AniPAFE2024】鬼詰のナニカ TENGAの里編",
+        "credits": [
+          "ｎｏｈｏ"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "72",
+          "awards": [
+            "クリエイティブ賞 第14名",
+            "諧謔賞 第3名"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "sm44164692",
+        "title": "【MAD】夏の匂い",
+        "credits": [
+          "えむ"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "83"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "Novel Game Festival 2024": {
+    "start": "2025-01-25",
+    "end": "2025-02-02",
+    "periodLabel": "展映",
+    "slug": "ngf",
+    "series": "Novel Game Festival",
+    "intro": "日本的视觉小说静止画 MAD 展映活动。作者选取商业、同人或手机平台的文字冒险游戏制作短片，主办方按日发布。",
+    "subtitle": "第 2 届 · NGF",
+    "organizer": "Pluvia",
+    "description": "2024 年征稿，次年 1 月 25 日至 2 月 2 日分四天展映。第 3 天第三位作者说明仅制作前半段，未列作完整作品。",
+    "logo": "https://static.wixstatic.com/media/7828bb_2e4785cb85204fa0bb5f5a75d5675f53~mv2.png",
+    "announcements": [
+      {
+        "label": "第 2 届征稿",
+        "url": "https://twipla.jp/events/638593"
+      },
+      {
+        "label": "第 2 届官网",
+        "url": "https://madevent6.wixsite.com/novelgamefes2024"
+      },
+      {
+        "label": "主办方对往届年份的说明",
+        "url": "https://twipla.jp/events/697854"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1",
+        "url": "https://madevent6.wixsite.com/novelgamefes2024/template",
+        "date": "2025-01-25",
+        "daily": true
+      },
+      {
+        "label": "Day 2",
+        "url": "https://madevent6.wixsite.com/novelgamefes2024/複製-day1",
+        "date": "2025-01-26",
+        "daily": true
+      },
+      {
+        "label": "Day 3",
+        "url": "https://madevent6.wixsite.com/novelgamefes2024/複製-day2",
+        "date": "2025-02-01",
+        "daily": true
+      },
+      {
+        "label": "Day 4",
+        "url": "https://madevent6.wixsite.com/novelgamefes2024/複製-day3",
+        "date": "2025-02-02",
+        "daily": true
+      },
+      {
+        "label": "后夜祭",
+        "url": "https://live.nicovideo.jp/watch/lv346984251",
+        "date": "2025-02-09"
+      },
+      {
+        "label": "Day 1 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLjh1k07_yUnRYTGKL4eZp0sB86uYLJ2xN",
+        "date": "2025-01-25",
+        "daily": true
+      },
+      {
+        "label": "Day 2 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLjh1k07_yUnS3LhOMKA1LoGbo4Lly-w_R",
+        "date": "2025-01-26",
+        "daily": true
+      },
+      {
+        "label": "Day 3 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLjh1k07_yUnQOAeY4m5wYnnBOM22UQpNZ",
+        "date": "2025-02-01",
+        "daily": true
+      },
+      {
+        "label": "Day 4 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLjh1k07_yUnRSMN37HFgv43j9b7t2Bis7",
+        "date": "2025-02-02",
+        "daily": true
+      }
+    ],
+    "region": "日本",
+    "format": "展映",
+    "scope": "按第二届官网的作者顺序编排，主办频道的逐日播放列表另附。第三天《地獄変》仅完成前半段，保留在原展映列表。"
+  }
+}

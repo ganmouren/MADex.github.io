@@ -1,0 +1,25 @@
+{
+  "Anime North Music Video Competition 2024": {
+    "start": "2024-05-24",
+    "end": "2024-05-26",
+    "periodLabel": "漫展会期",
+    "slug": "anime-north",
+    "series": "Anime North Music Video Competition",
+    "intro": "Anime North 在多伦多举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime North",
+    "description": "征稿截止日为 2024-03-31。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/02/01/anime-north-2024-amv-wettbewerb/",
+        "date": "2024-02-01"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

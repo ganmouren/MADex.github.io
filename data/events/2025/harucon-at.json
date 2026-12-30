@@ -1,0 +1,25 @@
+{
+  "HaruCon AMV Contest 2025": {
+    "start": "2025-05-03",
+    "end": "2025-05-04",
+    "periodLabel": "漫展会期",
+    "slug": "harucon-at",
+    "series": "HaruCon AMV Contest",
+    "intro": "HaruCon 在奥地利克拉根福举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "HaruCon",
+    "description": "本届接受已经发表的 AMV 参赛，最早发表日期不得早于 2024 年 4 月 30 日。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2025/03/20/harucon-2025-amv-wettbewerb/",
+        "date": "2025-03-20"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "作品评选",
+    "scope": ""
+  }
+}

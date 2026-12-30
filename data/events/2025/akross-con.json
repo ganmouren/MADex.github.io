@@ -1,0 +1,49 @@
+{
+  "AKROSS Con 2025": {
+    "start": "2025-10-01",
+    "end": "2025-12-10",
+    "periodLabel": "制作",
+    "slug": "akross-con",
+    "series": "AKROSS Con",
+    "intro": "俄罗斯 AKROSS 主办的国际 AMV 比赛。参赛者评选最佳影片与各单项奖，观众选择奖单独投票。",
+    "subtitle": "2025 年度赛",
+    "organizer": "AKROSS",
+    "description": "21 位作者共提交 30 部作品，10 月 20 日至 12 月 14 日在官网陆续展映。总榜按作者投票积分排序，观众投票另列。每部作品最多获得一项类型奖，最终由《Hang in Long Enough》获得最佳舞曲，《Beast Unleashed》获得最佳迷幻。",
+    "logo": "https://www.akross.ru/pics/contests/2025/ac2025.jpg",
+    "announcements": [
+      {
+        "label": "赛事主页",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=572;l=e"
+      },
+      {
+        "label": "报名截至 12 月 8 日，制作截至 12 月 10 日",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=575;l=e"
+      },
+      {
+        "label": "参赛作者",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=574;l=e"
+      },
+      {
+        "label": "总榜及各单项积分",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=582;l=e"
+      },
+      {
+        "label": "观众投票积分",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=580;l=e"
+      },
+      {
+        "label": "正式获奖作品",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=583;l=e"
+      }
+    ],
+    "collections": [
+      {
+        "label": "全部 30 部参赛作品",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=577;l=e"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

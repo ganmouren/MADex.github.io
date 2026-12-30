@@ -1,0 +1,25 @@
+{
+  "YuniCon AMV Contest 2026": {
+    "start": "2026-10-30",
+    "end": "2026-11-01",
+    "periodLabel": "漫展会期",
+    "slug": "yunicon",
+    "series": "YuniCon AMV Contest",
+    "intro": "YuniCon 在奥地利施韦夏特举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "YuniCon",
+    "description": "本届在万圣节周末举办，按类别收稿，要求作品在会场首映前保持未公开。10 月 11 日截止投稿。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2026/08/13/yunicon-2026-amv-wettbewerb/",
+        "date": "2026-08-13"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

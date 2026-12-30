@@ -1,0 +1,93 @@
+{
+  "黄金祭 2020": {
+    "start": "2021-03-25",
+    "end": "2021-04-02",
+    "periodLabel": "展映",
+    "slug": "mmgc",
+    "series": "黄金祭",
+    "intro": "Mirai MAD Team 自 2013 年起举办的静止画 MAD 活动。历届有邀请展映、公开征稿和分组对战等不同安排，分组名称和投票规则随当届主题变化。",
+    "subtitle": "中日交流",
+    "organizer": "Mirai MAD Team",
+    "description": "九天展映共 58 部作品。风组为国内静止画 MAD，雅组为日方作者作品，颂组为 AMV。官方哔哩哔哩合集现列 56 个分 P。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2020 黄金祭启动公告",
+        "url": "https://www.bilibili.com/read/cv6526094"
+      },
+      {
+        "label": "入围赛公告",
+        "url": "https://www.bilibili.com/read/cv6433461"
+      },
+      {
+        "label": "邀请名单",
+        "url": "https://www.bilibili.com/read/cv6994899"
+      }
+    ],
+    "collections": [
+      {
+        "label": "哔哩哔哩 · 黄金祭 2020 展映",
+        "url": "https://www.bilibili.com/video/BV1rv41187Aj/"
+      },
+      {
+        "label": "Mirai MAD Team · YouTube 展映",
+        "url": "https://www.youtube.com/playlist?list=PLCcfdAUUr3qPTCqq8HagKKWKsPNl1HA0B"
+      },
+      {
+        "label": "Niconico · Day 1",
+        "url": "https://www.nicovideo.jp/watch/sm38484130"
+      },
+      {
+        "label": "Niconico · Day 2",
+        "url": "https://www.nicovideo.jp/watch/sm38489292"
+      },
+      {
+        "label": "Niconico · Day 3",
+        "url": "https://www.nicovideo.jp/watch/sm38494605"
+      },
+      {
+        "label": "Niconico · Day 4",
+        "url": "https://www.nicovideo.jp/watch/sm38500165"
+      },
+      {
+        "label": "Niconico · Day 5",
+        "url": "https://www.nicovideo.jp/watch/sm38505505"
+      },
+      {
+        "label": "Niconico · Day 6",
+        "url": "https://www.nicovideo.jp/watch/sm38510070"
+      },
+      {
+        "label": "Niconico · Day 7",
+        "url": "https://www.nicovideo.jp/watch/sm38514078"
+      },
+      {
+        "label": "Niconico · Day 8",
+        "url": "https://www.nicovideo.jp/watch/sm38520201"
+      },
+      {
+        "label": "Niconico · Day 9",
+        "url": "https://www.nicovideo.jp/watch/sm38525179"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分组展映",
+    "scope": "九天展映共 58 部作品。风组为国内静止画 MAD，雅组为日方作者作品，颂组为 AMV。官方哔哩哔哩合集现列 56 个分 P。",
+    "pending": [
+      {
+        "slot": "mmgc20-d2-1212",
+        "title": "我单推的骗子",
+        "credits": [
+          "列奥纳多-大-番茄"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 2",
+          "eventDate": "2021-03-26",
+          "section": "风组"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

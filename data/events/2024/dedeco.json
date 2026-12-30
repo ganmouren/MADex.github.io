@@ -1,0 +1,33 @@
+{
+  "DeDeCo AMV Contest 2024": {
+    "start": "2024-02-23",
+    "end": "2024-02-25",
+    "periodLabel": "漫展会期",
+    "slug": "dedeco",
+    "series": "DeDeCo AMV Contest",
+    "intro": "德累斯顿 DeDeCo 在动漫展期间举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "DeDeCo",
+    "description": "征稿截止日为 2024-02-11。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/10/19/dedeco-2024-amv-wettbewerb/",
+        "date": "2023-10-19"
+      },
+      {
+        "label": "主办方比赛章程",
+        "url": "https://dedeco-online.de/de/conventions/dedeco-2024/pages/amv-wettbewerb"
+      },
+      {
+        "label": "观众投票及颁奖日程",
+        "url": "https://dedeco-online.de/de/conventions/dedeco-2024/rooms/61-kleine-buehne"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "",
+    "scope": ""
+  }
+}

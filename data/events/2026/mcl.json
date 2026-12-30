@@ -1,0 +1,33 @@
+{
+  "MAD CONTEST LIVE 2026": {
+    "start": "2026-04-18",
+    "end": "2026-12-31",
+    "periodLabel": "征稿",
+    "slug": "mcl",
+    "series": "MAD CONTEST LIVE",
+    "intro": "由てんくん发起的日本 MAD 与 AMV 比赛，作者向 YouTube 投稿，评委分组打分。不同届次的组别以当年公告为准。",
+    "subtitle": "第8届",
+    "organizer": "てんくん",
+    "description": "第八届接受动画和静止画 MAD，作者可以用旧作参赛。每人限投一部，参加合作也占用名额。作品时长上限为十分钟，需在 YouTube 简介中标明第八届 MCL，并把链接发给主办方。三位评委各以百分制打分，满分 300 分。",
+    "logo": "https://i.ytimg.com/vi/TdkGuuq6x9c/hqdefault.jpg",
+    "announcements": [
+      {
+        "label": "主办方赛事介绍",
+        "url": "https://mcl-mad-contest-live.webnode.jp/"
+      },
+      {
+        "label": "第八届征稿公告与评分规则",
+        "url": "https://www.youtube.com/watch?v=TdkGuuq6x9c",
+        "date": "2026-04-18"
+      },
+      {
+        "label": "第八届参赛稿说明",
+        "url": "https://www.nicovideo.jp/watch/sm47198347"
+      }
+    ],
+    "collections": [],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "仅列有当届参赛依据的公开作品，尚缺完整名单。"
+  }
+}

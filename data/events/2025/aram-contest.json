@@ -1,0 +1,28 @@
+{
+  "ARAM Contest 2025": {
+    "start": "2025-08-18",
+    "end": "2025-08-26",
+    "periodLabel": "制作期",
+    "slug": "aram-contest",
+    "series": "ARAM Contest",
+    "intro": "参赛者票选队长并组队，再在限期内共同完成一部 MEP。",
+    "subtitle": "",
+    "organizer": "AMV France",
+    "description": "第九届 ARAM 由参赛者投票选出队长。七队在 8 月 18 日起的一周内完成合作作品。总榜、观众奖和评委推荐分别记录，部分团队仅公布队长。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.amv-france.com/fr/contest/60"
+      },
+      {
+        "label": "官方排名与作品",
+        "url": "https://www.amv-france.com/fr/contest/60/result"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

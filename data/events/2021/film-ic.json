@@ -1,0 +1,25 @@
+{
+  "FILM IC 2021": {
+    "start": "2021-09-17",
+    "end": "2021-09-22",
+    "periodLabel": "比赛",
+    "slug": "film-ic",
+    "series": "FILM IC",
+    "intro": "MGIC 和 FDIC 合办的限时剪辑比赛，曲包分动作、舞曲、剧情、迷幻等类别。",
+    "subtitle": "",
+    "organizer": "MGIC、FDIC",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv12030781/",
+        "date": "2021-07-07"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

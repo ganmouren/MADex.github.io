@@ -1,0 +1,29 @@
+{
+  "AniNite AMV Contest 2025": {
+    "start": "2025-08-08",
+    "end": "2025-08-10",
+    "periodLabel": "漫展会期",
+    "slug": "aninite",
+    "series": "AniNite AMV Contest",
+    "intro": "AniNite 在奥地利维也纳举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "AniNite",
+    "description": "分为初学、进阶和专业组，每名作者限投一部，要求参赛作品在现场首映前保持未公开。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2025/06/05/aninite-2025-amv-wettbewerb/",
+        "date": "2025-06-05"
+      },
+      {
+        "label": "当届比赛规则",
+        "url": "https://2025.aninite.at/wettbewerbe/amv-wettbewerb/"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "作品评选",
+    "scope": ""
+  }
+}

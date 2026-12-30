@@ -1,0 +1,58 @@
+{
+  "MomoCon AMV Contest 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "momocon",
+    "series": "MomoCon AMV Contest",
+    "intro": "亚特兰大 MomoCon 的 AMV 比赛按题材设奖，另设评委、作者和主办方特别奖。",
+    "subtitle": "",
+    "organizer": "MomoCon",
+    "description": "收录主赛 AMV 的公开获奖及入围作品。分组列出的作品按官方名单排布，特别奖单独保留。",
+    "logo": "https://i.ytimg.com/vi/jqucFk9libs/hqdefault.jpg",
+    "announcements": [
+      {
+        "label": "当届赛果",
+        "url": "https://momo.amvawards.org/#h.y8l402i83wkj"
+      }
+    ],
+    "collections": [
+      {
+        "label": "当届作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLuMaQ9-HviHsaFcE2kDCf8qvGOAhAEniB"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-momocon-2022-adb64e58e7c1",
+        "title": "Self-Portrait",
+        "credits": [
+          "Mycathatesyou"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Coordinator's Choice #2"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-momocon-2022-e358eae4623f",
+        "title": "What We Mean When We Say We'd Give Up Everything",
+        "credits": [
+          "DopplerDo"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Romance / Sentimental",
+          "section": "Romance / Sentimental"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

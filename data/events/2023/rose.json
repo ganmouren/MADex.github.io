@@ -1,0 +1,101 @@
+{
+  "蔷薇宴 2023": {
+    "start": "2023-04-01",
+    "end": "2023-07-01",
+    "periodLabel": "征稿",
+    "slug": "rose",
+    "series": "蔷薇宴",
+    "intro": "HOVER MAD TEAM 举办的综合 MAD 比赛。红蔷薇和白蔷薇分别接收不同类型的作品，入围展映按主题分辑。各届的分区与奖项以当年规则为准。",
+    "subtitle": "首届 · Rosa Festa",
+    "organizer": "HOVER MAD TEAM（主办）、Dream MAD Team（协办）",
+    "description": "首届分红蔷薇和白蔷薇两个赛道，各设前三名和最佳新人奖。7 月 15 日至 21 日分七辑展映。8 月 11 日公布赛果，入围奖按交稿时间列出，其余名次不公开。",
+    "logo": "https://i0.hdslb.com/bfs/article/69a1218aac49a0e6a63b8b71ee4c7b0b5fb34350.jpg",
+    "announcements": [
+      {
+        "label": "首届征稿与赛制",
+        "url": "https://www.bilibili.com/opus/779170689050476758"
+      },
+      {
+        "label": "赛程更新",
+        "url": "https://www.bilibili.com/opus/790566040446697540",
+        "date": "2023-05-01"
+      },
+      {
+        "label": "最终奖项与入围名单",
+        "url": "https://www.bilibili.com/opus/828540466038309012",
+        "date": "2023-08-11"
+      }
+    ],
+    "collections": [
+      {
+        "label": "朝露",
+        "url": "https://www.bilibili.com/video/BV1Cx4y1o71C/",
+        "date": "2023-07-15",
+        "daily": true
+      },
+      {
+        "label": "春风",
+        "url": "https://www.bilibili.com/video/BV1hm4y1j7ns/",
+        "date": "2023-07-16",
+        "daily": true
+      },
+      {
+        "label": "绮绣",
+        "url": "https://www.bilibili.com/video/BV1AV411K7jE/",
+        "date": "2023-07-17",
+        "daily": true
+      },
+      {
+        "label": "星临",
+        "url": "https://www.bilibili.com/video/BV1iN41127jS/",
+        "date": "2023-07-18",
+        "daily": true
+      },
+      {
+        "label": "幽香",
+        "url": "https://www.bilibili.com/video/BV1Wh4y177cv/",
+        "date": "2023-07-19",
+        "daily": true
+      },
+      {
+        "label": "秋水",
+        "url": "https://www.bilibili.com/video/BV1uj411o7jB/",
+        "date": "2023-07-20",
+        "daily": true
+      },
+      {
+        "label": "花海",
+        "url": "https://www.bilibili.com/video/BV1LM4y147v3/",
+        "date": "2023-07-21",
+        "daily": true
+      },
+      {
+        "label": "主办方参赛稿收藏夹",
+        "url": "https://www.bilibili.com/list/ml2220641850"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分区评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "rose23-ce255f8568589863",
+        "title": "愛",
+        "credits": [
+          "鱼总今天更了吗"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "红蔷薇",
+          "eventDate": "2023-07-18",
+          "section": "星临",
+          "rank": 1,
+          "awards": [
+            "红蔷薇冠军"
+          ]
+        },
+        "note": "赛果所附为《星临》整辑，待核独立投稿或精确位置。"
+      }
+    ]
+  }
+}

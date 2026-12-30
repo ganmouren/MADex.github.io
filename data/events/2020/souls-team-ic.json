@@ -1,0 +1,439 @@
+{
+  "Soul's Team Iron Chef 2020": {
+    "start": "",
+    "end": "",
+    "periodLabel": "开赛",
+    "slug": "souls-team-ic",
+    "series": "Soul's Team Iron Chef",
+    "intro": "法国 Soul’s Team 举办的限时 AMV 比赛。参赛者从主办方给出的曲目中选曲，组队方式与评选规则按当届安排。",
+    "subtitle": "第 16 届 · Public Enemy",
+    "organizer": "Soul's Team",
+    "description": "团队前三名为 The Executive Board、The XIII 和 The Underdogs。个人名次取官方总榜，分类成绩以各组榜单为准。",
+    "logo": "https://souls.team/images/past-editions/iron-chef-16-banner.jpg",
+    "announcements": [
+      {
+        "label": "主办方赛果",
+        "url": "https://souls.team/results/ic16/"
+      },
+      {
+        "label": "主办方赛事视频",
+        "url": "https://www.youtube.com/watch?v=6MNbTLdvL54"
+      },
+      {
+        "label": "个人及团队榜报道",
+        "url": "https://amvnews.ru/news/4710",
+        "date": "2020-03-21"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-stic20-a7a17eb90bf9",
+        "title": "Alone",
+        "credits": [
+          "NoVaX"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 4 名",
+          "teamRank": "4",
+          "team": "BloodRedJudas",
+          "rank": 9
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-1d7a450a3323",
+        "title": "Ozymandias",
+        "credits": [
+          "DaRyu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 2 名",
+          "teamRank": "4",
+          "team": "BloodRedJudas"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-2c62b2e8b657",
+        "title": "Rosarion",
+        "credits": [
+          "RedAssaut"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 6 名",
+          "teamRank": "9",
+          "team": "Wrestlemania"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-2916612f6d8d",
+        "title": "REASONS",
+        "credits": [
+          "Radical Dreamer"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 7 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-ededd6212477",
+        "title": "PikaPikaPika",
+        "credits": [
+          "Coliny"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-57fbddeb678f",
+        "title": "Suimin",
+        "credits": [
+          "Onleye"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-d25dd73b0441",
+        "title": "Karass",
+        "credits": [
+          "Crows Corvus"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 3 名",
+          "teamRank": "9",
+          "team": "Wrestlemania"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-b409fa30e7a9",
+        "title": "Pancake",
+        "credits": [
+          "Fobos"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 4 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-ef77d43e7a5e",
+        "title": "ElectronicGame world",
+        "credits": [
+          "IKROS"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 5 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-5c09ff959c1e",
+        "title": "SHINE FOR YOU",
+        "credits": [
+          "EREŠ.KI.GAL"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 6 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-26b78e9d0b11",
+        "title": "Optical pollution",
+        "credits": [
+          "PEN AMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-08c0d40c69c2",
+        "title": "Catalyst",
+        "credits": [
+          "Dynamo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 2 名",
+          "teamRank": "5",
+          "team": "Rancore"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-4de8b424bd27",
+        "title": "Afterlight",
+        "credits": [
+          "BXP"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 5 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-54c165f47318",
+        "title": "花樣年華",
+        "credits": [
+          "AmeCwHW"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 6 名",
+          "teamRank": "6",
+          "team": "PIKAKILLERS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-d16299cb361c",
+        "title": "A Dream of April",
+        "credits": [
+          "MrMemory"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 7 名",
+          "teamRank": "10",
+          "team": "SKECTHMAN"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-31abaff7cf1a",
+        "title": "RIFT",
+        "credits": [
+          "哈娜zZ"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-34e8636e48ac",
+        "title": "Remember",
+        "credits": [
+          "Haru"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-cdd371b1e21e",
+        "title": "Paradise",
+        "credits": [
+          "MissTitannia"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 10 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-4fa996fcc6ef",
+        "title": "Virkelig",
+        "credits": [
+          "EKG"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 5 名",
+          "teamRank": "8",
+          "team": "3deadlysins"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-a61f07b74218",
+        "title": "Once upon a time in 1982",
+        "credits": [
+          "Ridiculous"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 7 名",
+          "teamRank": "10",
+          "team": "SKECTHMAN"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-37e1fe3cca6b",
+        "title": "wackowagon",
+        "credits": [
+          "meikou"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-53547046e02b",
+        "title": "A night to remember",
+        "credits": [
+          "Keintseru"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 9 名",
+          "teamRank": "9",
+          "team": "Wrestlemania"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-355ff755ccc3",
+        "title": "M.W.A.M",
+        "credits": [
+          "Sal7"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 10 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-158e70fca6a9",
+        "title": "Carcerem",
+        "credits": [
+          "Cross"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 5 名",
+          "teamRank": "4",
+          "team": "BloodRedJudas"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-531a4038b409",
+        "title": "Abytorrent",
+        "credits": [
+          "YawnHQ"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-3380e983492a",
+        "title": "KAKUSA",
+        "credits": [
+          "DEATH"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 10 名",
+          "teamRank": "7",
+          "team": "Crimson Squad"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-14f5c0f74523",
+        "title": "Twenty First",
+        "credits": [
+          "Sempai3607"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 2 名",
+          "teamRank": "3",
+          "team": "The Underdogs"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-231522e1e72b",
+        "title": "LET'S GO 2",
+        "credits": [
+          "NeKu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 6 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic20-629c67c9b25b",
+        "title": "HOLUP!",
+        "credits": [
+          "Arrow"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 10 名"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

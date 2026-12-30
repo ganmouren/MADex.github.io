@@ -1,0 +1,24 @@
+{
+  "QMC IC 2023": {
+    "start": "",
+    "end": "",
+    "periodLabel": "比赛",
+    "slug": "qmc-ic",
+    "series": "QMC IC",
+    "intro": "QG-MAD-CLUB 举办的限时剪辑比赛，接受个人参赛及多人合作。",
+    "subtitle": "第一届 · 消夏祭",
+    "organizer": "QG-MAD-CLUB",
+    "description": "QG-MAD-CLUB 的第一届限时创作赛以「消夏祭」为题。公告允许个人或多人参赛，作品时长不含片头标识，至少 1 分 30 秒。",
+    "logo": "https://i0.hdslb.com/bfs/article/e7ca7005d91a6ac4bd7c5414cb7ddcc406f0cda4.png",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv25181476/"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "J&Y 动漫社 MAD 联合剪辑比赛 2022": {
+    "start": "2022-12-26",
+    "end": "2023-02-25",
+    "periodLabel": "征稿",
+    "slug": "jy-team-mad",
+    "series": "J&Y 动漫社 MAD 联合剪辑比赛",
+    "intro": "长江大学 J&Y 动漫社面向社员举办，由后期班负责人和参赛选手共同评分。",
+    "subtitle": "寒假赛",
+    "organizer": "长江大学 J&Y 动漫社",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/741680349018325000",
+        "date": "2022-12-20"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "HanamiCon AMV Contest 2026": {
+    "start": "2026-06-05",
+    "end": "2026-06-07",
+    "periodLabel": "漫展会期",
+    "slug": "hanamicon",
+    "series": "HanamiCon AMV Contest",
+    "intro": "HanamiCon 在奥地利格拉茨举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "HanamiCon",
+    "description": "本届主题为“相反相成”（Gegensätze ziehen sich an），允许提交 2025 年 1 月 1 日起发表的作品。5 月 24 日截止投稿。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2026/05/07/hanamicon-2026-amv-wettbewerb/",
+        "date": "2026-05-07"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "主题赛",
+    "scope": ""
+  }
+}

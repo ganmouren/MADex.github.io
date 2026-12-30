@@ -1,0 +1,75 @@
+{
+  "蔷薇宴 2025": {
+    "start": "2025-04-01",
+    "end": "2025-07-01",
+    "periodLabel": "征稿",
+    "slug": "rose",
+    "series": "蔷薇宴",
+    "intro": "HOVER MAD TEAM 举办的综合 MAD 比赛。红蔷薇和白蔷薇分别接收不同类型的作品，入围展映按主题分辑。各届的分区与奖项以当年规则为准。",
+    "subtitle": "Rosa Festa 2025",
+    "organizer": "HOVER MAD TEAM",
+    "description": "HOVER MAD TEAM 成立十周年举办的蔷薇宴。主办方收到 114 份稿件，红蔷薇 97 份，白蔷薇 17 份。7 月 12 日至 18 日分七辑展映 51 部入围作品。红蔷薇有两部并列金奖，本届该区不设银奖。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/03/1743311672-2ebd0f1bd98b2e3f920c6319e7423be73493132519868650.png@1192w.avif",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://madproducer.cn/archives/1702",
+        "date": "2025-03-30"
+      },
+      {
+        "label": "最终奖项公告",
+        "url": "https://www.bilibili.com/opus/1097620562294865944",
+        "date": "2025-08-05"
+      },
+      {
+        "label": "麦德工坊整理的结果与作品链接",
+        "url": "https://madproducer.cn/archives/2121",
+        "date": "2025-08-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方投稿收藏夹",
+        "url": "https://space.bilibili.com/3493132519868650/favlist?fid=3471718550&ftype=create"
+      },
+      {
+        "label": "入围展映 · 绽",
+        "url": "https://www.bilibili.com/video/BV1ifMQzVEj3/",
+        "date": "2025-07-12"
+      },
+      {
+        "label": "入围展映 · 华",
+        "url": "https://www.bilibili.com/video/BV1JNucz3EBZ/",
+        "date": "2025-07-13"
+      },
+      {
+        "label": "入围展映 · 殇",
+        "url": "https://www.bilibili.com/video/BV1a2uizFEwW/",
+        "date": "2025-07-14"
+      },
+      {
+        "label": "入围展映 · 霎",
+        "url": "https://www.bilibili.com/video/BV1SsuyzjE4P/",
+        "date": "2025-07-15"
+      },
+      {
+        "label": "入围展映 · 繁",
+        "url": "https://www.bilibili.com/video/BV156uszvE35/",
+        "date": "2025-07-16"
+      },
+      {
+        "label": "入围展映 · 蕤",
+        "url": "https://www.bilibili.com/video/BV1xpgczXEyH/",
+        "date": "2025-07-17"
+      },
+      {
+        "label": "入围展映 · 苍",
+        "url": "https://www.bilibili.com/video/BV1jHg3zPEud/",
+        "date": "2025-07-18"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "sections",
+    "scope": "七辑展映共 51 部。其他投稿仅在作者或主办方明示时标注红、白蔷薇分组。"
+  }
+}

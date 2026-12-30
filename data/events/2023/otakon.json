@@ -1,0 +1,45 @@
+{
+  "Otakon AMV Contest 2023": {
+    "start": "2023-07-28",
+    "end": "2023-07-30",
+    "periodLabel": "漫展会期",
+    "slug": "otakon",
+    "series": "Otakon AMV Contest",
+    "intro": "Otakon 在华盛顿特区举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Otakon",
+    "description": "赛果据社区转录的 Otakon 官方频道公告，分组一、二名与全场奖分别记载。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "社区转载的主办方奖项",
+        "url": "https://www.reddit.com/r/Otakon/comments/15dy6ya"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://cdn1.otakon.com/media/filer_public/e5/eb/e5ebf50b-84c7-490e-b25a-294421eeaa79/artshow-registration2023.pdf#page=1"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-c752ef7210add05",
+        "title": "Two Ball Concentraion Breathing",
+        "credits": [
+          "Aly-san"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Comedy",
+          "awards": [
+            "Comedy · 2nd"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

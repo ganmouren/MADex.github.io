@@ -1,0 +1,24 @@
+{
+  "Colorado Anime Fest AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "colorado-anime-fest",
+    "series": "Colorado Anime Fest AMV Contest",
+    "intro": "Colorado Anime Fest 在丹佛举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Colorado Anime Fest",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方获奖名单",
+        "url": "https://coanimefest.com/news/2025-amv-contest-winners"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公布的获奖作品，未包含完整参赛名单。"
+  }
+}

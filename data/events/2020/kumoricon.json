@@ -1,0 +1,108 @@
+{
+  "Kumoricon AMV Contest 2020": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "kumoricon",
+    "series": "Kumoricon AMV Contest",
+    "intro": "美国波特兰 Kumoricon 的 AMV 比赛设观众票选的类别奖及评委特别奖。",
+    "subtitle": "",
+    "organizer": "Kumoricon",
+    "description": "按展映组别列出入围作品，数字为放映顺序。官网另列最佳未入围作品，保留其实际状态。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届赛果",
+        "url": "https://kumoricon.amvawards.org/#h.vkmrswuqayk6"
+      },
+      {
+        "label": "当届获奖与作品链接",
+        "url": "https://www.kumoricon.org/amv-contest/2020"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-kumoricon-2020-5e3cf7b472ae",
+        "title": "Bending Inferno",
+        "credits": [
+          "Rider4Z"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "INTENSITY",
+          "section": "INTENSITY"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2020-51377e7661e8",
+        "title": "Calypso",
+        "credits": [
+          "Skydean"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "UPBEAT/FUN",
+          "section": "UPBEAT/FUN"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2020-61f4099fa2de",
+        "title": "Running in the Night",
+        "credits": [
+          "Synaesthesia"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "UPBEAT/FUN",
+          "section": "UPBEAT/FUN"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2020-31994889b3d7",
+        "title": "Five AM",
+        "credits": [
+          "Salt AMV"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "RETRO",
+          "section": "RETRO"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2020-3e8d50c21417",
+        "title": "New Ozai (Not Omashu)",
+        "credits": [
+          "MiraKayla"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "GUILTY PLEASURES",
+          "section": "GUILTY PLEASURES"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2020-e0e9fdb85bc4",
+        "title": "L'Histoire Homusexuelle d'Homura",
+        "credits": [
+          "KeiichiFace"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "GUILTY PLEASURES",
+          "section": "GUILTY PLEASURES"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

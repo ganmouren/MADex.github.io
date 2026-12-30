@@ -1,0 +1,528 @@
+{
+  "华语 MAD 文化祭 2022": {
+    "start": "2022-08-04",
+    "end": "2022-10-04",
+    "periodLabel": "征稿",
+    "slug": "huayu",
+    "series": "华语 MAD 文化祭",
+    "intro": "以华语歌曲为选曲主题的 MAD 比赛，简称华语祭。作品围绕中文歌词、音乐和影像展开，部分届次按传统系、静止系与风格系分别评选。",
+    "subtitle": "鹊桥仙 · 2022 华语祭",
+    "organizer": "登月计划 Mad-Project",
+    "description": "本届由登月计划主办，华语 MAD 文化祭、MAD Channel 与 MADMOE 麦萌协办。原公告预告 10 月放送，最终自 11 月 11 日至 20 日连续十天展映，每日六部，共六十部。",
+    "logo": "https://i0.hdslb.com/bfs/article/f79dbe8a50b234b4d66e45199161e6c18c437d07.jpg",
+    "announcements": [
+      {
+        "label": "开幕与征稿",
+        "url": "https://www.bilibili.com/read/cv17427040/",
+        "date": "2022-07-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1 · 彩虹节拍",
+        "url": "https://www.bilibili.com/video/BV1Vd4y1F7X2/",
+        "date": "2022-11-11",
+        "daily": true
+      },
+      {
+        "label": "Day 2 · 倔强的理由",
+        "url": "https://www.bilibili.com/video/BV1tg411q7iG/",
+        "date": "2022-11-12",
+        "daily": true
+      },
+      {
+        "label": "Day 3 · 只对你有感觉",
+        "url": "https://www.bilibili.com/video/BV1f14y1p74H/",
+        "date": "2022-11-13",
+        "daily": true
+      },
+      {
+        "label": "Day 4 · 着魔",
+        "url": "https://www.bilibili.com/video/BV1hG411F7jm/",
+        "date": "2022-11-14",
+        "daily": true
+      },
+      {
+        "label": "Day 5 · 修炼爱情",
+        "url": "https://www.bilibili.com/video/BV18t4y1N79P/",
+        "date": "2022-11-15",
+        "daily": true
+      },
+      {
+        "label": "Day 6 · 风雪依稀",
+        "url": "https://www.bilibili.com/video/BV1sd4y1b7Ep/",
+        "date": "2022-11-16",
+        "daily": true
+      },
+      {
+        "label": "Day 7 · 误入陷阱",
+        "url": "https://www.bilibili.com/video/BV1VD4y147XN/",
+        "date": "2022-11-17",
+        "daily": true
+      },
+      {
+        "label": "Day 8 · 如果我变成回忆",
+        "url": "https://www.bilibili.com/video/BV1Sv4y1m7Hz/",
+        "date": "2022-11-18",
+        "daily": true
+      },
+      {
+        "label": "Day 9 · 你的身影",
+        "url": "https://www.bilibili.com/video/BV1rY411o79B/",
+        "date": "2022-11-19",
+        "daily": true
+      },
+      {
+        "label": "Day 10 · 梦的光点",
+        "url": "https://www.bilibili.com/video/BV1rY411o7Wx/",
+        "date": "2022-11-20",
+        "daily": true
+      },
+      {
+        "label": "SFS 成员参赛合集",
+        "url": "https://www.bilibili.com/video/BV1V44y1D7tG/",
+        "date": "2022-11-27"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "huayu22-1-3",
+        "title": "记录者",
+        "credits": [
+          "青须_BeArd"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "1",
+          "eventDate": "2022-11-11",
+          "listOrder": "3"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-1-4",
+        "title": "睫毛弯弯",
+        "credits": [
+          "往霂"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "1",
+          "eventDate": "2022-11-11",
+          "listOrder": "4"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-1-5",
+        "title": "我爱你在地球上也不是大秘密",
+        "credits": [
+          "17169kHz_"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "1",
+          "eventDate": "2022-11-11",
+          "listOrder": "5"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-2-1",
+        "title": "野心",
+        "credits": [
+          "死歌"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "2",
+          "eventDate": "2022-11-12",
+          "listOrder": "1"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-2-2",
+        "title": "要奔向你，不过是面对狂风暴雨",
+        "credits": [
+          "17169kHz_"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "2",
+          "eventDate": "2022-11-12",
+          "listOrder": "2"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-2-3",
+        "title": "夏日已经结束，少年的人生还将继续",
+        "credits": [
+          "脸长得比手帅的薯片"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "2",
+          "eventDate": "2022-11-12",
+          "listOrder": "3"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-2-4",
+        "title": "山 海",
+        "credits": [
+          "BadLov3"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "2",
+          "eventDate": "2022-11-12",
+          "listOrder": "4"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-2-5",
+        "title": "强风的理由",
+        "credits": [
+          "真赤"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "2",
+          "eventDate": "2022-11-12",
+          "listOrder": "5"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-2-6",
+        "title": "繁星、随烟",
+        "credits": [
+          "Mob丿龙套"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "2",
+          "eventDate": "2022-11-12",
+          "listOrder": "6"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-3-2",
+        "title": "那心动的时间被你拉长",
+        "credits": [
+          "太阳在黑夜出来"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2022-11-13",
+          "listOrder": "2"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-3-3",
+        "title": "透明色的夏天",
+        "credits": [
+          "Yemoemoe"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2022-11-13",
+          "listOrder": "3"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-3-4",
+        "title": "遇见你是我的幸运",
+        "credits": [
+          "与你相差1世纪",
+          "荷加HejiaC"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2022-11-13",
+          "listOrder": "4"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-3-5",
+        "title": "红颜如雪发如霜",
+        "credits": [
+          "赵二哥"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2022-11-13",
+          "listOrder": "5"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-4-2",
+        "title": "【契约之吻完结向】我 們 啊",
+        "credits": [
+          "小名小敖"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2022-11-14",
+          "listOrder": "2"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-4-4",
+        "title": "绀海尽头",
+        "credits": [
+          "qy智子"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2022-11-14",
+          "listOrder": "4"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-4-5",
+        "title": "“Junk Dog”",
+        "credits": [
+          "脸黑的普通人"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2022-11-14",
+          "listOrder": "5"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-5-2",
+        "title": "心之轨迹",
+        "credits": [
+          "雪狐不想起床"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "eventDate": "2022-11-15",
+          "listOrder": "2"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-5-6",
+        "title": "哪里才能远离伤悲",
+        "credits": [
+          "amv404"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "eventDate": "2022-11-15",
+          "listOrder": "6"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-6-2",
+        "title": "单马尾女孩",
+        "credits": [
+          "16955720"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "eventDate": "2022-11-16",
+          "listOrder": "2"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-6-3",
+        "title": "当乍见．",
+        "credits": [
+          "wry未元"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "eventDate": "2022-11-16",
+          "listOrder": "3"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-7-3",
+        "title": "奔月",
+        "credits": [
+          "醉石散客"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2022-11-17",
+          "listOrder": "3"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-7-5",
+        "title": "背对背拥抱",
+        "credits": [
+          "S1CR_双羽"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2022-11-17",
+          "listOrder": "5"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-8-2",
+        "title": "这是一封离别信",
+        "credits": [
+          "冬生夏阳"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "8",
+          "eventDate": "2022-11-18",
+          "listOrder": "2"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-8-5",
+        "title": "失约的旅行",
+        "credits": [
+          "梨子"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "8",
+          "eventDate": "2022-11-18",
+          "listOrder": "5"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-9-1",
+        "title": "沉默的爱",
+        "credits": [
+          "明灯"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "9",
+          "eventDate": "2022-11-19",
+          "listOrder": "1"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-9-3",
+        "title": "相遇的思绪，渐渐相依",
+        "credits": [
+          "夏雪"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "9",
+          "eventDate": "2022-11-19",
+          "listOrder": "3"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-9-4",
+        "title": "寻你",
+        "credits": [
+          "往霖"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "9",
+          "eventDate": "2022-11-19",
+          "listOrder": "4"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-10-1",
+        "title": "最伟大的作品",
+        "credits": [
+          "一个不够成熟的夕"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "10",
+          "eventDate": "2022-11-20",
+          "listOrder": "1"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-10-2",
+        "title": "在远方",
+        "credits": [
+          "徒しち"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "10",
+          "eventDate": "2022-11-20",
+          "listOrder": "2"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-10-3",
+        "title": "女人就像酒，越久远越醇香",
+        "credits": [
+          "蓝白奶奶"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "10",
+          "eventDate": "2022-11-20",
+          "listOrder": "3"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      },
+      {
+        "slot": "huayu22-10-5",
+        "title": "夏日倾情",
+        "credits": [
+          "北歌潇潇"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "10",
+          "eventDate": "2022-11-20",
+          "listOrder": "5"
+        },
+        "note": "主办方每日展映节目单，待补单独投稿或时间。"
+      }
+    ]
+  }
+}

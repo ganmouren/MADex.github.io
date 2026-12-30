@@ -1,0 +1,106 @@
+{
+  "Colorado Anime Fest AMV Contest 2023": {
+    "start": "2023-03-10",
+    "end": "2023-03-12",
+    "periodLabel": "漫展会期",
+    "slug": "colorado-anime-fest",
+    "series": "Colorado Anime Fest AMV Contest",
+    "intro": "Colorado Anime Fest 在丹佛举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Colorado Anime Fest",
+    "description": "主办方公布了决赛展映作品和获奖标记。首场和第二场展映分设在周五、周六。",
+    "logo": "https://www.eventeny.com/event-pics/111754-cover-c8shwlgqcr691678323234-1200.jpg",
+    "announcements": [
+      {
+        "label": "决赛与获奖名单",
+        "url": "https://coanimefest.com/news/coaf-2023-amv-contest-list",
+        "date": "2023-04-17"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://coanimefest.com/about-us/past-conventions"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-51a5b926d3ae52d",
+        "title": "Monkie Man",
+        "credits": [
+          "SpuddStaaa"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Positivity"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-203642cbc2548db",
+        "title": "Mystery Girl",
+        "credits": [
+          "Maxwiible"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance",
+          "awards": [
+            "Romance Category"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-de87d72bf168691",
+        "title": "Reach for Each Other",
+        "credits": [
+          "cdlang84"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-1cb9e86d34d297b",
+        "title": "Lain…",
+        "credits": [
+          "Chad-leeB"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-788b91626678138",
+        "title": "Reaper",
+        "credits": [
+          "NBXD"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-00995c242418f05",
+        "title": "Waifu Division Rap Battle",
+        "credits": [
+          "Reyd Nguyen"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Wild Card"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

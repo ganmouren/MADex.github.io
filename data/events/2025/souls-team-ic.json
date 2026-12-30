@@ -1,0 +1,53 @@
+{
+  "Soul's Team Iron Chef 2025": {
+    "start": "2025-03-27",
+    "end": "2025-03-31",
+    "periodLabel": "制作",
+    "slug": "souls-team-ic",
+    "series": "Soul's Team Iron Chef",
+    "intro": "法国 Soul’s Team 举办的限时 AMV 比赛。参赛者从主办方给出的曲目中选曲，组队方式与评选规则按当届安排。",
+    "subtitle": "Battle Arena 第一季",
+    "organizer": "Soul’s Team",
+    "description": "Battle Arena 第一季采用双人合作制。两位作者共同制作一部 AMV，队伍按胜场数排名。官方战绩榜共列出 46 组，同胜场并列。制作时间按北京时间记录。",
+    "logo": "https://i.ytimg.com/vi/OhDIcNReKWg/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "比赛规则与北京时间",
+        "url": "https://madproducer.cn/archives/1644"
+      },
+      {
+        "label": "第一季官方战绩榜",
+        "url": "https://souls.team/results/battle-arena-1/"
+      },
+      {
+        "label": "主办方赛果视频",
+        "url": "https://www.youtube.com/watch?v=OhDIcNReKWg"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第一季官方展映播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLcl7Qxpv-bsxXGh6aycD0K7cRak33wBR_"
+      }
+    ],
+    "region": "法国",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "stic25-22",
+        "title": "I WANT",
+        "credits": [
+          "LINGDDD",
+          "MAOMAODE"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "1 胜",
+          "rank": 15
+        },
+        "note": ""
+      }
+    ]
+  }
+}

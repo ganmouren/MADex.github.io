@@ -1,0 +1,30 @@
+{
+  "FMS IC 2023": {
+    "start": "2023-07-12",
+    "end": "2023-07-16",
+    "periodLabel": "比赛",
+    "slug": "fms-ic",
+    "series": "FMS IC",
+    "intro": "Fighting Maniac Studio 发起的限时 AMV 比赛，作者在开赛后选曲并完成剪辑。",
+    "subtitle": "第三届 · 樱意乐章 Sakura Rhapsody",
+    "organizer": "Fighting Maniac Studio",
+    "description": "第三届「樱意乐章」由 Fighting Maniac Studio 举办。主办方在总集之外另列 10 个分 P，保留题名和曲包分类。",
+    "logo": "https://i0.hdslb.com/bfs/archive/550f0e0c614dea3659f52fa881a25658cbd4839b.png",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv24757151/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV1du411J7x5/",
+        "date": "2023-08-06"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

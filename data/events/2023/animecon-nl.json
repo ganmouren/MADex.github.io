@@ -1,0 +1,25 @@
+{
+  "AnimeCon AMV Competition 2023": {
+    "start": "2023-06-09",
+    "end": "2023-06-11",
+    "periodLabel": "漫展会期",
+    "slug": "animecon-nl",
+    "series": "AnimeCon AMV Competition",
+    "intro": "AnimeCon 在赖斯韦克举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "AnimeCon",
+    "description": "交稿截止日期为 5 月 27 日。5 月 20 日截止报名。首映赛要求作者到场参加。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/04/06/animecon-2023-amv-wettbewerb/",
+        "date": "2023-04-06"
+      }
+    ],
+    "collections": [],
+    "region": "荷兰",
+    "format": "评奖",
+    "scope": ""
+  }
+}

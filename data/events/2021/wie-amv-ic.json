@@ -1,0 +1,31 @@
+{
+  "WIE AMV IC 2021": {
+    "start": "2021-01-29",
+    "end": "2021-01-31",
+    "periodLabel": "比赛",
+    "slug": "wie-amv-ic",
+    "series": "WIE AMV IC",
+    "intro": "WIE TEAM 面向 AMV 作者举办的限时剪辑比赛。",
+    "subtitle": "第三届",
+    "organizer": "WIE TEAM",
+    "description": "第三届以「WIE 死界战线」为题，主办方按作品类型标注并公开 29 部作品。",
+    "logo": "https://i0.hdslb.com/bfs/archive/5677a1c4080319eda3c05054693ae23916bbb2e5.png",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv9287214/",
+        "date": "2021-01-15"
+      }
+    ],
+    "collections": [
+      {
+        "label": "作品合集",
+        "url": "https://www.bilibili.com/video/BV19K4y1n7go/",
+        "date": "2021-02-10"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

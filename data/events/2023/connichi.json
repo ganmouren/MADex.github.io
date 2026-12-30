@@ -1,0 +1,120 @@
+{
+  "Connichi AMV Contest 2023": {
+    "start": "2023-09-01",
+    "end": "2023-09-03",
+    "periodLabel": "漫展会期",
+    "slug": "connichi",
+    "series": "Connichi AMV Contest",
+    "intro": "德国 Connichi 的 AMV 正赛结合评委、观众与参赛作者的评分，AMV Expo 另列榜单。",
+    "subtitle": "",
+    "organizer": "Connichi",
+    "description": "交稿截止日期为 7 月 30 日。首映正赛收录 20 部，AMV Expo 另有 4 部入围作品。正赛总评结合评委、观众和参赛作者的分数。",
+    "logo": "https://www.connichi.de/wp-content/uploads/2023/08/conbuch.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/06/02/connichi-2023-amv-wettbewerb/",
+        "date": "2023-06-02"
+      },
+      {
+        "label": "正赛和 Expo 分项成绩",
+        "url": "https://animemusikvideos.de/inhalt/events/connichi-amv-contest/connichi-amv-wettbewerb-2023/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://animemusikvideos.de/2023/09/04/connichi-2023-amv-wettbewerb-ergebnisse/",
+        "date": "2023-09-04"
+      },
+      {
+        "label": "其他参赛稿展映",
+        "url": "https://animemusikvideos.de/2023/08/26/connichi-2023-amv-wettbewerb-botr/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLYtK8bkENr1TL_BjFW2U5L1hqOH1O_gAB"
+      }
+    ],
+    "region": "德国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "intl23-7b10722f1d981cf3",
+        "title": "Erkenntnis Colors",
+        "credits": [
+          "Aiko"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6.400",
+          "group": "正赛",
+          "section": "正赛",
+          "rank": 8
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-3d608fdac76f3f35",
+        "title": "Can’t stop the Connichi",
+        "credits": [
+          "monoomii"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6.243",
+          "group": "正赛",
+          "section": "正赛",
+          "rank": 9
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-e8727be3f0e4781a",
+        "title": "Chaos Seed",
+        "credits": [
+          "Silvere"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "5.645",
+          "group": "正赛",
+          "section": "正赛",
+          "rank": 12
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-5b8f077b924d48d9",
+        "title": "When I rule the world with my dumbbells",
+        "credits": [
+          "Moehre-Chan"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "5.256",
+          "group": "正赛",
+          "section": "正赛",
+          "rank": 17
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-01e4f9f3d6d7cef1",
+        "title": "DARKSIDE",
+        "credits": [
+          "Raven"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "4.844",
+          "group": "正赛",
+          "section": "正赛",
+          "rank": 19
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "MAGIA IC 2022": {
+    "start": "2022-05-06",
+    "end": "2022-05-15",
+    "periodLabel": "比赛",
+    "slug": "magia-ic",
+    "series": "MAGIA IC",
+    "intro": "围绕当届曲包展开的限时 MAD 创作比赛。",
+    "subtitle": "第三届 · 狂欢派对",
+    "organizer": "",
+    "description": "",
+    "logo": "https://i2.hdslb.com/bfs/archive/1e9011d7aa13256df6dc670204a9353a4c3fd41d.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/649198072397561939"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十五名及单项奖合集",
+        "url": "https://www.bilibili.com/video/BV1h3411V7UW/",
+        "date": "2022-05-27"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1h3411V7UW-p16",
+        "title": "JOKER",
+        "credits": [
+          "嚣翼零"
+        ],
+        "result": {
+          "awards": [
+            "最佳影视"
+          ]
+        },
+        "note": "未单独收录"
+      }
+    ]
+  }
+}

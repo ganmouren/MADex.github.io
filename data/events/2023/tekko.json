@@ -1,0 +1,371 @@
+{
+  "Tekko AMV Contest 2023": {
+    "start": "2023-07-20",
+    "end": "2023-07-23",
+    "periodLabel": "漫展会期",
+    "slug": "tekko",
+    "series": "Tekko AMV Contest",
+    "intro": "Tekko 在匹兹堡举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Tekko",
+    "description": "主办方按作者名公布入围者，部分人有多部作品入围。名单未逐部列出标题。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方历届入围名单",
+        "url": "https://www.tekko.us/amv"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.eventeny.com/events/applications/application/?id=1793"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "na23-ad71ec43869146be-1",
+        "title": "",
+        "credits": [
+          "CamiChan19"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-49d0063aef242cf5-1",
+        "title": "",
+        "credits": [
+          "drewaconclusion"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-49d0063aef242cf5-2",
+        "title": "",
+        "credits": [
+          "drewaconclusion"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-08c05125db4fda71-1",
+        "title": "",
+        "credits": [
+          "Gestalt"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-68c228f5896de577-1",
+        "title": "",
+        "credits": [
+          "hamstar138"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-0200e4bbdab59ef8-1",
+        "title": "",
+        "credits": [
+          "James Blond"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-0200e4bbdab59ef8-2",
+        "title": "",
+        "credits": [
+          "James Blond"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-bbe5414cef1b5bd9-1",
+        "title": "",
+        "credits": [
+          "Kireblue"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-a6a75aa57af07c50-1",
+        "title": "",
+        "credits": [
+          "Nashironeko"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-dad80add72cb9ca8-1",
+        "title": "",
+        "credits": [
+          "Nuke"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-a6afcb64d5c4f49e-1",
+        "title": "",
+        "credits": [
+          "Pablo Shoe"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-53424eef9277af70-1",
+        "title": "",
+        "credits": [
+          "PiercedSky"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-3e33d6387a2e388a-1",
+        "title": "",
+        "credits": [
+          "Sayoria"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-3e33d6387a2e388a-2",
+        "title": "",
+        "credits": [
+          "Sayoria"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-aa2f7d8673b1cfe4-1",
+        "title": "",
+        "credits": [
+          "Seasaltmemories"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-3d735c5f23923bdd-1",
+        "title": "",
+        "credits": [
+          "SilkAMV"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-1042cb8ef433ddfc-1",
+        "title": "",
+        "credits": [
+          "SonsofKorhal9"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-64ea602a96d6aca0-1",
+        "title": "",
+        "credits": [
+          "Speedy180"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-64ea602a96d6aca0-2",
+        "title": "",
+        "credits": [
+          "Speedy180"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-ebd5cc7ebe02606b-1",
+        "title": "",
+        "credits": [
+          "SpuddStaaa"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-cb1c48908fb29e5b-1",
+        "title": "",
+        "credits": [
+          "Synæsthesia Productions"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-d4e59b2bd788271f-1",
+        "title": "",
+        "credits": [
+          "ThatOneGuy"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-ec1d7dfba4a2bfd1-1",
+        "title": "",
+        "credits": [
+          "thefanvideoer2"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-ec1d7dfba4a2bfd1-2",
+        "title": "",
+        "credits": [
+          "thefanvideoer2"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-ec1d7dfba4a2bfd1-3",
+        "title": "",
+        "credits": [
+          "thefanvideoer2"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-6ee7590234220b11-1",
+        "title": "",
+        "credits": [
+          "Toon Addict Productions"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-778cdb36deb1b6f8-1",
+        "title": "",
+        "credits": [
+          "Trenzilla"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-9cd7c294016a3a0d-1",
+        "title": "",
+        "credits": [
+          "Troubleclef (Tsunderbird Studios)"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-70f76b5901ad86bc-1",
+        "title": "",
+        "credits": [
+          "Tyken"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-8acc62d5039bd985-1",
+        "title": "",
+        "credits": [
+          "UnluckyArtist"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      },
+      {
+        "slot": "na23-27f06555eb3510cc-1",
+        "title": "",
+        "credits": [
+          "ZeonicFreak"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列入围署名与数量，待核片名及单片。"
+      }
+    ]
+  }
+}

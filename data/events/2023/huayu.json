@@ -1,0 +1,593 @@
+{
+  "华语 MAD 文化祭 2023": {
+    "start": "2023-09-06",
+    "end": "2023-12-23",
+    "periodLabel": "征稿",
+    "slug": "huayu",
+    "series": "华语 MAD 文化祭",
+    "intro": "以华语歌曲为选曲主题的 MAD 比赛，简称华语祭。作品围绕中文歌词、音乐和影像展开，部分届次按传统系、静止系与风格系分别评选。",
+    "subtitle": "癸卯年华语祭",
+    "organizer": "NNZ_studio、17169kHz",
+    "description": "本届在 2023 年征稿，2024 年 1 月 27 日至 2 月 2 日分七日展映。44 部入围作品中，昊瀚Heimat 和西洋女巫分别获得静止、传统赛道状元奖。",
+    "logo": "https://i0.hdslb.com/bfs/article/ea0172d6ff6caa0c044dd097ca31c699c94764f7.png",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/838188650770465106",
+        "date": "2023-09-06"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://www.bilibili.com/opus/894575416414568468"
+      },
+      {
+        "label": "入围及获奖名单",
+        "url": "https://i0.hdslb.com/bfs/article/5195996aa3733dc5d081ca8f1ee8f94f222246922.png@1192w.avif"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1 · 绽放时",
+        "url": "https://www.bilibili.com/video/BV15T4y187P5/",
+        "date": "2024-01-27",
+        "daily": true
+      },
+      {
+        "label": "Day 2 · 离别的“昔日织”",
+        "url": "https://www.bilibili.com/video/BV1d5411k7Jm/",
+        "date": "2024-01-28",
+        "daily": true
+      },
+      {
+        "label": "Day 3 · 可惜没如果",
+        "url": "https://www.bilibili.com/video/BV1NT4y1t7WV/",
+        "date": "2024-01-29",
+        "daily": true
+      },
+      {
+        "label": "Day 4 · 至死不渝",
+        "url": "https://www.bilibili.com/video/BV166421g7ca/",
+        "date": "2024-01-30",
+        "daily": true
+      },
+      {
+        "label": "Day 5 · 爱情陷阱",
+        "url": "https://www.bilibili.com/video/BV1hB42167Wo/",
+        "daily": true
+      },
+      {
+        "label": "Day 6 · 风萧萧兮易水寒",
+        "url": "https://www.bilibili.com/video/BV1mp421d7vM/",
+        "daily": true
+      },
+      {
+        "label": "Day 7 · 思绪舛互。",
+        "url": "https://www.bilibili.com/video/BV1zK42117q7/",
+        "date": "2024-02-02",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "主题赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-huayu-23-645ab0980de53c7a",
+        "title": "请指导我，宿傩大人！",
+        "credits": [
+          "Skialys"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "section": "华语传统",
+          "awards": [
+            "金榜奖",
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-9bad36807a69c926",
+        "title": "禁止相拥",
+        "credits": [
+          "青须_BeArd"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2024-01-30",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-ee9079477654e928",
+        "title": "数人世相逢",
+        "credits": [
+          "koyo"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "section": "华语静止",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-b698a45f0401ce80",
+        "title": "只能离开",
+        "credits": [
+          "永遠の友人A"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-bb7642625a581fed",
+        "title": "挚友",
+        "credits": [
+          "BaiHuaL"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2024-01-30",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-a006ab210e31807c",
+        "title": "快意恩仇",
+        "credits": [
+          "壹之型Onetype"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2024-02-02",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-5cc7d636825a2458",
+        "title": "独一无二的星星",
+        "credits": [
+          "果毬"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2024-01-29",
+          "section": "华语静止",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-283580db3f9c04a1",
+        "title": "我想弄哭你",
+        "credits": [
+          "冬生夏阳"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2024-01-29",
+          "section": "华语静止",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-ea312b662d0ba08b",
+        "title": "山海",
+        "credits": [
+          "霪雨霏"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2024-01-29",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-3de8999cfc3f4c8a",
+        "title": "逝者长已矣，生者永存悲",
+        "credits": [
+          "佐猫"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-1713cff5c9f21c66",
+        "title": "眷恋",
+        "credits": [
+          "海音"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2024-01-30",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-ba341d07348af609",
+        "title": "烟火彼岸",
+        "credits": [
+          "尽量不发呆的亡心"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2024-02-02",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-0089f42a93c2e93e",
+        "title": "鲜衣怒马少年时",
+        "credits": [
+          "三明治"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "section": "华语静止",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-f544ec7006b8bac6",
+        "title": "一如初见的你",
+        "credits": [
+          "秋叶颜Akiyoru"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2024-01-30",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-f9e153fa91c5cbc2",
+        "title": "坚信未来亦如童话般美好",
+        "credits": [
+          "-御鹿-"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2024-02-02",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-6a9f01a0a4a84eb9",
+        "title": "快乐女孩",
+        "credits": [
+          "终太"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2024-01-29",
+          "section": "华语风格",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-9a4d91a8c53d083c",
+        "title": "我只想见你",
+        "credits": [
+          "白鹭不易"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-93fc5a8749b8aad1",
+        "title": "心电心",
+        "credits": [
+          "茶舞优人"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "海报署名字形待核，暂不匹配账号"
+      },
+      {
+        "slot": "list-huayu-23-78e81a4879ea6316",
+        "title": "你瞒我瞒",
+        "credits": [
+          "夜枫"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "海报署名字形待核，暂不匹配账号"
+      },
+      {
+        "slot": "list-huayu-23-e403b25d491c5c06",
+        "title": "致青梅竹马的你",
+        "credits": [
+          "十六"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-f51a4cea693e4123",
+        "title": "如风一般 飘浮于我",
+        "credits": [
+          "雪凛SnowLin"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "3",
+          "eventDate": "2024-01-29",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-a60bfcbe4698eb3b",
+        "title": "为你而作的歌",
+        "credits": [
+          "哈以桑"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2024-01-30",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-3be7de013698ed52",
+        "title": "与梦盛开",
+        "credits": [
+          "海音"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-ed38636f0de03d64",
+        "title": "岁月神偷",
+        "credits": [
+          "羊羔子"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-442ec9cb438f91f7",
+        "title": "我用歌声诠释你的梦",
+        "credits": [
+          "中国好声音队"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "七人自唱MEP",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-115842b5b020c273",
+        "title": "谁说太阳会找到月亮",
+        "credits": [
+          "夏影"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-0161f84a8f6ebb4d",
+        "title": "屿上光路",
+        "credits": [
+          "77M"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2024-01-30",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-1ae8c746961baef8",
+        "title": "地狱之鸣",
+        "credits": [
+          "我是鲸落神喵喵喵"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-a184ac20b5aa7d97",
+        "title": "偶发的未来",
+        "credits": [
+          "碳化猫CoCat"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-f936ca25e0a7511e",
+        "title": "瞎了灯",
+        "credits": [
+          "RANER-然"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      },
+      {
+        "slot": "list-huayu-23-245117f7267025d1",
+        "title": "三个人的电影",
+        "credits": [
+          "ZSDS卡戎"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "海报署名字形待核，暂不匹配账号"
+      },
+      {
+        "slot": "list-huayu-23-68f609e4c9741188",
+        "title": "不如不见",
+        "credits": [
+          "夏影"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "section": "华语传统",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "待补单独投稿"
+      }
+    ]
+  }
+}

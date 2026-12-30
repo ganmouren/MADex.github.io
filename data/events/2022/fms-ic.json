@@ -1,0 +1,30 @@
+{
+  "FMS IC 2022": {
+    "start": "2022-07-15",
+    "end": "2022-07-19",
+    "periodLabel": "比赛",
+    "slug": "fms-ic",
+    "series": "FMS IC",
+    "intro": "Fighting Maniac Studio 发起的限时 AMV 比赛，作者在开赛后选曲并完成剪辑。",
+    "subtitle": "第二届 · 薪火笙歌 Neonatal",
+    "organizer": "Fighting Maniac Studio",
+    "description": "",
+    "logo": "https://i2.hdslb.com/bfs/archive/3ee8b61ee6adb7b6d51edfdbf6255dd077998157.png",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/677864401934483622"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV1hd4y1T7cD/",
+        "date": "2022-08-02"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

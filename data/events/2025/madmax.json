@@ -1,0 +1,141 @@
+{
+  "MADMAX 2025": {
+    "start": "2025-12-25",
+    "end": "2025-12-29",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "winner": "left",
+        "eventDate": "2025-12-25",
+        "left": [
+          {
+            "title": "花たちに希望を",
+            "author": "ShanaZz",
+            "workId": "sm45755477",
+            "votes": 51
+          }
+        ],
+        "right": [
+          {
+            "title": "beside you 日文版",
+            "author": "零月无痕",
+            "workId": "sm45755448",
+            "votes": 29
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "winner": "right",
+        "eventDate": "2025-12-26",
+        "left": [
+          {
+            "title": "500nmの虚構",
+            "author": "前島鹿子",
+            "workId": "sm45755513",
+            "votes": 30
+          }
+        ],
+        "right": [
+          {
+            "title": "罪と罰",
+            "author": "Oxoxxidane",
+            "workId": "BV1QNB9BAE25",
+            "votes": 36
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "status": "双方未提出，比赛取消",
+        "eventDate": "2025-12-27",
+        "left": [
+          {
+            "title": "",
+            "author": "L2S"
+          }
+        ],
+        "right": [
+          {
+            "title": "",
+            "author": "Nicetuiti"
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "winner": "left",
+        "eventDate": "2025-12-28",
+        "left": [
+          {
+            "title": "夜明け",
+            "author": "sAlmOn",
+            "workId": "sm45772787",
+            "votes": 39
+          }
+        ],
+        "right": [
+          {
+            "title": "Distance",
+            "author": "POL",
+            "workId": "sm45772840",
+            "votes": 32
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "winner": "left",
+        "eventDate": "2025-12-29",
+        "left": [
+          {
+            "title": "The Devil's Bath",
+            "author": "軍魔",
+            "workId": "sm45776107",
+            "votes": 89
+          }
+        ],
+        "right": [
+          {
+            "title": "過去、未来、あなたとわたし",
+            "author": "ND-NHK",
+            "workId": "sm45775911",
+            "votes": 34
+          }
+        ]
+      }
+    ],
+    "slug": "madmax",
+    "series": "MADMAX",
+    "intro": "日本的静止画 MAD 对战赛。每组作品同时公开，由观众投票决定胜负。赛程按日编排，作者的连胜记录还关系到赛事称号。",
+    "subtitle": "静止画 MAD 对战 · 12 月 25 日至 29 日",
+    "organizer": "ぐんま",
+    "description": "本届每天安排一组对战，按日本时间零点公开。第三天双方均未提出，其余四场共展映八部作品。",
+    "logo": "https://twipla.jp/imgs/2507/57808040626262.png",
+    "announcements": [
+      {
+        "label": "主办方征集公告",
+        "url": "https://twipla.jp/events/687269"
+      },
+      {
+        "label": "参赛名单与对阵介绍（Skyscraper）",
+        "url": "https://babanba-n.mydns.jp/blog/2025/12/21/12-25-%E3%81%8B%E3%82%89-mad-max-2025-%E9%96%8B%E5%82%AC%E3%81%A7%E3%81%99",
+        "date": "2025-12-21"
+      },
+      {
+        "label": "主办方历届票数与赛果",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/mad_max_date.htm"
+      }
+    ],
+    "collections": [
+      {
+        "label": "分日展映索引（Skyscraper）",
+        "url": "https://babanba-n.mydns.jp/blog/2025/12/24/mad-max-2025-%E9%96%8B%E5%B9%95"
+      }
+    ],
+    "region": "日本",
+    "format": "matches",
+    "scope": ""
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "Anime Boston AMV Contest 2024": {
+    "start": "2024-03-29",
+    "end": "2024-03-31",
+    "periodLabel": "漫展会期",
+    "slug": "anime-boston",
+    "series": "Anime Boston AMV Contest",
+    "intro": "Anime Boston 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Boston",
+    "description": "征稿截止日为 2024-02-10。",
+    "logo": "https://www.eventeny.com/event-pics/250941-cover-9h170djsmvw31696557405-1200.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/01/04/anime-boston-2024-amv-wettbewerb/",
+        "date": "2024-01-04"
+      },
+      {
+        "label": "AMV Awards · 2024 入围与赛果",
+        "url": "https://ab.amvawards.org/#h.q0z5cb6m5hzt"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-603c8597f9ca545",
+        "title": "Save Me",
+        "credits": [
+          "Lelani"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "DRAMA"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-79c0fc7ca716a9d",
+        "title": "Kidnapped [My Past]",
+        "credits": [
+          "Csaba Vasas"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "OTHER"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-0fb56dcced35d13",
+        "title": "A Million Dollars",
+        "credits": [
+          "Smoothi3"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "FUN/COMEDY"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "华语 MAD 文化祭 2025": {
+    "start": "2025-11-09",
+    "end": "2026-03-21",
+    "periodLabel": "征稿",
+    "slug": "huayu",
+    "series": "华语 MAD 文化祭",
+    "intro": "以华语歌曲为选曲主题的 MAD 比赛，简称华语祭。作品围绕中文歌词、音乐和影像展开，部分届次按传统系、静止系与风格系分别评选。",
+    "subtitle": "",
+    "organizer": "MAD 九课、登月计划 Mad-Project",
+    "description": "本届与登月漫想联动，华语曲目单设赛道，接受个人、双人及多人合作。主办方只评入围，不排名次。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/11/1762598722-87e93b15e2d2e419c861fdbf1347657f698043596.webp",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/1132536498963349536",
+        "date": "2025-11-08"
+      },
+      {
+        "label": "联动赛制说明",
+        "url": "https://www.bilibili.com/opus/1132312619499126789",
+        "date": "2025-11-06"
+      },
+      {
+        "label": "参赛办法",
+        "url": "https://madproducer.com/archives/2285",
+        "date": "2025-11-08"
+      },
+      {
+        "label": "联合宣传片",
+        "url": "https://www.bilibili.com/video/BV1bh2PBrE7X/",
+        "date": "2025-11-07"
+      }
+    ],
+    "collections": [
+      {
+        "label": "华语赛道评审回放 · 菲多莉、西洋女巫",
+        "url": "https://www.bilibili.com/video/BV18TQmByEYe/",
+        "date": "2026-03-25"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "展映",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "huayu25-replay-01-6",
+        "title": "有的告别，是悄无声息的。",
+        "credits": [
+          "樱Asuka"
+        ],
+        "result": {
+          "status": "参赛"
+        },
+        "note": "评审回放第一天有记录，单投待核。"
+      }
+    ]
+  }
+}

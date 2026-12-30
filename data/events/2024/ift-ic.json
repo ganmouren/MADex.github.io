@@ -1,0 +1,456 @@
+{
+  "IFT IC 2024": {
+    "start": "2024-07-15",
+    "end": "2024-07-22",
+    "periodLabel": "比赛",
+    "slug": "ift-ic",
+    "series": "IFT IC",
+    "intro": "InFinite Team 举办的限时 MAD 比赛，参赛者从公布的曲包选曲，在截止前交稿。",
+    "subtitle": "第四届",
+    "organizer": "InFinite Team",
+    "description": "主办方公开 39 份投稿的排名，前 15 名入围。入围展映为连续合集。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/07/1742035276-1718180903-2024-Ic.webp",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv35337039/"
+      },
+      {
+        "label": "麦德工坊转载",
+        "url": "https://madproducer.cn/archives/398",
+        "date": "2024-06-12"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://madproducer.cn/archives/612",
+        "date": "2024-07-28"
+      },
+      {
+        "label": "宣传片 1",
+        "url": "https://www.bilibili.com/video/BV1hs421u7Cu/",
+        "date": "2024-06-12"
+      },
+      {
+        "label": "宣传片 2",
+        "url": "https://www.bilibili.com/video/BV1bT421k7mG/",
+        "date": "2024-07-13"
+      },
+      {
+        "label": "入围作品时间表",
+        "url": "https://www.bilibili.com/read/cv36448394/",
+        "date": "2024-07-28"
+      }
+    ],
+    "collections": [
+      {
+        "label": "作品合集",
+        "url": "https://www.bilibili.com/video/BV1Jn4y1f7Qk/",
+        "date": "2024-07-28"
+      },
+      {
+        "label": "入围合集 · YouTube",
+        "url": "https://www.youtube.com/watch?v=cj2FcWILysw"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "主办方总榜及可核实的独立投稿与展映位置。",
+    "pending": [
+      {
+        "slot": "list-ift-ic-24-2",
+        "title": "奇点",
+        "credits": [
+          "Shionya"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 2
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-3",
+        "title": "乱码",
+        "credits": [
+          "寻血猎犬"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-5",
+        "title": "答辩",
+        "credits": [
+          "叶萌爱玲"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 5
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-6",
+        "title": "Boogie Up!",
+        "credits": [
+          "我不是多汁"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 6
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-7",
+        "title": "至臻裂开影",
+        "credits": [
+          "A酱deus_C-mep"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 7
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-8",
+        "title": "万缕情丝织就喜悲哀乐",
+        "credits": [
+          "叶萌爱玲"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 8
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-10",
+        "title": "Interstellar travel",
+        "credits": [
+          "最后开の花"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 10
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-11",
+        "title": "SAVE",
+        "credits": [
+          "御坂"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 11
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-16",
+        "title": "凶器",
+        "credits": [
+          "ID真难取啊啊啊"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 16
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-17",
+        "title": "再生",
+        "credits": [
+          "kimi月"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 17
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-18",
+        "title": "恋太郎的恋爱故事",
+        "credits": [
+          "初雪草ki"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 18
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-19",
+        "title": "牛魔日烧之爽看电锯人",
+        "credits": [
+          "STIC FUN笑冠军"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 19
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-20",
+        "title": "幻影死神",
+        "credits": [
+          "逸凡Zed"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 20
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-21",
+        "title": "阿甘正传",
+        "credits": [
+          "LanP"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 21
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-22",
+        "title": "覆灭重生",
+        "credits": [
+          "黑川kulokawa"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 22
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-23",
+        "title": "牛魔日烧之我唐完了",
+        "credits": [
+          "冬阳雪恋"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 23
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-24",
+        "title": "牛魔日烧之刚睡醒就来烧",
+        "credits": [
+          "我不是逸凡zed"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 24
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-25",
+        "title": "夏日狂欢",
+        "credits": [
+          "会哦啊q"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 25
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-26",
+        "title": "I have loved you for a thousand years",
+        "credits": [
+          "tundra-F1"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 26
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-27",
+        "title": "决心",
+        "credits": [
+          "TangCynic"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 27
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-29",
+        "title": "NIUMORISHAO",
+        "credits": [
+          "RANER-然"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 29
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-30",
+        "title": "无望",
+        "credits": [
+          "初寒"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 30
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-31",
+        "title": "牛魔日烧之我不想做电锯人",
+        "credits": [
+          "鲸落超级无敌宇宙霹雳牛逼暴龙兽"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 31
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-32",
+        "title": "%dc%bd%c4%fe%c4%c8",
+        "credits": [
+          "MHH"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 32
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-33",
+        "title": "恭迎剑圣回归！",
+        "credits": [
+          "清蒸百事"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 33
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-34",
+        "title": "THE PRAYER OF WITCH",
+        "credits": [
+          "YOISAKI"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 34
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-35",
+        "title": "片头应该放在片头吗",
+        "credits": [
+          "我也不是逸凡zed"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 35
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-36",
+        "title": "重生之我在ic当炮灰",
+        "credits": [
+          "风对我的微笑"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 36
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-37",
+        "title": "从早嗨到晚",
+        "credits": [
+          "佐猫"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 37
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-38",
+        "title": "如此",
+        "credits": [
+          "HyResad"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 38
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-ift-ic-24-39",
+        "title": "亲嘴大作战",
+        "credits": [
+          "叶萌爱玲"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 39
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

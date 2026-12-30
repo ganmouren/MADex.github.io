@@ -1,0 +1,38 @@
+{
+  "成都 MAD 大赛 2022": {
+    "start": "2022-03-09",
+    "end": "2022-05-24",
+    "periodLabel": "征稿",
+    "slug": "chengdu-mad",
+    "series": "成都 MAD 大赛",
+    "intro": "成都地区发起的 MAD、AMV 创作比赛，在哔哩哔哩分日展映入围作品。",
+    "subtitle": "第一届",
+    "organizer": "成都信息工程大学零之动漫社、樱花次元社",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/630999462589759522",
+        "date": "2022-02-25"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 4",
+        "url": "https://www.bilibili.com/video/BV13S4y1i7xP/",
+        "date": "2022-06-09",
+        "daily": true
+      },
+      {
+        "label": "Day 5",
+        "url": "https://www.bilibili.com/video/BV1gY4y147fW/",
+        "date": "2022-06-10",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

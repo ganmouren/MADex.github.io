@@ -1,0 +1,48 @@
+{
+  "Anime NYC AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-nyc",
+    "series": "Anime NYC AMV Contest",
+    "intro": "Anime NYC 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime NYC",
+    "description": "现场观众选出各组前两名及全场最佳。另设短片展映、评委及工作人员奖。Hidden AMV Hits 表彰未入围的作品。",
+    "logo": "https://i.ytimg.com/vi/CNc1Zb0qCrY/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "2025 年作品与评选结果",
+        "url": "https://anyc.amvawards.org/#h.hlc2m6ogai84"
+      },
+      {
+        "label": "主办方获奖公告",
+        "url": "https://animenyc.com/2025-amv-contest-results/",
+        "date": "2025-08-24"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLajji9ZWbPwePPcWfZPLiHZ8dAJWUqCZo"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "anyc25-83",
+        "title": "Rapid Unplanned Dissasembly",
+        "credits": [
+          "Xophilarus"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama"
+        },
+        "note": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "aniMUC AMV Contest 2024": {
+    "start": "2024-04-05",
+    "end": "2024-04-07",
+    "periodLabel": "漫展会期",
+    "slug": "animuc",
+    "series": "aniMUC AMV Contest",
+    "intro": "aniMUC 在德国菲尔斯滕费尔德布鲁克举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "aniMUC",
+    "description": "征稿截止日为 2024-03-03。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/01/18/animuc-2024-amv-wettbewerb/",
+        "date": "2024-01-18"
+      },
+      {
+        "label": "主办方会期记录",
+        "url": "https://animuc.de/wp-content/uploads/2024/03/Conbuch2024.pdf"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "",
+    "scope": "已收录本届赛事资料，参赛名单待补。"
+  }
+}

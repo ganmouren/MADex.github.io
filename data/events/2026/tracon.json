@@ -1,0 +1,36 @@
+{
+  "Tracon AMV Contest 2026": {
+    "start": "2026-09-04",
+    "end": "2026-09-06",
+    "periodLabel": "漫展会期",
+    "slug": "tracon",
+    "series": "Tracon AMV Contest",
+    "intro": "芬兰坦佩雷 Tracon 的 AMV 赛事，包括正赛和独立评选的特别组。",
+    "subtitle": "",
+    "organizer": "Tracon",
+    "description": "正赛决赛于 9 月 5 日举行。主办方另外设置高手邀请赛、片头主题赛和供未入选正赛的作品参加的 AMV Show。片头赛在 9 月 6 日举行，参赛者为真实或虚构的漫展制作完整的 AMV 比赛开场片。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "正赛规则与时间",
+        "url": "https://2026.tracon.fi/ohjelma/amv/amv-kilpailu/"
+      },
+      {
+        "label": "邀请赛 Päälliköiden ottelu",
+        "url": "https://2026.tracon.fi/ohjelma/amv/paallikoiden-ottelu/"
+      },
+      {
+        "label": "片头主题赛规则",
+        "url": "https://2026.tracon.fi/ohjelma/amv/amv-extra/"
+      },
+      {
+        "label": "AMV Show 说明",
+        "url": "https://2026.tracon.fi/ohjelma/amv/amv-show/"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

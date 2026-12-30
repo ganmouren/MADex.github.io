@@ -1,0 +1,34 @@
+{
+  "HCCG 比赛 2023": {
+    "start": "",
+    "end": "",
+    "periodLabel": "征稿",
+    "slug": "hccg",
+    "series": "HCCG 比赛",
+    "intro": "HCCG-MAD-TEAM 举办的 MAD 比赛。",
+    "subtitle": "火车出轨 行动！",
+    "organizer": "HCCG-MAD-TEAM",
+    "description": "HCCG-MAD-TEAM 于 2023 年 3 月 10 日发布当届专栏。三行道担任主催，宣传片介绍了动画、风格系作品的奖励和最佳效果奖。",
+    "logo": "https://i1.hdslb.com/bfs/archive/392b1830a6dce55e922a753b04b33d7d5b6eec8a.jpg",
+    "announcements": [
+      {
+        "label": "主办方主页专栏",
+        "url": "https://space.bilibili.com/38312956",
+        "date": "2023-03-10"
+      },
+      {
+        "label": "参赛者年度回顾",
+        "url": "https://www.bilibili.com/read/cv28879502/"
+      },
+      {
+        "label": "主催宣传片与奖金说明",
+        "url": "https://www.bilibili.com/video/BV13g4y1g7wk/",
+        "date": "2023-04-01"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

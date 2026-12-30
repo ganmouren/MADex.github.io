@@ -1,0 +1,40 @@
+{
+  "红白 MAD 合战 2025": {
+    "start": "2025-08-09",
+    "end": "2025-11-30",
+    "periodLabel": "征稿",
+    "collections": [
+      {
+        "label": "参赛组排名合集",
+        "url": "https://www.bilibili.com/video/BV1dKVY6sEm9/",
+        "date": "2026-05-29"
+      },
+      {
+        "label": "表演组合集",
+        "url": "https://www.bilibili.com/video/BV1uVVb6PEiX/",
+        "date": "2026-05-29"
+      }
+    ],
+    "slug": "hongbai-mad",
+    "series": "红白 MAD 合战",
+    "intro": "蓬萊電機发起的 MAD 合战，近年与成都高校联办，设有线下放映和评选。",
+    "subtitle": "第 29 回 · 暨第四届成都高校 MAD 合战",
+    "organizer": "蓬萊電機 MAD TEAM",
+    "description": "第二十九回与第四届成都高校 MAD 合战联办。参赛组共七部，表演组三部，分别在两个合集中展映。2025 年开始征稿，主办方于 2026 年 5 月 29 日公布两组合集。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/08/1754714048-574b4cdd48627ba87adf6a3ebb5f370c485450109.png@.webp",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv42621428/"
+      },
+      {
+        "label": "麦德工坊转载",
+        "url": "https://madproducer.cn/archives/2125",
+        "date": "2025-08-09"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分组对战",
+    "scope": "参赛组七部，表演组三部。两组分别列出，表演作品不计入排名。"
+  }
+}

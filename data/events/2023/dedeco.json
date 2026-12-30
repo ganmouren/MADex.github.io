@@ -1,0 +1,29 @@
+{
+  "DeDeCo AMV Contest 2023": {
+    "start": "2023-02-17",
+    "end": "2023-02-19",
+    "periodLabel": "漫展会期",
+    "slug": "dedeco",
+    "series": "DeDeCo AMV Contest",
+    "intro": "德累斯顿 DeDeCo 在动漫展期间举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "DeDeCo",
+    "description": "交稿截止日期为 2 月 5 日。允许非首发作品参赛，但不接受已在其他比赛获奖的作品。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2022/10/22/dedeco-2023-amv-wettbewerb/",
+        "date": "2022-10-22"
+      },
+      {
+        "label": "主办方竞赛章程",
+        "url": "https://dedeco-online.de/de/conventions/dedeco-2023/pages/amv-wettbewerb"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "评奖",
+    "scope": ""
+  }
+}

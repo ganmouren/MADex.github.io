@@ -1,0 +1,110 @@
+{
+  "华语 MAD 文化祭 2020": {
+    "start": "2020-07-01",
+    "end": "2021-02-21",
+    "periodLabel": "征稿",
+    "slug": "huayu",
+    "series": "华语 MAD 文化祭",
+    "intro": "以华语歌曲为选曲主题的 MAD 比赛，简称华语祭。作品围绕中文歌词、音乐和影像展开，部分届次按传统系、静止系与风格系分别评选。",
+    "subtitle": "庚子年华宵祭",
+    "organizer": "MAD活动、华语祭活动委",
+    "description": "本届以「华宵祭」名义举办。主办方将华语歌曲或华语部分超过全曲一半的歌曲作为选曲条件。作品在 2021 年 2 月 27 日至 3 月 6 日分七日展映，6 月 18 日公布 13 部入围作品。",
+    "logo": "https://i0.hdslb.com/bfs/article/55092d97fc98ee017a925a5d25c48c303d09bb73.png",
+    "announcements": [
+      {
+        "label": "开幕与征稿",
+        "url": "https://www.bilibili.com/read/cv6620676/",
+        "date": "2020-07-03"
+      },
+      {
+        "label": "宣传片一",
+        "url": "https://www.bilibili.com/video/BV1K5411Y7BQ/",
+        "date": "2020-07-03"
+      },
+      {
+        "label": "宣传片二",
+        "url": "https://www.bilibili.com/video/BV15z4y1Q7nN/",
+        "date": "2020-07-30"
+      },
+      {
+        "label": "庚子年华宵祭入围结果",
+        "url": "https://www.bilibili.com/read/cv11782994/",
+        "date": "2021-06-18"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1 · 往",
+        "url": "https://www.bilibili.com/video/BV1QU4y1H7mo/",
+        "date": "2021-02-27",
+        "daily": true
+      },
+      {
+        "label": "Day 2 · 岁",
+        "url": "https://www.bilibili.com/video/BV1o54y1h7SS/",
+        "date": "2021-02-28",
+        "daily": true
+      },
+      {
+        "label": "Day 3 · 喧",
+        "url": "https://www.bilibili.com/video/BV1xr4y1A72W/",
+        "date": "2021-03-01",
+        "daily": true
+      },
+      {
+        "label": "Day 4 · 哗",
+        "url": "https://www.bilibili.com/video/BV1VU4y1p7PF/",
+        "date": "2021-03-02",
+        "daily": true
+      },
+      {
+        "label": "Day 5 · 今",
+        "url": "https://www.bilibili.com/video/BV1xh411k7HK/",
+        "date": "2021-03-03",
+        "daily": true
+      },
+      {
+        "label": "Day 6 · 霄",
+        "url": "https://www.bilibili.com/video/BV14z4y1m7bc/",
+        "date": "2021-03-05",
+        "daily": true
+      },
+      {
+        "label": "Day 7 · 嗟",
+        "url": "https://www.bilibili.com/video/BV1HU4y1p7NP/",
+        "date": "2021-03-06",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "huayu20-2",
+        "title": "魔女的梦境",
+        "credits": [
+          "叁桑也"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 2
+        },
+        "note": "入围结果已列题名、作者及名次，待核独立投稿。"
+      },
+      {
+        "slot": "huayu20-3",
+        "title": "骄傲的少年",
+        "credits": [
+          "时华只讲大实话",
+          "酱一QvQ"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": "入围结果已列题名、作者及名次，待核独立投稿。"
+      }
+    ]
+  }
+}

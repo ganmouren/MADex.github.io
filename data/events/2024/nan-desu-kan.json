@@ -1,0 +1,59 @@
+{
+  "Nan Desu Kan AMV Contest 2024": {
+    "start": "2024-08-30",
+    "end": "2024-09-01",
+    "periodLabel": "漫展会期",
+    "slug": "nan-desu-kan",
+    "series": "Nan Desu Kan AMV Contest",
+    "intro": "Nan Desu Kan 在丹佛举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Nan Desu Kan",
+    "description": "征稿截止日为 2024-08-17。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/06/13/ndk-2024-amv-wettbewerb/",
+        "date": "2024-06-13"
+      },
+      {
+        "label": "AMV Awards · 2024 赛果",
+        "url": "https://ndk.amvawards.org/#h.dnfx6w4723ee"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-fd83f9a6307a6a4",
+        "title": "Anxious",
+        "credits": [
+          "cleverendeavor"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Best Local"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-354e8fc83e9b616",
+        "title": "Blood Alter",
+        "credits": [
+          "Glave"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Best Category X"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

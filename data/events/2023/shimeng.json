@@ -1,0 +1,349 @@
+{
+  "拾梦祭 2023": {
+    "start": "2023-02-01",
+    "end": "2023-04-15",
+    "periodLabel": "征稿",
+    "slug": "shimeng",
+    "series": "拾梦祭",
+    "intro": "拾沿青主办的 MAD 比赛。参赛者可自由选题，入围作品分日公开，评委另设单项奖。",
+    "subtitle": "第二届 · 浮舟拾梦",
+    "organizer": "拾沿青",
+    "description": "主办方收到 59 份稿件，撤回后剩 54 份，25 份入围并公开展映。入围作品统一评选，不分赛道。最佳情感表达由《起点站》和《终于结束的起点》共同获得，《恋人无理》获最佳画面编排。",
+    "logo": "https://i0.hdslb.com/bfs/article/65e950cb759d6977bca642ca34d65d138715065d.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/755059644595961862"
+      },
+      {
+        "label": "主办方声明",
+        "url": "https://www.bilibili.com/read/cv23557455/"
+      },
+      {
+        "label": "展映细则",
+        "url": "https://www.bilibili.com/read/cv23576786/",
+        "date": "2023-05-09"
+      },
+      {
+        "label": "入围排名及单项奖",
+        "url": "https://www.bilibili.com/opus/798560482178891793",
+        "date": "2023-05-23"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1 · 醉舟",
+        "url": "https://www.bilibili.com/video/BV1XL411z7xs/",
+        "date": "2023-05-16"
+      },
+      {
+        "label": "Day 2 · 浮梦",
+        "url": "https://www.bilibili.com/video/BV1G24y1T75z/",
+        "date": "2023-05-17"
+      },
+      {
+        "label": "Day 3 · 长风",
+        "url": "https://www.bilibili.com/video/BV1fV4y1z7YV/",
+        "date": "2023-05-18"
+      },
+      {
+        "label": "Day 4 · 落星",
+        "url": "https://www.bilibili.com/video/BV1La4y1g7M7/",
+        "date": "2023-05-19"
+      },
+      {
+        "label": "Day 5 · 浩瀚",
+        "url": "https://www.bilibili.com/video/BV1is4y1z7sp/",
+        "date": "2023-05-20"
+      },
+      {
+        "label": "Day 6 · 永恒",
+        "url": "https://www.bilibili.com/video/BV1Th4y1b7wn/",
+        "date": "2023-05-21"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "排名赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-shimeng-23-177832d3887acd6f",
+        "title": "这肯定不是梦",
+        "credits": [
+          "bilbil11122233"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "70.8",
+          "rank": 2,
+          "awards": [
+            "亚军"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-11040d7e46c958ce",
+        "title": "尤菲莉亚的告白",
+        "credits": [
+          "克里斯蒂亚诺·罗纳尔多·多斯·桑托斯·阿伟罗"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "66.3",
+          "rank": 5,
+          "nominations": [
+            "最佳画面编排"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-437d5589ef65278f",
+        "title": "熊熊勇闯异世界",
+        "credits": [
+          "沸水煮蜜蜂酱"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "65.9",
+          "rank": 6
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-200a2636046b2d2b",
+        "title": "爷摊牌了_ShowdowN",
+        "credits": [
+          "鱼总今天更了吗"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "63.9",
+          "rank": 7
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-0ddc02ee39e4728f",
+        "title": "邻家天使",
+        "credits": [
+          "小n"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "62.3",
+          "rank": 8
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-74ebfedb76efd01d",
+        "title": "ΣRYPTO",
+        "credits": [
+          "哈娜zZ"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "61.1",
+          "rank": 9
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-8d2effe2b22e095c",
+        "title": "渺渺青空",
+        "credits": [
+          "冰空の凛雨"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "61",
+          "rank": 10,
+          "nominations": [
+            "最佳画面编排"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-3c1dfd7718ae0c51",
+        "title": "在梦醒之前",
+        "credits": [
+          "颂风十里"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "59",
+          "rank": 12
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-900e9bec5113f70b",
+        "title": "起点站",
+        "credits": [
+          "AircraftDesigner"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "58.1",
+          "rank": 13,
+          "awards": [
+            "最佳情感表达"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-ce484d9815591fe1",
+        "title": "爱要怎么说出口",
+        "credits": [
+          "橡木屋"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "57.9",
+          "rank": 14
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-8cfe2f742bf83124",
+        "title": "终于结束的起点",
+        "credits": [
+          "奇尔奇尔"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "57.8",
+          "rank": 15,
+          "awards": [
+            "最佳情感表达"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-caf9a9efea057e4c",
+        "title": "BEGIN=NEON+GENESIS",
+        "credits": [
+          "FairyTalesG"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "57.7",
+          "rank": 16,
+          "nominations": [
+            "最佳情感表达"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-b8764eef974626eb",
+        "title": "玛瑙",
+        "credits": [
+          "烧炭l"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "57.3",
+          "rank": 17
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-b668d30696f9399e",
+        "title": "Night Dancer",
+        "credits": [
+          "夜羽堕天"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "55.1",
+          "rank": 19
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-7860661e55c2f5a8",
+        "title": "【狐妖小红娘/竹业篇】鸳鸯债",
+        "credits": [
+          "Mob丿龙套"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "55",
+          "rank": 20
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-cc9c35f53b103b53",
+        "title": "致青春",
+        "credits": [
+          "在下鸽子头"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "54.9",
+          "rank": 21
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-70240b5b859a01f2",
+        "title": "萤火之森",
+        "credits": [
+          "江沐涵"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "54.8",
+          "rank": 22
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-5256bb1f694f30da",
+        "title": "第几人生",
+        "credits": [
+          "苏九"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "54.2",
+          "rank": 23
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-89833ed847997ab8",
+        "title": "椿去湫来，奈何北冥有鲲",
+        "credits": [
+          "百3夜7"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "53.9",
+          "rank": 24
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-shimeng-23-cd9d937ba00dc477",
+        "title": "梦想进行时",
+        "credits": [
+          "LEOの幻想"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "53.8",
+          "rank": 25
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

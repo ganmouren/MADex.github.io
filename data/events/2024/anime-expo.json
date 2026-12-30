@@ -1,0 +1,60 @@
+{
+  "Anime Expo AMV Competition 2024": {
+    "start": "2024-07-04",
+    "end": "2024-07-07",
+    "periodLabel": "漫展会期",
+    "slug": "anime-expo",
+    "series": "Anime Expo AMV Competition",
+    "intro": "Anime Expo 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Expo",
+    "description": "征稿截止日为 2024-04-17。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/04/04/anime-expo-2024-amv-wettbewerb/",
+        "date": "2024-04-04"
+      },
+      {
+        "label": "AMV Awards · 2024 入围与赛果",
+        "url": "https://ax.amvawards.org/home#h.9t4bfxyyfrxk"
+      }
+    ],
+    "collections": [
+      {
+        "label": "公开作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLYTMDuynrywW8G3A7A_pusMKguPOvc0tB"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-8c04772cd4c00a0",
+        "title": "Voices",
+        "credits": [
+          "KoBuTV"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Sentiments"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-bae1f66591a6888",
+        "title": "Years From Now",
+        "credits": [
+          "Tinyrinrin"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

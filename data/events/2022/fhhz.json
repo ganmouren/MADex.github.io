@@ -1,0 +1,123 @@
+{
+  "风华回战 2022": {
+    "start": "2022-09-09",
+    "end": "2022-10-04",
+    "periodLabel": "展映至公布结果",
+    "slug": "fhhz",
+    "series": "风华回战",
+    "intro": "由 Initial MAD Team 发起的年度 MAD 比赛，近年与哔哩哔哩动画区联办。入围作品按日展映，评审另设单项奖。",
+    "subtitle": "第三届",
+    "organizer": "Initial Mad Team",
+    "description": "第三届决赛共 93 部作品，分十二期公开。10 月 4 日公布决赛排名、评分、单项奖与提名。",
+    "logo": "https://i0.hdslb.com/bfs/article/f3746fde495094ef1f70e661e86eb1aaee6f8d76.jpg",
+    "announcements": [
+      {
+        "label": "开幕与比赛通知",
+        "url": "https://www.bilibili.com/opus/638915933408067618"
+      },
+      {
+        "label": "入围名单与节目单",
+        "url": "https://www.bilibili.com/opus/702658853072797752",
+        "date": "2022-09-06"
+      },
+      {
+        "label": "最终成绩和单项奖",
+        "url": "https://www.bilibili.com/opus/713132951205839001",
+        "date": "2022-10-04"
+      },
+      {
+        "label": "主办方节目单",
+        "url": "https://www.bilibili.com/read/cv18467662/",
+        "date": "2022-09-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "活动专题",
+        "url": "https://www.bilibili.com/blackboard/activity-fenghua2022.html"
+      },
+      {
+        "label": "Day 1",
+        "url": "https://www.bilibili.com/video/BV1ne4y1C7Ak/",
+        "date": "2022-09-09"
+      },
+      {
+        "label": "Day 2",
+        "url": "https://www.bilibili.com/video/BV18a411u7pa/",
+        "date": "2022-09-11"
+      },
+      {
+        "label": "Day 3",
+        "url": "https://www.bilibili.com/video/BV1we4y1a7Xd/",
+        "date": "2022-09-13"
+      },
+      {
+        "label": "Day 4",
+        "url": "https://www.bilibili.com/video/BV1Re4y1b7zk/",
+        "date": "2022-09-15"
+      },
+      {
+        "label": "Day 5",
+        "url": "https://www.bilibili.com/video/BV1nT411M7jQ/",
+        "date": "2022-09-17"
+      },
+      {
+        "label": "Day 6",
+        "url": "https://www.bilibili.com/video/BV1z24y1Z7V7/",
+        "date": "2022-09-19"
+      },
+      {
+        "label": "Day 7",
+        "url": "https://www.bilibili.com/video/BV12P4y1d7V6/",
+        "date": "2022-09-21"
+      },
+      {
+        "label": "Day 8",
+        "url": "https://www.bilibili.com/video/BV1L8411b7r3/",
+        "date": "2022-09-23"
+      },
+      {
+        "label": "Day 9",
+        "url": "https://www.bilibili.com/video/BV1Gd4y1M7Nd/",
+        "date": "2022-09-25"
+      },
+      {
+        "label": "Day 10",
+        "url": "https://www.bilibili.com/video/BV1Xt4y1A7Ma/",
+        "date": "2022-09-27"
+      },
+      {
+        "label": "Day 11",
+        "url": "https://www.bilibili.com/video/BV1ft4y1A7R7/",
+        "date": "2022-09-29"
+      },
+      {
+        "label": "Day 12",
+        "url": "https://www.bilibili.com/video/BV1U14y1Y7x8/",
+        "date": "2022-10-01"
+      },
+      {
+        "label": "SFS 入围成员作品分 P",
+        "url": "https://www.bilibili.com/video/BV1v24y197px/"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1KG411G7hN",
+        "title": "",
+        "credits": [
+          "星宫Miya"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "63.14",
+          "rank": 81
+        },
+        "note": "名次和署名已确认，节目单对应题名待核。"
+      }
+    ]
+  }
+}

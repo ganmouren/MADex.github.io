@@ -1,0 +1,29 @@
+{
+  "ALS AMV IC 2026": {
+    "start": "2026-07-01",
+    "end": "2026-07-07",
+    "periodLabel": "比赛",
+    "slug": "als-amv-ic",
+    "series": "ALS AMV IC",
+    "intro": "AllLiver Studio 举办的限时 AMV 比赛，按当届发布的曲包选曲。",
+    "subtitle": "第八届 · 梦境诗篇 Dream Psalms",
+    "organizer": "AllLiver Studio",
+    "description": "第八届以「梦境诗篇」为题，选手从主办方给出的曲包选歌。两人可以组队，须各自独立完成一份稿件，分别投向不同分类。个人和小组分开排名，奖金以个人名次为准。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2026/06/1783484977-1780374775-09fe5e569b114736ee8224390e36f13220357065.webp",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv49932022/"
+      },
+      {
+        "label": "麦德工坊转载",
+        "url": "https://madproducer.cn/archives/2427",
+        "date": "2026-06-02"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

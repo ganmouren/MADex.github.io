@@ -1,0 +1,35 @@
+{
+  "MAGIA IC 2025": {
+    "start": "2025-05-31",
+    "end": "2025-06-04",
+    "periodLabel": "比赛",
+    "slug": "magia-ic",
+    "series": "MAGIA IC",
+    "intro": "围绕当届曲包展开的限时 MAD 创作比赛。",
+    "subtitle": "第四届 · 锦瑟华年",
+    "organizer": "次生未来",
+    "description": "第四届主题为「锦瑟华年」。官方合集中，首段为前十名合辑，随后十段可逐部观看。曲包分动作、舞曲与趣味、浪漫与剧情、迷幻与恐怖四类。影片需与所选曲包类别相符。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/05/1748094336-%E5%9B%BE%E7%89%87%E7%BC%96%E8%BE%91-0-00-00-00.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv41789908/"
+      },
+      {
+        "label": "麦德工坊转载",
+        "url": "https://madproducer.cn/archives/1994",
+        "date": "2025-05-24"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV1ahNvz2EKm/",
+        "date": "2025-06-19"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

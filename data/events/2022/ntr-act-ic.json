@@ -1,0 +1,24 @@
+{
+  "NTR-ACT IC 2022": {
+    "start": "2022-12-31",
+    "end": "2023-01-07",
+    "periodLabel": "比赛",
+    "slug": "ntr-act-ic",
+    "series": "NTR-ACT IC",
+    "intro": "以动作类剪辑为主题的限时比赛。",
+    "subtitle": "",
+    "organizer": "师月夜",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/742722514233327636"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

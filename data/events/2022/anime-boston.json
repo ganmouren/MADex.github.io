@@ -1,0 +1,59 @@
+{
+  "Anime Boston AMV Contest 2022": {
+    "start": "2022-05-27",
+    "end": "2022-05-28",
+    "periodLabel": "现场展映",
+    "slug": "anime-boston",
+    "series": "Anime Boston AMV Contest",
+    "intro": "Anime Boston 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Boston",
+    "description": "预告片与广告、剧情、动作、爱情与情感、欢快、其他、喜剧七个组别各入围五部。2022 年现场另补映了 2020 届的决赛作品。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2022 年决赛名单与获奖作品",
+        "url": "https://ab.amvawards.org/#h.etgzkhoudcrn"
+      },
+      {
+        "label": "2022 年现场日程",
+        "url": "https://www.animeboston.com/schedule/category/9/2022"
+      }
+    ],
+    "collections": [
+      {
+        "label": "观众整理的展映列表",
+        "url": "https://www.youtube.com/playlist?list=PLkRYIYLlXKtlH90SzhMzCLk20j9q81LsI"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "ab22-u2",
+        "title": "The place I belong",
+        "credits": [
+          "Chaosprojects"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Upbeat"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ab22-h1",
+        "title": "Nightmare On Oak Street",
+        "credits": [
+          "Sayoria"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Other"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

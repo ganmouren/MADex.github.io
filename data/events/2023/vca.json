@@ -1,0 +1,71 @@
+{
+  "Viewers' Choice Awards 2023": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "vca",
+    "series": "Viewers' Choice Awards",
+    "intro": "由 AnimeMusicVideos.org 社区提名、投票，评选上一年度发布的 AMV。",
+    "subtitle": "VCA 2023",
+    "organizer": "AnimeMusicVideos.org",
+    "description": "按 2023 年评选届次归档，作品发布年度为 2022 年。年度作者为 Nekokitkat。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://www.amvawards.org/vcas/vca-winners#h.90q9wspn72hc"
+      },
+      {
+        "label": "决赛入围名单",
+        "url": "https://docs.google.com/spreadsheets/d/10SUP7r6pDOM3z07Pe6RxWSkjIFqBv5cuCWZwJviAqoI/edit?usp=sharing"
+      },
+      {
+        "label": "提名名单",
+        "url": "https://docs.google.com/spreadsheets/d/12HbgniLDXxTYGgiLRUKf35lu3IwSj8RKhwi7y7xxTWE/edit?usp=sharing"
+      },
+      {
+        "label": "主办方论坛",
+        "url": "https://www.animemusicvideos.org/forum/viewforum.php?f=158"
+      },
+      {
+        "label": "主办方征集说明",
+        "url": "https://amvnews.ru/forum/topic/6925"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "观众投票",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-140fee19c6b2b65",
+        "title": "A Space Pirate Scorned",
+        "credits": [
+          "dokidoki"
+        ],
+        "result": {
+          "status": "参赛",
+          "nominations": [
+            "提名 · Comedy",
+            "提名 · Short"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-4c1f2d17446b747",
+        "title": "King Bojji",
+        "credits": [
+          "Synæsthesia Productions"
+        ],
+        "result": {
+          "status": "参赛",
+          "nominations": [
+            "提名 · Instrumental"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

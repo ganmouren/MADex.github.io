@@ -1,0 +1,157 @@
+{
+  "Anime Detour AMV Contest 2023": {
+    "start": "2023-04-07",
+    "end": "2023-04-09",
+    "periodLabel": "漫展会期",
+    "slug": "anime-detour",
+    "series": "Anime Detour AMV Contest",
+    "intro": "Anime Detour 在明尼阿波利斯举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Detour",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方节目册 · 比赛结果展映",
+        "url": "https://animedetour.com/wp-content/uploads/2024/10/Anime-Detour-2023-Program-Book-Detour-to-the-Darkside.pdf#page=25"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.animedetour.com/history/"
+      },
+      {
+        "label": "主办方发布的节目单和奖项",
+        "url": "https://www.reddit.com/r/amv/comments/12wm2db"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "na23-757cd707edb90104",
+        "title": "Mushoku Tensei OP 2",
+        "credits": [
+          "Mike F. Gonzalez"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "3"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-91547e94adeb3b63",
+        "title": "SHE’S A MANIAC",
+        "credits": [
+          "Strange AMVs"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "5"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-1621b9842b37626e",
+        "title": "Royalty",
+        "credits": [
+          "ThatOneGuy"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "6"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-1a93a5cd26302798",
+        "title": "Southern Fried Telenovela",
+        "credits": [
+          "drewaconclusion"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "9"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-bd567feea9c591d8",
+        "title": "Saga of Ragnarok",
+        "credits": [
+          "Spinch"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "10"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-ed6e658a4272770e",
+        "title": "Message Chains",
+        "credits": [
+          "D. Nubs"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "13"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-4bb372945bf8ad28",
+        "title": "Wings Out",
+        "credits": [
+          "Gestalt"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "17"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-51907f56cd44e4fa",
+        "title": "Honeythief",
+        "credits": [
+          "Ikuna"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "22",
+          "awards": [
+            "Judges’ Choice"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-8733a851e2b5d318",
+        "title": "Demon of Destruction",
+        "credits": [
+          "Synaesthesia Productions"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "25"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-74d73a7160b61202",
+        "title": "Midnight Snack",
+        "credits": [
+          "fizzybubblespop"
+        ],
+        "result": {
+          "status": "参赛",
+          "listOrder": "27"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

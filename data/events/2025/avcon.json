@@ -1,0 +1,28 @@
+{
+  "AVCon AMV Competition 2025": {
+    "start": "2025-07-05",
+    "end": "2025-07-06",
+    "periodLabel": "漫展会期",
+    "slug": "avcon",
+    "series": "AVCon AMV Competition",
+    "intro": "AVCon 在阿德莱德举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "AVCon",
+    "description": "本届设剧情、动作、喜剧三个组别，另有观众选择奖和全场最佳。7 月 5 日下午放映剧情和喜剧作品，7 月 6 日下午放映动作和喜剧作品，闭幕式公布获奖结果。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "征稿、评奖规则与展映安排",
+        "url": "https://www.avcon2025.avcon.org.au/content/competitions/amv-competition/"
+      },
+      {
+        "label": "当届会期",
+        "url": "https://www.avcon2025.avcon.org.au/"
+      }
+    ],
+    "collections": [],
+    "region": "澳大利亚",
+    "format": "",
+    "scope": "已核对征稿与展映安排，作品名单和赛果待补。"
+  }
+}

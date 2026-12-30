@@ -1,0 +1,46 @@
+{
+  "黄金祭 2023": {
+    "start": "2023-04-25",
+    "end": "2023-05-05",
+    "periodLabel": "展映",
+    "slug": "mmgc",
+    "series": "黄金祭",
+    "intro": "Mirai MAD Team 自 2013 年起举办的静止画 MAD 活动。历届有邀请展映、公开征稿和分组对战等不同安排，分组名称和投票规则随当届主题变化。",
+    "subtitle": "十周年 · 静止系 MAD 大赏",
+    "organizer": "Mirai MAD Team",
+    "description": "4 月 25 日至 5 月 5 日连续展映 11 天。主办方在哔哩哔哩发布 64 个分集，按日期倒序排列。投票在当届官网进行，未核实逐日票数和胜负。",
+    "logo": "https://assets.mirai-mad.com/mmgc/2023-04/233d1b1a-0475-4060-b14c-fe05ecc9842a.png",
+    "announcements": [
+      {
+        "label": "主办方征稿公告",
+        "url": "https://www.bilibili.com/read/cv19857812/"
+      },
+      {
+        "label": "十周年规则",
+        "url": "https://global.mirai-mad.com/cn/activity/2023/about"
+      },
+      {
+        "label": "历届展映日程",
+        "url": "https://global.mirai-mad.com/cn/activity/2023/main"
+      }
+    ],
+    "collections": [
+      {
+        "label": "黄金祭 2023 · 全 64 个分集",
+        "url": "https://www.bilibili.com/video/BV12z4y1a7WS/",
+        "date": "2023-04-25"
+      },
+      {
+        "label": "主办方播放列表 · YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLCcfdAUUr3qMFnSZl_hpE7ryFrvSFDDaK"
+      },
+      {
+        "label": "Niconico · MMGC2023",
+        "url": "https://www.nicovideo.jp/tag/MMGC2023"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分日展映",
+    "scope": ""
+  }
+}

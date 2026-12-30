@@ -1,0 +1,81 @@
+{
+  "IFT IC 2026": {
+    "start": "2026-07-28",
+    "end": "2026-08-04",
+    "periodLabel": "比赛",
+    "slug": "ift-ic",
+    "series": "IFT IC",
+    "intro": "InFinite Team 举办的限时 MAD 比赛，参赛者从公布的曲包选曲，在截止前交稿。",
+    "subtitle": "第六届 · 流影祭 Fluxshade",
+    "organizer": "InFinite Team、麦德工坊、麦德映画（北京）动画科技有限公司",
+    "description": "第六届以「流影祭」为题，参赛者在规定时间内完成剪辑。主办方公布了 14 部入围作品及名次。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2026/07/1783570210-111d9c994b453d147db48325638a7c3b1216521446.webp",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/1222911200748109897",
+        "date": "2026-07-09"
+      },
+      {
+        "label": "麦德工坊公告及延期说明",
+        "url": "https://madproducer.cn/archives/2532",
+        "date": "2026-07-09"
+      },
+      {
+        "label": "宣传片",
+        "url": "https://www.bilibili.com/video/BV1KuMG6NEMj/",
+        "date": "2026-07-09"
+      },
+      {
+        "label": "入围名单",
+        "url": "https://www.bilibili.com/opus/1237069358613659668",
+        "date": "2026-08-16"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://madproducer.cn/archives/2700",
+        "date": "2026-08-16"
+      },
+      {
+        "label": "赛事日历",
+        "url": "https://madproducer.cn/event/iftic06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV18ZbD6qE77/",
+        "date": "2026-08-16"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "ift-ic-2026-r9",
+        "title": "绿野迷踪",
+        "credits": [
+          "大猫096"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 9
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ift-ic-2026-r13",
+        "title": "PARANOID - 执妄",
+        "credits": [
+          "宇智波路飞"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 13
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

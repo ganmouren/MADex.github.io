@@ -1,0 +1,28 @@
+{
+  "Otakuthon AMV Contest 2023": {
+    "start": "2023-08-11",
+    "end": "2023-08-13",
+    "periodLabel": "漫展会期",
+    "slug": "otakuthon",
+    "series": "Otakuthon AMV Contest",
+    "intro": "加拿大蒙特利尔 Otakuthon 举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Otakuthon",
+    "description": "官方节目单另有 2022 届回放和 MEP 专场，本届只记 2023 届比赛。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "本届比赛展映日程",
+        "url": "https://cdn.otakuthon.com/2023res/pdf/Otk2023_Insert_Web_PDF.pdf#page=5"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.otakuthon.com/2023res/pdf/press-releases/Otakuthon_Press_Release_4_EN.pdf#page=2"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": ""
+  }
+}

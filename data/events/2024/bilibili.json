@@ -1,0 +1,49 @@
+{
+  "bilibili MAD 创作大赛 2024": {
+    "start": "2024-07-06",
+    "end": "2024-09-17",
+    "periodLabel": "征稿",
+    "slug": "bilibili",
+    "series": "bilibili MAD 创作大赛",
+    "intro": "哔哩哔哩动画区面向 MAD 和 AMV 创作者举办的比赛。部分赛季和风华回战联合征稿，同年各赛季的投稿要求和获奖名单分别列出。",
+    "subtitle": "",
+    "organizer": "哔哩哔哩动画区",
+    "description": "",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/04/1742036785-7590fc85c529257568c561f689bff9bd2607918-e1716436270340.webp",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://madproducer.cn/archives/207",
+        "date": "2024-04-20"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://madproducer.cn/archives/800",
+        "date": "2024-10-06"
+      },
+      {
+        "label": "获奖作品发表",
+        "url": "https://www.bilibili.com/video/BV1vE1vY2EdM/",
+        "date": "2024-10-06"
+      },
+      {
+        "label": "联办方赛果专栏",
+        "url": "https://www.bilibili.com/read/cv39298516/",
+        "date": "2024-10-06"
+      },
+      {
+        "label": "联办投稿规则",
+        "url": "https://www.bilibili.com/read/cv33939730/",
+        "date": "2024-04-20"
+      },
+      {
+        "label": "活动页",
+        "url": "https://www.bilibili.com/blackboard/madcontest2024.html"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "征稿评选",
+    "scope": ""
+  }
+}

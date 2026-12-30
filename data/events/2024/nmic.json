@@ -1,0 +1,294 @@
+{
+  "NMIC 2024": {
+    "start": "2024-05-01",
+    "end": "2024-05-03",
+    "periodLabel": "比赛",
+    "slug": "nmic",
+    "series": "NMIC",
+    "intro": "NM-MAD-STUDIO 举办的限时 MAD 比赛。",
+    "subtitle": "第二届 · What Can IC",
+    "organizer": "NM-MAD-STUDIO",
+    "description": "主办方公布 29 个名次，前 15 名入围。另有作者自述参赛的独立投稿，未匹配到榜单时不填名次。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/05/281d68f90544fb8837e219241cced268351346373.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/924215505445716017"
+      },
+      {
+        "label": "麦德工坊转载",
+        "url": "https://madproducer.cn/archives/201",
+        "date": "2024-04-25"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://madproducer.cn/archives/1726",
+        "date": "2024-05-08"
+      }
+    ],
+    "collections": [
+      {
+        "label": "作品合集",
+        "url": "https://www.bilibili.com/video/BV1gs421A7zU/",
+        "date": "2024-05-08"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "第二届总榜与原投稿。二月举办的第一届另列。",
+    "pending": [
+      {
+        "slot": "list-nmic-24-3",
+        "title": "瓦斯爆炸",
+        "credits": [
+          "逸凡Zed"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-4",
+        "title": "Castaways",
+        "credits": [
+          "FT"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 4
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-5",
+        "title": "Who sacrifise",
+        "credits": [
+          "倚窗观梦"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 5
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-7",
+        "title": "Leave",
+        "credits": [
+          "Novartz"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 7
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-8",
+        "title": "op切片",
+        "credits": [
+          "牢师"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 8
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-10",
+        "title": "异梦",
+        "credits": [
+          "浪白公园"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 10
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-13",
+        "title": "我曾仰望遥不可及的苍穹",
+        "credits": [
+          "小甲鱼desu"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 13
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-14",
+        "title": "可惜我样貌平平惊艳不了你的青春",
+        "credits": [
+          "33"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 14
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-16",
+        "title": "我喜欢你",
+        "credits": [
+          "从小开始暗恋旺仔"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 16
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-18",
+        "title": "我newnew呢？",
+        "credits": [
+          "春雨Haruame"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 18
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-19",
+        "title": "Only for you",
+        "credits": [
+          "睦月233"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 19
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-20",
+        "title": "STFD",
+        "credits": [
+          "BaiHuaL"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 20
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-21",
+        "title": "dssq",
+        "credits": [
+          "NPC"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 21
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-22",
+        "title": "弱肉强食",
+        "credits": [
+          "初雪草ki"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 22
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-23",
+        "title": "GBC切片",
+        "credits": [
+          "头盖骨炸裂z"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 23
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-24",
+        "title": "相由心生",
+        "credits": [
+          "xun"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 24
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-25",
+        "title": "综漫",
+        "credits": [
+          "我要成为MAD高手"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 25
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-26",
+        "title": "相思",
+        "credits": [
+          "K-ON汤姆"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 26
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-28",
+        "title": "丁真嗣自愿打水天使",
+        "credits": [
+          "-咲瓜-"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 28
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-nmic-24-29",
+        "title": "fantastic曼只因",
+        "credits": [
+          "吃陈皮不吐橘子皮"
+        ],
+        "result": {
+          "status": "参赛",
+          "result": "未入围",
+          "rank": 29
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

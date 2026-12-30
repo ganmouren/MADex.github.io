@@ -1,0 +1,51 @@
+{
+  "AKROSS Con 2026": {
+    "start": "2026-10-15",
+    "end": "2026-12-10",
+    "periodLabel": "创作",
+    "slug": "akross-con",
+    "series": "AKROSS Con",
+    "intro": "俄罗斯 AKROSS 主办的国际 AMV 比赛。参赛者评选最佳影片与各单项奖，观众选择奖单独投票。",
+    "subtitle": "第 25 届",
+    "organizer": "AKROSS",
+    "description": "参赛作者投票评出 30 部作品的总榜，观众另行投票。每部作品最多获得一个类型奖，若同一部作品在多个类型中得分最高，主办方按作品与类型的契合程度确定最终奖项。",
+    "logo": "https://www.akross.ru/pics/contests/2026/ac2026.jpg",
+    "announcements": [
+      {
+        "label": "赛制及日程",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=590;l=e"
+      },
+      {
+        "label": "参赛者名单",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=589;l=e"
+      },
+      {
+        "label": "获奖名单",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=599;l=e",
+        "date": "2026-12-20"
+      },
+      {
+        "label": "评审票数和积分",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=596;l=e",
+        "date": "2026-12-20"
+      },
+      {
+        "label": "观众票选",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=594;l=e"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=592;l=e"
+      },
+      {
+        "label": "B 站获奖作品合集",
+        "url": "https://www.bilibili.com/video/BV1m8UZzmErX/"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

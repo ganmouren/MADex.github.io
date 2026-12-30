@@ -1,0 +1,34 @@
+{
+  "极昼祭 2025": {
+    "start": "",
+    "end": "2025-04-01",
+    "periodLabel": "征稿",
+    "slug": "jizhou-festival",
+    "series": "极昼祭",
+    "intro": "くろいよる主办的跨年 MAD 比赛，由评委打分，名次在公开直播中公布。",
+    "subtitle": "第二届",
+    "organizer": "くろいよる",
+    "description": "第二届接受个人及合作稿件。先进行初审，入围后由终审评委单独评分，同分并列。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/10/1742033879-1730173502-a7a6e2a0505c5c4c7cdcbdee1f418ae3611088278.webp",
+    "announcements": [
+      {
+        "label": "主办方公告",
+        "url": "https://www.bilibili.com/read/cv39613151/"
+      },
+      {
+        "label": "赛事规则",
+        "url": "https://madproducer.cn/archives/896",
+        "date": "2024-10-29"
+      },
+      {
+        "label": "宣传片",
+        "url": "https://www.bilibili.com/video/BV1kqSgYwEkh/",
+        "date": "2024-10-30"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "HanamiCon AMV Contest 2023": {
+    "start": "",
+    "end": "2023-04-30",
+    "periodLabel": "交稿截止",
+    "slug": "hanamicon",
+    "series": "HanamiCon AMV Contest",
+    "intro": "HanamiCon 在奥地利格拉茨举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "HanamiCon",
+    "description": "交稿截止日期为 4 月 30 日。本届主题为 Oldschool，另有 NoCut 挑战。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/02/23/hanamicon-2023-amv-wettbewerb/",
+        "date": "2023-02-23"
+      },
+      {
+        "label": "2023 年赛制",
+        "url": "https://www.hanamicon.at/wp-content/uploads/2023/02/Allgemeine-Regeln-HanamiCon-2023.pdf"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "评奖",
+    "scope": ""
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "AMV France Online Contest 2023": {
+    "start": "2023-09-22",
+    "end": "2024-01-07",
+    "periodLabel": "公告至截稿",
+    "slug": "online-contest",
+    "series": "AMV France Online Contest",
+    "intro": "AMV France 的匿名线上比赛，评委排名与观众投票分开公布。",
+    "subtitle": "",
+    "organizer": "AMV France",
+    "description": "2023 届共 21 部作品，于 2024 年 1 月 9 日至 15 日匿名展映，1 月 18 日公布评委榜和观众奖。",
+    "logo": "https://www.amv-france.com/images/contest/ban-online-2023.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.amv-france.com/fr/news/5",
+        "date": "2023-09-22"
+      },
+      {
+        "label": "赛制和截稿日",
+        "url": "https://www.amv-france.com/en/contest/52"
+      },
+      {
+        "label": "赛果公告",
+        "url": "https://www.amv-france.com/fr/news/4",
+        "date": "2024-01-18"
+      },
+      {
+        "label": "评委排名与观众奖",
+        "url": "https://www.amv-france.com/en/contest/52/result",
+        "date": "2024-01-18"
+      },
+      {
+        "label": "观众票数与积分",
+        "url": "https://www.amv-france.com/en/contest/52/votes"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方展映",
+        "url": "https://www.amv-france.com/en/contest/52/diffusion"
+      }
+    ],
+    "region": "法国",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

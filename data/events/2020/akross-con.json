@@ -1,0 +1,45 @@
+{
+  "AKROSS Con 2020": {
+    "start": "2020-09-15",
+    "end": "2020-12-15",
+    "periodLabel": "规则所列创作期",
+    "slug": "akross-con",
+    "series": "AKROSS Con",
+    "intro": "俄罗斯 AKROSS 主办的国际 AMV 比赛。参赛者评选最佳影片与各单项奖，观众选择奖单独投票。",
+    "subtitle": "第 19 届",
+    "organizer": "AKROSS",
+    "description": "主办方作品目录共列 58 部，35 部进入最佳影片决赛总榜。作品首映跨年时沿用赛事官方年份。",
+    "logo": "https://www.akross.ru/pics/contests/2020/ac2020.jpg",
+    "announcements": [
+      {
+        "label": "规则及原定日程",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=483;l=e"
+      },
+      {
+        "label": "参赛名单",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=482;l=e"
+      },
+      {
+        "label": "获奖名单",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=498;l=e"
+      },
+      {
+        "label": "决赛投票和积分",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=497;l=e"
+      },
+      {
+        "label": "观众票选",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=495;l=e"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=486;l=e"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

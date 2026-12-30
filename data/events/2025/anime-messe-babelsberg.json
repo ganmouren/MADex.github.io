@@ -1,0 +1,34 @@
+{
+  "Anime Messe Babelsberg AMV Contest 2025": {
+    "start": "2025-07-04",
+    "end": "2025-07-06",
+    "periodLabel": "漫展会期",
+    "slug": "anime-messe-babelsberg",
+    "series": "Anime Messe Babelsberg AMV Contest",
+    "intro": "Anime Messe Babelsberg 在德国波茨坦举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "Anime Messe Babelsberg",
+    "description": "本届在巴贝尔斯贝格举行，参赛作品须在会场首映。6 月 22 日截止投稿。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2025/05/08/anime-messe-babelsberg-2025-amv-wettbewerb/",
+        "date": "2025-05-08"
+      },
+      {
+        "label": "主办方竞赛说明",
+        "url": "https://www.animemesse.de/programm/283/AMV-Wettbewerb"
+      },
+      {
+        "label": "获奖作品公布",
+        "url": "https://www.youtube.com/watch?v=jyD11Qeawwk",
+        "date": "2025-10-25"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "作品评选",
+    "scope": ""
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "Tracon AMV Contest 2024": {
+    "start": "2024-09-06",
+    "end": "2024-09-08",
+    "periodLabel": "漫展会期",
+    "slug": "tracon",
+    "series": "Tracon AMV Contest",
+    "intro": "芬兰坦佩雷 Tracon 的 AMV 赛事，包括正赛和独立评选的特别组。",
+    "subtitle": "",
+    "organizer": "Tracon",
+    "description": "主赛和 Pysähdy vaikka putkessa 主题赛各自公布评选结果与观众票数。",
+    "logo": "https://2024.tracon.fi/wp-content/uploads/2024/04/IMG_2621-edited.png",
+    "announcements": [
+      {
+        "label": "官方赛果与观众票数",
+        "url": "https://2024.tracon.fi/2024/09/17/amv-kisan-voittajat/",
+        "date": "2024-09-17"
+      },
+      {
+        "label": "漫展官网",
+        "url": "https://2024.tracon.fi/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLmwwYRCykDX2E50gQk3YbX2yQFZrjX8ww"
+      },
+      {
+        "label": "主题赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLmwwYRCykDX3Wh2fGqe6SYPkn3bUumBNx"
+      }
+    ],
+    "region": "芬兰",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-a2d8693f34a6f35",
+        "title": "Kasvuvoimaa",
+        "credits": [
+          "kankak"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "64 票",
+          "section": "Pysähdy vaikka putkessa · 观众投票",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

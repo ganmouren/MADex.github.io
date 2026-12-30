@@ -1,0 +1,316 @@
+{
+  "Delta H Con AMV Contest 2026": {
+    "start": "2026-07-17",
+    "end": "2026-07-19",
+    "periodLabel": "展映及颁奖",
+    "slug": "delta-h-con",
+    "series": "Delta H Con AMV Contest",
+    "intro": "美国休斯敦 Delta H Con 举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Delta H Con",
+    "description": "主办方公布了入围创作者名单。7 月 17 日进行现场展映和投票，7 月 19 日公布结果。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2026 年入围作者名单",
+        "url": "https://delta.amvawards.org/#h.q0z5cb6m5hzt"
+      },
+      {
+        "label": "2026 年主办方入围公告",
+        "url": "https://deltahcon.com/delta-h-con-2026-amv-finalists/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "dh26-5",
+        "title": "",
+        "credits": [
+          "b4nanaeel"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-6",
+        "title": "",
+        "credits": [
+          "BlackRockAMVs"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-7",
+        "title": "",
+        "credits": [
+          "Dreamerjordi"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-8",
+        "title": "",
+        "credits": [
+          "E_01"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-9",
+        "title": "",
+        "credits": [
+          "Elixir"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-10",
+        "title": "",
+        "credits": [
+          "EverAqua"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-11",
+        "title": "",
+        "credits": [
+          "Ileia"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-12",
+        "title": "",
+        "credits": [
+          "Lord Rae"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-13",
+        "title": "",
+        "credits": [
+          "MarshmallowGoop"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-14",
+        "title": "",
+        "credits": [
+          "ResyAMV"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-15",
+        "title": "",
+        "credits": [
+          "Rider4Z"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-16",
+        "title": "",
+        "credits": [
+          "SasukeChanx"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-17",
+        "title": "",
+        "credits": [
+          "Sayoria"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-18",
+        "title": "",
+        "credits": [
+          "SeanPNG"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-19",
+        "title": "",
+        "credits": [
+          "ShadowCore AMV"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-20",
+        "title": "",
+        "credits": [
+          "shorisquared"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-21",
+        "title": "",
+        "credits": [
+          "SilkAMV"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-22",
+        "title": "",
+        "credits": [
+          "Speedy180"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-23",
+        "title": "",
+        "credits": [
+          "SpuddStaaa"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-24",
+        "title": "",
+        "credits": [
+          "TehPhoenix"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-25",
+        "title": "",
+        "credits": [
+          "Tigrin"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-26",
+        "title": "",
+        "credits": [
+          "Twister"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-27",
+        "title": "",
+        "credits": [
+          "unaccetpable"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-28",
+        "title": "",
+        "credits": [
+          "Xunvest"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "dh26-29",
+        "title": "",
+        "credits": [
+          "ZeonicFreak"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      },
+      {
+        "slot": "na26-7d40767a1df7749d",
+        "title": "",
+        "credits": [
+          "AbyssBreakingStudios"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "主办方仅列作者"
+      }
+    ]
+  }
+}

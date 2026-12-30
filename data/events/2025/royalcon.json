@@ -1,0 +1,25 @@
+{
+  "RoyalCon AMV Contest 2025": {
+    "start": "2025-09-20",
+    "end": "2025-09-21",
+    "periodLabel": "漫展会期",
+    "slug": "royalcon",
+    "series": "RoyalCon AMV Contest",
+    "intro": "RoyalCon 在奥地利恩斯举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "RoyalCon",
+    "description": "本届要求作品在 RoyalCon 现场首映后方可在网上发布。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2025/07/31/royalcon-2025-amv-wettbewerb/",
+        "date": "2025-07-31"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "作品评选",
+    "scope": ""
+  }
+}

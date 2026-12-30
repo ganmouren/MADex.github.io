@@ -1,0 +1,190 @@
+{
+  "Summer MAD Festival 2021": {
+    "start": "2021-08-13",
+    "end": "2021-08-20",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2021-08-13",
+        "left": [
+          {
+            "title": "【静止画MAD】九龍ジェネリックロマンス【forbidden fruit】",
+            "author": "kyui",
+            "workId": "yt-3JfFhw_rzlg"
+          }
+        ],
+        "right": [
+          {
+            "title": "【静止画MAD】夢を追い続けた僕たちは【ウマ娘シンデレラグレイ】",
+            "author": "柳",
+            "workId": "sm39266169"
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2021-08-14",
+        "left": [
+          {
+            "title": "【静止画MAD】先輩はおとこのこ【ドラマチック】",
+            "author": "Miya",
+            "workId": "sm39264571"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】決意の代償　-黒執事-",
+            "author": "甘党",
+            "workId": "yt-2aJp6dAmfxI"
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2021-08-15",
+        "left": [
+          {
+            "title": "【静止画MAD】起承転起【Re:ゼロから始める異世界生活】",
+            "author": "オムカ",
+            "workId": "sm39264956"
+          }
+        ],
+        "right": [
+          {
+            "title": "【静止画MAD】Digest of Primary Colors 【デュラララ】",
+            "author": "ゆしし",
+            "workId": "sm39403758"
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2021-08-16",
+        "left": [
+          {
+            "title": "【対戦はひとりじゃできない】対ありでした。 ～お嬢さまは格闘ゲームなんてしない～【MAD】",
+            "author": "kei",
+            "workId": "sm39384554"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】Giants【ONE PIECE】",
+            "author": "DOMINO",
+            "workId": "yt-MJiaSSXdiiU"
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2021-08-17",
+        "left": [
+          {
+            "title": "【AMV/MAD】ブルーピリオド【僕は今日も】",
+            "author": "Neorio",
+            "workId": "yt--hb2RmcwKA8"
+          }
+        ],
+        "right": [
+          {
+            "title": "【静止画MAD】叛逆の物語【魔法少女まどか☆マギカ】",
+            "author": "垢メイン",
+            "workId": "yt-H8MM74Q6VA4"
+          }
+        ]
+      },
+      {
+        "day": "Day 6",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2021-08-19",
+        "left": [
+          {
+            "title": "【MAD】イン、ザ、ルーム【きたかわ】",
+            "author": "めありーぬ",
+            "workId": "sm39371385"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】石上優は前を向く【かぐや様は告らせたい】",
+            "author": "シャチハタ",
+            "workId": "yt-snUR5NN-aI4"
+          }
+        ]
+      },
+      {
+        "day": "Day 7",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2021-08-20",
+        "left": [
+          {
+            "title": "【MAD】絶対的な奇跡【ウマ娘 プリティーダービー】",
+            "author": "てんくん",
+            "workId": "sm39394230"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】refRain. 【ハッピーシュガーライフ】",
+            "author": "中野いち",
+            "workId": "sm39291801"
+          }
+        ]
+      }
+    ],
+    "slug": "summer-mad-festival",
+    "series": "Summer MAD Festival",
+    "intro": "垢メイン主办的日本夏季 MAD 对战。红、白两组每天各发一部匿名作品，观众投票后揭晓作者。",
+    "subtitle": "第四届",
+    "organizer": "垢メイン",
+    "description": "第四届共七组红白对战。8 月 13 日至 17 日展映前五组，19 日和 20 日展映最后两组。主办方于 22 日直播揭晓作者和结果。",
+    "logo": "https://i.ytimg.com/vi/4BxCZpHPqSw/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "主办方频道",
+        "url": "https://www.youtube.com/channel/UC2dKcP_ivkhHXpgy2OOigjw"
+      },
+      {
+        "label": "第四届预告",
+        "url": "https://www.youtube.com/watch?v=4BxCZpHPqSw"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL0Fp3tJR5acZk3Cocc7g1pj2Sa1NgHoQO"
+      },
+      {
+        "label": "七日对阵与最终署名",
+        "url": "https://ameblo.jp/shangliamd/entry-12693531601.html",
+        "date": "2021-08-21"
+      },
+      {
+        "label": "结果公布直播",
+        "url": "https://www.youtube.com/watch?v=5x3LWOA6AqM",
+        "date": "2021-08-22"
+      },
+      {
+        "label": "作者名单与赛果剪辑",
+        "url": "https://www.youtube.com/watch?v=4iNplUBr-hQ",
+        "date": "2021-08-23"
+      }
+    ],
+    "region": "日本",
+    "format": "对战",
+    "scope": ""
+  }
+}

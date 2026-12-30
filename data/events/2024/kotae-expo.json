@@ -1,0 +1,24 @@
+{
+  "Kotae Expo AMV Contest 2024": {
+    "start": "2024-06-30",
+    "end": "2024-06-30",
+    "periodLabel": "决赛",
+    "slug": "kotae-expo",
+    "series": "Kotae Expo AMV Contest",
+    "intro": "芬兰坦佩雷 Kotae Expo 举办的 AMV 竞赛。",
+    "subtitle": "",
+    "organizer": "Kotae Expo",
+    "description": "本届采用限时创作赛制，要求参赛者使用主办方公布的指定曲目。6 月 16 日截止投稿，6 月 30 日举行决赛展映。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "限时创作赛规则及选曲",
+        "url": "https://2024.kotae.fi/ohjelma/amv/"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "排名制",
+    "scope": ""
+  }
+}

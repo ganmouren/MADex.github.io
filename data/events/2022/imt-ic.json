@@ -1,0 +1,24 @@
+{
+  "IMT IC 2022": {
+    "start": "2022-09-30",
+    "end": "2022-10-07",
+    "periodLabel": "比赛",
+    "slug": "imt-ic",
+    "series": "IMT IC",
+    "intro": "Initial MAD Team 举办的限时 MAD 创作比赛。",
+    "subtitle": "第二届 · 潮鸣电挚",
+    "organizer": "Initial MAD Team",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/709298404400824372"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

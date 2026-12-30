@@ -1,0 +1,30 @@
+{
+  "NärCon Sommar AMV Contest 2026": {
+    "start": "2026-07-23",
+    "end": "2026-07-26",
+    "periodLabel": "漫展会期",
+    "slug": "narcon-sommar",
+    "series": "NärCon Sommar AMV Contest",
+    "intro": "瑞典林雪平 NärCon 夏季展的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "NärCon Sommar",
+    "description": "主办方于 8 月 1 日发布本届全部参赛作品的连续展映。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方日程",
+        "url": "https://en.narcon.se/schedule"
+      }
+    ],
+    "collections": [
+      {
+        "label": "全部参赛作品展映",
+        "url": "https://www.youtube.com/watch?v=jyENTXNUjgc",
+        "date": "2026-08-01"
+      }
+    ],
+    "region": "瑞典",
+    "format": "现场展映",
+    "scope": ""
+  }
+}

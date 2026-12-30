@@ -1,0 +1,34 @@
+{
+  "Desucon Frostbite AMV Contest 2024": {
+    "start": "2024-01-26",
+    "end": "2024-01-28",
+    "periodLabel": "漫展会期",
+    "slug": "desucon-frostbite",
+    "series": "Desucon Frostbite AMV Contest",
+    "intro": "Desucon Frostbite 在芬兰举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Desucon Frostbite",
+    "description": "征集到 56 部作品，26 部进入决赛。",
+    "logo": "https://desucon.fi/media/heros/fb2024hero_Santtu_Pajukanta.jpeg",
+    "announcements": [
+      {
+        "label": "官方获奖名单",
+        "url": "https://desucon.fi/frostbite2024/uutiset/2024/01/AMV-voittajat/",
+        "date": "2024-01-31"
+      },
+      {
+        "label": "主办方会期记录",
+        "url": "https://desucon.fi/frostbite2024/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "公开作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL_N-pzUqkYlNZLzOVcWuM6qMOSMZxN-_K"
+      }
+    ],
+    "region": "芬兰",
+    "format": "",
+    "scope": ""
+  }
+}

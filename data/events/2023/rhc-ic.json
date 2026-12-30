@@ -1,0 +1,29 @@
+{
+  "RHC IC 2023": {
+    "start": "2023-06-10",
+    "end": "2023-06-16",
+    "periodLabel": "比赛",
+    "slug": "rhc-ic",
+    "series": "RHC IC",
+    "intro": "Raising Hope Club 举办的限时剪辑比赛。",
+    "subtitle": "第二届 · 重生 Regenerate",
+    "organizer": "Raising Hope Club",
+    "description": "Raising Hope Club 第二届比赛以 Regenerate 为题。主办方在 5 月发布预告，比赛在 6 月 10 至 16 日举行。",
+    "logo": "https://i1.hdslb.com/bfs/archive/939d6e66a52458dbc82ebc6ce99e89f9e9e34dff.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv22339528/"
+      },
+      {
+        "label": "宣传片",
+        "url": "https://www.bilibili.com/video/BV1Bu4y1f7vX/",
+        "date": "2023-05-31"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

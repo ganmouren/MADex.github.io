@@ -1,0 +1,33 @@
+{
+  "ARAM Contest 2026": {
+    "start": "2026-08-17",
+    "end": "2026-08-23",
+    "periodLabel": "制作",
+    "slug": "aram-contest",
+    "series": "ARAM Contest",
+    "intro": "参赛者票选队长并组队，再在限期内共同完成一部 MEP。",
+    "subtitle": "第 10 届",
+    "organizer": "AMV France",
+    "description": "本届按七支团队的完整合作稿排名，观众奖另行评选。",
+    "logo": "https://www.amv-france.com/images/contest/aram-contest-26-2.jpg",
+    "announcements": [
+      {
+        "label": "当届比赛页面",
+        "url": "https://www.amv-france.com/fr/contest/66"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://www.amv-france.com/fr/contest/66/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映作品",
+        "url": "https://www.amv-france.com/fr/contest/66/result"
+      }
+    ],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

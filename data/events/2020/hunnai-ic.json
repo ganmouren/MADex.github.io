@@ -1,0 +1,34 @@
+{
+  "混奶帮 AMV IC 2020": {
+    "start": "2020-08-21",
+    "end": "2020-08-24",
+    "periodLabel": "比赛",
+    "slug": "hunnai-ic",
+    "series": "混奶帮 AMV IC",
+    "intro": "由混奶帮举办，作者在规定时间内按曲包分类完成 AMV。",
+    "subtitle": "",
+    "organizer": "混奶帮",
+    "description": "主催在补充公告中将比赛定为 8 月 21 日中午至 24 日午夜，曲包提前四小时公布。除总排名外，五名评委和主催分别选出特别喜爱的作品，允许同时获得排名奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv7149733/",
+        "date": "2020-08-13"
+      },
+      {
+        "label": "奖金及赛制补充",
+        "url": "https://www.bilibili.com/read/cv7237523/",
+        "date": "2020-08-19"
+      },
+      {
+        "label": "宣传片",
+        "url": "https://www.bilibili.com/video/BV1qi4y1g71F/"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "FMS IC 2021": {
+    "start": "2021-08-06",
+    "end": "2021-08-08",
+    "periodLabel": "比赛",
+    "slug": "fms-ic",
+    "series": "FMS IC",
+    "intro": "Fighting Maniac Studio 发起的限时 AMV 比赛，作者在开赛后选曲并完成剪辑。",
+    "subtitle": "第一届 · 战斗狂人 Fighting Maniac",
+    "organizer": "Fighting Maniac Studio",
+    "description": "第一届 FMS IC 由 Fighting Maniac Studio 主办，赛后公开 15 部作品。SFS 另发布组员参赛合集，其分 P 顺序与排名无关。",
+    "logo": "https://i2.hdslb.com/bfs/archive/ef908e0aaed6c61ed21be5d44aef18d68082177f.png",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv11949824/",
+        "date": "2021-06-30"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十五名合集",
+        "url": "https://www.bilibili.com/video/BV1WP4y1p7RL/",
+        "date": "2021-08-25"
+      },
+      {
+        "label": "SFS 组员参赛合集",
+        "url": "https://www.bilibili.com/video/BV1mM4y137Hh/",
+        "date": "2021-08-29"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Fallen Dreams MAD Team IC 2022": {
+    "start": "2022-09-30",
+    "end": "2022-10-05",
+    "periodLabel": "比赛",
+    "slug": "fallen-dreams-ic",
+    "series": "Fallen Dreams MAD Team IC",
+    "intro": "Fallen Dreams MAD Team 组织的限时 MAD 比赛。",
+    "subtitle": "终",
+    "organizer": "Fallen Dreams MAD Team",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/707213537062158356"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

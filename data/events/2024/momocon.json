@@ -1,0 +1,72 @@
+{
+  "MomoCon AMV Contest 2024": {
+    "start": "2024-05-24",
+    "end": "2024-05-27",
+    "periodLabel": "漫展会期",
+    "slug": "momocon",
+    "series": "MomoCon AMV Contest",
+    "intro": "亚特兰大 MomoCon 的 AMV 比赛按题材设奖，另设评委、作者和主办方特别奖。",
+    "subtitle": "",
+    "organizer": "MomoCon",
+    "description": "征稿截止日为 2024-04-23。",
+    "logo": "https://i.ytimg.com/vi/Hnp9-Fh7GR8/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/12/21/momocon-2024-amv-wettbewerb/",
+        "date": "2023-12-21"
+      },
+      {
+        "label": "AMV Awards · 2024 入围与赛果",
+        "url": "https://momo.amvawards.org/#h.bvzmvijej63h"
+      }
+    ],
+    "collections": [
+      {
+        "label": "比赛展映",
+        "url": "https://www.youtube.com/watch?v=Hnp9-Fh7GR8"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-52fb03ccf09240e",
+        "title": "Sunken Rosarium",
+        "credits": [
+          "Ophelia"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-6a9042cf364e869",
+        "title": "Get Madoka (Magica)",
+        "credits": [
+          "SailorTardis"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Fun / Upbeat"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-d50b5643993612d",
+        "title": "Tears of the Koroks",
+        "credits": [
+          "Mysunsai"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Comedy / Parody"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

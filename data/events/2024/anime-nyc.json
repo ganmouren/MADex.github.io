@@ -1,0 +1,39 @@
+{
+  "Anime NYC AMV Contest 2024": {
+    "start": "2024-08-23",
+    "end": "2024-08-25",
+    "periodLabel": "漫展会期",
+    "slug": "anime-nyc",
+    "series": "Anime NYC AMV Contest",
+    "intro": "Anime NYC 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime NYC",
+    "description": "征稿截止日为 2024-06-04。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/03/28/anime-nyc-2024-amv-wettbewerb/",
+        "date": "2024-03-28"
+      },
+      {
+        "label": "AMV Awards · 2024 入围与赛果",
+        "url": "https://anyc.amvawards.org/#h.ksjysohrl4u1"
+      },
+      {
+        "label": "官方获奖名单",
+        "url": "https://animenyc.com/2024-amv-contest-winners/",
+        "date": "2024-09-25"
+      }
+    ],
+    "collections": [
+      {
+        "label": "公开作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLajji9ZWbPwfE_Y9uSjjgnecczmwGHHzZ"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

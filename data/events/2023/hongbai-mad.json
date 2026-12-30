@@ -1,0 +1,50 @@
+{
+  "红白 MAD 合战 2023": {
+    "start": "2023-12-20",
+    "end": "2023-12-23",
+    "periodLabel": "展映",
+    "slug": "hongbai-mad",
+    "series": "红白 MAD 合战",
+    "intro": "蓬萊電機发起的 MAD 合战，近年与成都高校联办，设有线下放映和评选。",
+    "subtitle": "第 25 届 · 暨成都高校 MAD 合战",
+    "organizer": "蓬萊電機 MAD TEAM",
+    "description": "西南交通大学蓬萊電機 MAD TEAM 联合成都多所高校动漫社举办第 25 届红白合战。主办方于 12 月 20 日至 23 日分四天公开合集。",
+    "logo": "https://i0.hdslb.com/bfs/archive/dca1931877201a8d5f956bb4fa0eee1bef910d75.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv26109817/",
+        "date": "2023-08-30"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第25回 · 第一日",
+        "url": "https://www.bilibili.com/video/BV1Tp4y1Z7a9/",
+        "date": "2023-12-20",
+        "daily": true
+      },
+      {
+        "label": "第25回 · 第二日",
+        "url": "https://www.bilibili.com/video/BV1cp4y1Z72B/",
+        "date": "2023-12-21",
+        "daily": true
+      },
+      {
+        "label": "第25回 · 第三日",
+        "url": "https://www.bilibili.com/video/BV1ii4y1a7sU/",
+        "date": "2023-12-22",
+        "daily": true
+      },
+      {
+        "label": "第25回 · 最终日",
+        "url": "https://www.bilibili.com/video/BV1pb4y1375T/",
+        "date": "2023-12-23",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分组对战",
+    "scope": ""
+  }
+}

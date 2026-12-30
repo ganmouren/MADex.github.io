@@ -1,0 +1,207 @@
+{
+  "Desucon AMV Contest 2025": {
+    "start": "2025-06-13",
+    "end": "2025-06-15",
+    "periodLabel": "漫展会期",
+    "slug": "desucon",
+    "series": "Desucon AMV Contest",
+    "intro": "Desucon 在芬兰举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Desucon",
+    "description": "决赛评分表列出 23 部作品。名次按评委总分排列，主办方另颁单项奖和观众选择奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "本届活动",
+        "url": "https://desucon.fi/desucon2025/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://desucon.fi/desucon2025/tulokset/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方决赛回顾",
+        "url": "https://www.youtube.com/watch?v=Ug5yzWHbhYs"
+      },
+      {
+        "label": "获奖作品回顾",
+        "url": "https://www.youtube.com/watch?v=HbyddS2Igp8"
+      }
+    ],
+    "region": "芬兰",
+    "format": "评奖",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu-84c9e2b968a73a3bc",
+        "title": "Matkalla etelään",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "177",
+          "rankBasis": "评委总分",
+          "rank": 5
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-4d71a46b3f60e0d2d",
+        "title": "Soita sun mummolle",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "170",
+          "rankBasis": "评委总分",
+          "rank": 7
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-cea6de1b0ae93c0a6",
+        "title": "Sunless City",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "167",
+          "rankBasis": "评委总分",
+          "rank": 8
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-05fb4a2db8a1cf942",
+        "title": "Black Magic",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "166",
+          "rankBasis": "评委总分",
+          "rank": 9
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-13e3d86fe261a3d6a",
+        "title": "Remember me",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "156",
+          "rankBasis": "评委总分",
+          "rank": 12
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-374b0665bbd20b596",
+        "title": "Pidä pääsi",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "154",
+          "rankBasis": "评委总分",
+          "rank": 13
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-4c1c505ef67119f71",
+        "title": "nightmare",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "146",
+          "rankBasis": "评委总分",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-4ca047037870b7228",
+        "title": "Ode to Space",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "146",
+          "rankBasis": "评委总分",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-1643dd365b2fce5a0",
+        "title": "Kun me nähdään jälleen...",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "140",
+          "rankBasis": "评委总分",
+          "rank": 17
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-25872a0e20bf9a898",
+        "title": "Freaks",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "139",
+          "rankBasis": "评委总分",
+          "rank": 18
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-d3faa88176e6bf49c",
+        "title": "Unsubstantial",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "137",
+          "rankBasis": "评委总分",
+          "rank": 20
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-2b3394c1e20ff0174",
+        "title": "Deeper",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "134",
+          "rankBasis": "评委总分",
+          "rank": 21
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-e37282b6ae9a58bb5",
+        "title": "Tuo lahjakkuus",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "131",
+          "rankBasis": "评委总分",
+          "rank": 22
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-4072176fe3079d21d",
+        "title": "For Love",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "131",
+          "rankBasis": "评委总分",
+          "rank": 22
+        },
+        "note": ""
+      }
+    ]
+  }
+}

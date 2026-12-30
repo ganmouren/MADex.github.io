@@ -1,0 +1,144 @@
+{
+  "Otakuthon AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "otakuthon",
+    "series": "Otakuthon AMV Contest",
+    "intro": "加拿大蒙特利尔 Otakuthon 举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Otakuthon",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "观众及评审投票结果",
+        "url": "https://www.otakuthon.com/2025/news/2025-09-10/otakuthon-amv-contest-2025-winners/"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": "主办方公布的获奖及亚军名单，含并列。另按作者公开资料补充入围和展映，尚无全部参赛名单。",
+    "pending": [
+      {
+        "slot": "naend-d4bb661738731dba",
+        "title": "Nails, Hair, Lips, Heels",
+        "credits": [
+          "kiotsune"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Dance/Rhythm",
+          "number": "05",
+          "awards": [
+            "Public Ballot · Dance/Rhythm · Runner-up"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-b2b663660f795688",
+        "title": "Toxic",
+        "credits": [
+          "Hanoz"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action",
+          "number": "13",
+          "awards": [
+            "Public Ballot · Action · Winner",
+            "People's Choice · Runner-up",
+            "Judges · Best of Show · Runner-up"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-ea6f507d0d821bbe",
+        "title": "Mysteries Smile",
+        "credits": [
+          "Speedy180"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama",
+          "number": "21",
+          "awards": [
+            "Public Ballot · Drama · Winner",
+            "Judges · Best Visual Effects/Video Editing · Runner-up"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-6b591566328432e2",
+        "title": "Someone To Forget",
+        "credits": [
+          "Valter RCP"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama",
+          "number": "25",
+          "awards": [
+            "Public Ballot · Drama · Runner-up (tie)"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-91d7915105b77d4e",
+        "title": "The Last Draw",
+        "credits": [
+          "GodlyNova"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Originality",
+          "number": "27",
+          "awards": [
+            "Public Ballot · Originality · Winner",
+            "People's Choice · Winner",
+            "Judges · Best of Show · Winner",
+            "Judges · Best Visual Effects/Video Editing · Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-ccd344f952e403f5",
+        "title": "To Love A Hero",
+        "credits": [
+          "HaloKami Productions"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance",
+          "number": "34",
+          "awards": [
+            "Public Ballot · Romance · Runner-up (tie)"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "naend-3b7ed626d5263c2e",
+        "title": "One April Night",
+        "credits": [
+          "Sunny Daze"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance",
+          "number": "39",
+          "awards": [
+            "Public Ballot · Romance · Runner-up (tie)"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

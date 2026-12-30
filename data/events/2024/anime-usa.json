@@ -1,0 +1,25 @@
+{
+  "Anime USA AMV Contest 2024": {
+    "start": "2024-10-11",
+    "end": "2024-10-13",
+    "periodLabel": "漫展会期",
+    "slug": "anime-usa",
+    "series": "Anime USA AMV Contest",
+    "intro": "Anime USA 在华盛顿特区举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime USA",
+    "description": "征稿截止日为 2024-09-02。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/08/22/anime-usa-2024-amv-wettbewerb/",
+        "date": "2024-08-22"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

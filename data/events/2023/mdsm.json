@@ -1,0 +1,179 @@
+{
+  "MIDSUMMER MAD FESTIVAL 2023": {
+    "start": "2023-08-22",
+    "end": "2023-08-22",
+    "periodLabel": "节目回放公开",
+    "slug": "mdsm",
+    "series": "MIDSUMMER MAD FESTIVAL",
+    "intro": "HAKONIWA CREATORSRING 举办的夏季影像展。作者可在不同平台投稿，主办方通过直播集中放映。",
+    "subtitle": "",
+    "organizer": "HAKONIWA CREATORSRING",
+    "description": "主办方把 25 个正式节目分成两场。上半场 Ocean Stage 展映 M01 至 M12，下半场 Heaven Stage 展映 M13 至 M25。NopiA 获最有价值剪辑师奖，@kuro_96444、かとパン、りんご【MAD】分别获 BEST COOL EDIT、BEST KAWAII EDIT、BEST EMOTIONAL EDIT。",
+    "logo": "https://i.ytimg.com/vi_webp/CVN6tli4Ez4/maxresdefault.webp",
+    "announcements": [
+      {
+        "label": "开场影片",
+        "url": "https://www.youtube.com/watch?v=cMJnzcSXmLs",
+        "date": "2023-08-20"
+      },
+      {
+        "label": "闭幕影片",
+        "url": "https://www.youtube.com/watch?v=VCqm9k3DzUM",
+        "date": "2023-08-20"
+      },
+      {
+        "label": "分类奖颁奖",
+        "url": "https://www.youtube.com/watch?v=CVN6tli4Ez4&t=7634s",
+        "date": "2023-08-22"
+      },
+      {
+        "label": "最有价值剪辑师颁奖",
+        "url": "https://www.youtube.com/watch?v=CVN6tli4Ez4&t=7905s",
+        "date": "2023-08-22"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方节目单与完整展映",
+        "url": "https://www.youtube.com/watch?v=CVN6tli4Ez4",
+        "date": "2023-08-22"
+      },
+      {
+        "label": "主办方回顾剪辑",
+        "url": "https://www.youtube.com/watch?v=wlYidA5InDQ",
+        "date": "2024-05-26"
+      }
+    ],
+    "region": "日本",
+    "format": "展映与单项奖",
+    "scope": "以主办方公布的 M01 至 M25 为准。开场演出、片头和片尾不计入参赛作品。",
+    "pending": [
+      {
+        "slot": "mdsm23-M02",
+        "title": "片名待核",
+        "credits": [
+          "@kuro_96444"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Ocean Stage",
+          "dateZone": "Asia/Tokyo",
+          "number": "M02",
+          "listOrder": "2",
+          "awards": [
+            "BEST COOL EDIT"
+          ]
+        },
+        "note": "活动介绍为 M01、M02 误填了相同的原稿链接；原链接作者与片长均对应 M01。"
+      },
+      {
+        "slot": "mdsm23-M06",
+        "title": "片名待核",
+        "credits": [
+          "Shino"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Ocean Stage",
+          "dateZone": "Asia/Tokyo",
+          "number": "M06",
+          "listOrder": "6"
+        },
+        "note": "主办方所列单投已无法回读，保留节目单展映位置。"
+      },
+      {
+        "slot": "mdsm23-M11",
+        "title": "片名待核",
+        "credits": [
+          "フカ次郎"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Ocean Stage",
+          "dateZone": "Asia/Tokyo",
+          "number": "M11",
+          "listOrder": "11"
+        },
+        "note": "主办方列出演示位置，没有列独立投稿。"
+      },
+      {
+        "slot": "mdsm23-M12",
+        "title": "片名待核",
+        "credits": [
+          "NopiA"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Ocean Stage",
+          "dateZone": "Asia/Tokyo",
+          "number": "M12",
+          "listOrder": "12",
+          "awards": [
+            "MVE"
+          ]
+        },
+        "note": "主办方所列单投已无法回读，保留节目单展映位置。"
+      },
+      {
+        "slot": "mdsm23-M13",
+        "title": "片名待核",
+        "credits": [
+          "ryu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Heaven Stage",
+          "dateZone": "Asia/Tokyo",
+          "number": "M13",
+          "listOrder": "13"
+        },
+        "note": "主办方所列单投已无法回读，保留节目单展映位置。"
+      },
+      {
+        "slot": "mdsm23-M14",
+        "title": "片名待核",
+        "credits": [
+          "ryu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Heaven Stage",
+          "dateZone": "Asia/Tokyo",
+          "number": "M14",
+          "listOrder": "14"
+        },
+        "note": "主办方所列单投已无法回读，保留节目单展映位置。"
+      },
+      {
+        "slot": "mdsm23-M15",
+        "title": "片名待核",
+        "credits": [
+          "ryu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Heaven Stage",
+          "dateZone": "Asia/Tokyo",
+          "number": "M15",
+          "listOrder": "15"
+        },
+        "note": "主办方所列单投已无法回读，保留节目单展映位置。"
+      },
+      {
+        "slot": "mdsm23-M25",
+        "title": "片名待核",
+        "credits": [
+          "Layra"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Heaven Stage",
+          "dateZone": "Asia/Tokyo",
+          "number": "M25",
+          "listOrder": "25"
+        },
+        "note": "主办方所列单投已无法回读，保留节目单展映位置。"
+      }
+    ]
+  }
+}

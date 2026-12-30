@@ -1,0 +1,263 @@
+{
+  "Animefest AMV Contest 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "animefest-cz",
+    "series": "Animefest AMV Contest",
+    "intro": "Animefest 在布尔诺举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Animefest",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方历届获奖名录",
+        "url": "https://souteze.animefest.cz/contests/amv-soutez-2024/details"
+      },
+      {
+        "label": "AMV 决赛放映安排",
+        "url": "https://www.animefest.cz/cs/Program/Detail/310"
+      },
+      {
+        "label": "主办方年度回顾",
+        "url": "https://www.animefest.cz/cs/Rocnik/Index/2022"
+      },
+      {
+        "label": "网络轮成绩（历史页）",
+        "url": "https://amv.natsucon.cz/charts/round/37"
+      }
+    ],
+    "collections": [],
+    "region": "捷克",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu-3785bac81201e0ca9",
+        "title": "Mašinka",
+        "credits": [
+          "Yurizeg"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "36.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 4
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-9f4a70ad965d98900",
+        "title": "Re:Zero : Subaru keeps Stayin’ Alive",
+        "credits": [
+          "Reina (Rena_liese)"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "24.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 7
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-c01a292bbc7e772c4",
+        "title": "Někteří z nás žijí len raz",
+        "credits": [
+          "Ner0"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "21.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 8
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-832b052646a303418",
+        "title": "Ideme vlakom",
+        "credits": [
+          "2Laybas"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "19.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 9
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-f09d83c6c101e72e6",
+        "title": "Swear to god",
+        "credits": [
+          "Hato"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "13.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 13
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-6c50acf4f2f069ea3",
+        "title": "The Promised Never-Bells",
+        "credits": [
+          "Toby Prime"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "12.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 14
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-ebbe655aa2a3d5290",
+        "title": "Demons",
+        "credits": [
+          "vikend"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "12.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 14
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-2fd101dfb95bda289",
+        "title": "Point of No Return",
+        "credits": [
+          "TheSpeedster0275"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "10.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-bf001cea32b31aec0",
+        "title": "Confident",
+        "credits": [
+          "TheMana998"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "10.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-5e9cfaa89a3bbe73b",
+        "title": "Until It's Gone",
+        "credits": [
+          "LPik"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "10.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-f2046401cb5f1e19f",
+        "title": "Lone Coach",
+        "credits": [
+          "Judy"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "10.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-a0c4efa47694f3dba",
+        "title": "Whatever It Takes「AMV」Anime Mix",
+        "credits": [
+          "Xfilda"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "7.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 17
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-cd2f68295a18990f5",
+        "title": "Getting late",
+        "credits": [
+          "Hato"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "4.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 17
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-51705737969db4380",
+        "title": "Left Behinds - [e d i t]",
+        "credits": [
+          "Weneck"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "2.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 18
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-ef090c2e80ef2e709",
+        "title": "They are eating me",
+        "credits": [
+          "Explicitní Stigma"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "1.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 19
+        },
+        "note": ""
+      }
+    ]
+  }
+}

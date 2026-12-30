@@ -1,0 +1,37 @@
+{
+  "Animefest AMV Contest 2026": {
+    "start": "2026-05-22",
+    "end": "2026-05-24",
+    "periodLabel": "漫展会期",
+    "slug": "animefest-cz",
+    "series": "Animefest AMV Contest",
+    "intro": "Animefest 在布尔诺举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Animefest",
+    "description": "第 21 届布尔诺 Animefest。主办方公布了全场优胜、网站奖、年度进步奖、评委奖和两项分类奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "活动回顾",
+        "url": "https://www.animefest.cz/cs/Rocnik/Index/2026"
+      },
+      {
+        "label": "比赛规则和获奖名单",
+        "url": "https://souteze.animefest.cz/contests/amv-soutez-2026/details"
+      },
+      {
+        "label": "主办方获奖名单与原投稿",
+        "url": "https://www.youtube.com/playlist?list=PLA5sq4PkTRs3p1aQQWnijwGvzg_ESVVr4"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方网络轮展映",
+        "url": "https://www.youtube.com/playlist?list=PLA5sq4PkTRs0MAuPHvI60ouiz2D2MB6mL"
+      }
+    ],
+    "region": "捷克",
+    "format": "评奖",
+    "scope": ""
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "IMAC 2025": {
+    "start": "2025-07-01",
+    "end": "2025-10-10",
+    "periodLabel": "征稿",
+    "slug": "imac",
+    "series": "IMAC",
+    "intro": "围绕漫画剪辑与影像风格展开的创作比赛，分赛道征集作品。",
+    "subtitle": "第三届 · 执笔立序 Beyond Rules",
+    "organizer": "Imahara Club、1mahara（主催）",
+    "description": "本届截稿时间延至 10 月 10 日。选手可以在个人主页投稿，并在规则允许时参加其他比赛。征稿分短剪和纯剪辑两个赛道。短剪包括静止系、AMV 和风格系等类型，纯剪辑以合成较少的长篇动画剪辑为主。主办人 1mahara 公布的评审直播回放只涵盖风格系。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/06/1751284136-1b818913c9aca09fd6cf3953242515f1397523466.jpg@466w_350h_1c-e1751284354100.webp",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv42173040/"
+      },
+      {
+        "label": "赛期调整与单投说明",
+        "url": "https://madproducer.cn/archives/2081"
+      },
+      {
+        "label": "主办方直播预告",
+        "url": "https://www.bilibili.com/video/BV1NX4nzQE9B/",
+        "date": "2025-10-11"
+      }
+    ],
+    "collections": [
+      {
+        "label": "风格系赛道直播回放",
+        "url": "https://www.bilibili.com/video/BV1wk4yz2EXu/"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

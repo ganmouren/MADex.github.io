@@ -1,0 +1,122 @@
+{
+  "SacAnime Summer AMV Contest 2023": {
+    "start": "2023-09-01",
+    "end": "2023-09-03",
+    "periodLabel": "漫展会期",
+    "slug": "sacanime-summer",
+    "series": "SacAnime Summer AMV Contest",
+    "intro": "SacAnime 在萨克拉门托举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "SacAnime",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办频道 · SacAnime Summer 2023 AMV Contest",
+        "url": "https://www.youtube.com/channel/UC8ss729iYFHSg0Uzkmn2N6w"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://sactoycon.com/2023/07/08/sacanime-summer-2023-september-1st-3rd-2023/"
+      },
+      {
+        "label": "官方节目、分组名次和展映",
+        "url": "https://sacanime.com/sacanime-summer-23-amv/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL63HO9A7AEhRuzNhm7xghd3N8rmMHq32I"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "na23-296d630e6b73bec3",
+        "title": "Play With Fire",
+        "credits": [
+          "Megane"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-4919abf55c3f3b47",
+        "title": "Amaranthine",
+        "credits": [
+          "Ramen Noodle Productions"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-1776a03ba9a310fd",
+        "title": "Worth a Million!",
+        "credits": [
+          "Lara Harb"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Fun"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-ac504a500eaa7345",
+        "title": "To Be Alive",
+        "credits": [
+          "itsGandoon"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Love"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-8f9b58b3da0cadeb",
+        "title": "Dragon Ball Stuck in the Drive Thru",
+        "credits": [
+          "@hays_hobbies & @rhi_spect"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Comedy",
+          "rank": 2
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-937d2ef81011d1ab",
+        "title": "Double Take",
+        "credits": [],
+        "result": {
+          "status": "参赛",
+          "section": "Comedy",
+          "rank": 1
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na23-76c274ef5f2d22dc",
+        "title": "Vampire",
+        "credits": [
+          "SplittingSkylark"
+        ],
+        "result": {
+          "section": "Exhibition"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

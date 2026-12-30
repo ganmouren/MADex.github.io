@@ -1,0 +1,29 @@
+{
+  "Kawaii Kon AMV Contest 2024": {
+    "start": "2024-03-29",
+    "end": "2024-03-31",
+    "periodLabel": "漫展会期",
+    "slug": "kawaii-kon",
+    "series": "Kawaii Kon AMV Contest",
+    "intro": "Kawaii Kon 在檀香山举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Kawaii Kon",
+    "description": "征稿截止日为 2024-02-16。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/11/16/kawaii-kon-2024-amv-wettbewerb/",
+        "date": "2023-11-16"
+      },
+      {
+        "label": "官方获奖名单",
+        "url": "https://kawaiikon.com/vast/vast-winners/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公布的获奖作品，未包含完整参赛名单。"
+  }
+}

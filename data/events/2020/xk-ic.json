@@ -1,0 +1,31 @@
+{
+  "XK IC 2020": {
+    "start": "2020-04-17",
+    "end": "2020-04-20",
+    "periodLabel": "比赛",
+    "slug": "xk-ic",
+    "series": "XK IC",
+    "intro": "星空组主办的限时 AMV 比赛。",
+    "subtitle": "第一届 · 星空祭",
+    "organizer": "XK MAD TEAM",
+    "description": "首届比赛共收到 101 份稿件，主办方按排名先后公开前二十名。",
+    "logo": "https://i2.hdslb.com/bfs/archive/ab0dc7f7346a464f5bb5190aad5680d5ed9719bd.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv5438958/",
+        "date": "2020-04-03"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前二十名合集",
+        "url": "https://www.bilibili.com/video/BV1jV411d74o/",
+        "date": "2020-04-28"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

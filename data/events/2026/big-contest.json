@@ -1,0 +1,38 @@
+{
+  "AMVNews Big Contest 2026": {
+    "start": "2026-03-01",
+    "end": "2026-06-04",
+    "periodLabel": "赛期",
+    "slug": "big-contest",
+    "series": "AMVNews Big Contest",
+    "intro": "AMVNews 主办的国际 AMV 比赛，作品在网站分批公开，经多轮投票评出总榜及各单项。",
+    "subtitle": "Big Contest 2026",
+    "organizer": "AMVNews",
+    "description": "主办方展映表收录 47 部作品，总榜列出 24 部。赛果公告将《The Withering Machine》和《Horizon》均列为第 1 名，后续名次按公告原样保留。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届赛事档案",
+        "url": "https://amvnews.ru/page/72"
+      },
+      {
+        "label": "总榜与单项奖",
+        "url": "https://amvnews.ru/news/5686",
+        "date": "2026-06-04"
+      }
+    ],
+    "collections": [
+      {
+        "label": "展映时间表",
+        "url": "https://amvnews.ru/news/5672"
+      },
+      {
+        "label": "参赛作品",
+        "url": "https://amvnews.ru/files/cat/75"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

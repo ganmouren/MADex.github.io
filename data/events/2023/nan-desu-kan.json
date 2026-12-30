@@ -1,0 +1,45 @@
+{
+  "Nan Desu Kan AMV Contest 2023": {
+    "start": "2023-09-01",
+    "end": "2023-09-03",
+    "periodLabel": "漫展会期",
+    "slug": "nan-desu-kan",
+    "series": "Nan Desu Kan AMV Contest",
+    "intro": "Nan Desu Kan 在丹佛举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Nan Desu Kan",
+    "description": "征稿截止日为 8 月 20 日。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://ndk.amvawards.org/#h.4rggtbal1ukj"
+      },
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/06/08/ndk-2023-amv-wettbewerb/",
+        "date": "2023-06-08"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-nan-desu-kan-2023-f1e42dee4aa3",
+        "title": "Spy x Love",
+        "credits": [
+          "Scarletzzz12"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Best Local"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

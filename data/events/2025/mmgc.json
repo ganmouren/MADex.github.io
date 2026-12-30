@@ -1,0 +1,537 @@
+{
+  "黄金祭 2025": {
+    "start": "2024-10-25",
+    "end": "2025-05-06",
+    "periodLabel": "征稿",
+    "matches": [
+      {
+        "day": "Day 1",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-20",
+        "left": [
+          {
+            "title": "地心引力",
+            "author": "头盖骨炸裂Z",
+            "workId": "sm45000893"
+          },
+          {
+            "title": "Satou and his silences",
+            "author": "ういな",
+            "workId": "sm45003091"
+          },
+          {
+            "title": "副热带的夏天没有风",
+            "author": "概念机Physicore",
+            "workId": "sm45003086"
+          }
+        ],
+        "right": [
+          {
+            "title": "极乐街",
+            "author": "梦想是在睡眠中进步",
+            "workId": "sm45003106"
+          },
+          {
+            "title": "rédemption",
+            "author": "茶茶丸",
+            "workId": "sm45003110"
+          },
+          {
+            "title": "Mob Psycho 100 x Shiggy Jr",
+            "author": "NinjaristicNinja",
+            "workId": "sm45003113"
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-21",
+        "left": [
+          {
+            "title": "感情生活",
+            "author": "香草咖啡jacq",
+            "workId": "sm45004430"
+          },
+          {
+            "title": "乐园中的爱丽丝：舞蹈瘟疫的病迹研究及毒麦碱的疗愈作用",
+            "author": "一之上调和",
+            "workId": "sm45004442"
+          },
+          {
+            "title": "腐烂",
+            "author": "ー栖ー",
+            "workId": "sm45004450"
+          }
+        ],
+        "right": [
+          {
+            "title": "对马馨的最后时刻",
+            "author": "ND-NHK",
+            "workId": "sm45004465"
+          },
+          {
+            "title": "Monkeys!i - 恋とバナナと青春と -",
+            "author": "たう",
+            "workId": "sm45004471"
+          },
+          {
+            "title": "冒险的序章",
+            "author": "North_Wind-",
+            "workId": "sm45004454"
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-22",
+        "left": [
+          {
+            "title": "你所不知道的恋爱喜剧",
+            "author": "Cotorsky",
+            "workId": "sm45009221"
+          },
+          {
+            "title": "九龍ジェネリックロマンス",
+            "author": "meio。",
+            "workId": "sm45009232"
+          },
+          {
+            "title": "落日地平线",
+            "author": "冰空の凛雨",
+            "workId": "sm45009225"
+          }
+        ],
+        "right": [
+          {
+            "title": "在雨中说再见",
+            "author": "发呆的亡心",
+            "workId": "sm45009235"
+          },
+          {
+            "title": "Future Link",
+            "author": "ShanaZz",
+            "workId": "sm45009236"
+          },
+          {
+            "title": "《生长痛》",
+            "author": "_表表表面_",
+            "workId": "sm45009245"
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-23",
+        "left": [
+          {
+            "title": "糖果子弹无法击破现实",
+            "author": "MiTaT_",
+            "workId": "sm45012278"
+          },
+          {
+            "title": "薄墨的尽头",
+            "author": "青椒肉丝球",
+            "workId": "sm45012315"
+          },
+          {
+            "title": "C.H.I",
+            "author": "池里有只呆毛",
+            "workId": "sm45012320"
+          }
+        ],
+        "right": [
+          {
+            "title": "天国の改札",
+            "author": "musaishoku",
+            "workId": "sm45012330"
+          },
+          {
+            "title": "Antares",
+            "author": "记忆里的秋刀鱼",
+            "workId": "sm45012339"
+          },
+          {
+            "title": "今天的我",
+            "author": "今天的Mer",
+            "workId": "sm45012332"
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-24",
+        "left": [
+          {
+            "title": "高木同学的捉弄日常",
+            "author": "NEKO",
+            "workId": "sm45015952"
+          },
+          {
+            "title": "少女星間漂流記",
+            "author": "Ea",
+            "workId": "sm45015937"
+          },
+          {
+            "title": "青与夏",
+            "author": "Kira-R",
+            "workId": "sm45015948"
+          }
+        ],
+        "right": [
+          {
+            "title": "折断双翼，人们得以飞翔",
+            "author": "定值电阻R1",
+            "workId": "sm45015961"
+          },
+          {
+            "title": "与你共度，多彩之夏",
+            "author": "祈星曲",
+            "workId": "sm45015968"
+          },
+          {
+            "title": "樱与月",
+            "author": "木千玳",
+            "workId": "sm45015976"
+          }
+        ]
+      },
+      {
+        "day": "Day 6",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-25",
+        "left": [
+          {
+            "title": "となりの猫と恋知らず",
+            "author": "ふりぞう",
+            "workId": "sm45019229"
+          },
+          {
+            "title": "比翼の鳥と言うらしい",
+            "author": "陰キャ社長",
+            "workId": "sm45019222"
+          },
+          {
+            "title": "継承",
+            "author": "ぼっくり",
+            "workId": "sm45020756"
+          }
+        ],
+        "right": [
+          {
+            "title": "少女怪奇譚",
+            "author": "春",
+            "workId": "sm45019236"
+          },
+          {
+            "title": "Giselle",
+            "author": "Miz_悯子",
+            "workId": "sm45019247"
+          },
+          {
+            "title": "萌系大作战！",
+            "author": "南京高校MAD研",
+            "workId": "sm45019245"
+          }
+        ]
+      },
+      {
+        "day": "Day 7",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-26",
+        "left": [
+          {
+            "title": "『勇者』的归途",
+            "author": "作死的MT",
+            "workId": "sm45022955"
+          },
+          {
+            "title": "ruby",
+            "author": "ihopeyoudontforgetme",
+            "workId": "sm45022950"
+          },
+          {
+            "title": "陪伴",
+            "author": "ー栖ー",
+            "workId": "sm45022948"
+          }
+        ],
+        "right": [
+          {
+            "title": "自由落体随想",
+            "author": "前島鹿子",
+            "workId": "sm45022963"
+          },
+          {
+            "title": "Refrain Blue——爱、命运、思念",
+            "author": "小-风残月",
+            "workId": "sm45022976"
+          },
+          {
+            "title": "孤犬-亲爱的我饱含杀意",
+            "author": "SakuraWh1te",
+            "workId": "sm45022969"
+          }
+        ]
+      },
+      {
+        "day": "Day 8",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-27",
+        "left": [
+          {
+            "title": "死を再設定して - 君と世界を救うための試み",
+            "author": "VERMII MAD HOUSE",
+            "workId": "sm45026222"
+          },
+          {
+            "title": "Regression",
+            "author": "edrod",
+            "workId": "sm45026196"
+          },
+          {
+            "title": "Kengou Timeslipper",
+            "author": "真理",
+            "workId": "sm45026193"
+          }
+        ],
+        "right": [
+          {
+            "title": "%",
+            "author": "白桦林丿",
+            "workId": "sm45026177"
+          },
+          {
+            "title": "恋爱幻想",
+            "author": "超絆の詩月丅",
+            "workId": "sm45026186"
+          },
+          {
+            "title": "终焉狂想曲",
+            "author": "vtkee",
+            "workId": "sm45026188"
+          }
+        ]
+      },
+      {
+        "day": "Day 9",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-28",
+        "left": [
+          {
+            "title": "悲响共鸣",
+            "author": "千羽林檎",
+            "workId": "sm45030211"
+          },
+          {
+            "title": "恋愛期間",
+            "author": "NauqyHarith",
+            "workId": "sm45030206"
+          },
+          {
+            "title": "ケイドイド",
+            "author": "imiwa",
+            "workId": "sm45030219"
+          }
+        ],
+        "right": [
+          {
+            "title": "春日已逝，夏日未至",
+            "author": "群青色的颜料",
+            "workId": "sm45030240"
+          },
+          {
+            "title": "殉教者",
+            "author": "梦影Erislia",
+            "workId": "sm45030227"
+          },
+          {
+            "title": "黑白熊的快乐小剧场",
+            "author": "籽籽修",
+            "workId": "sm45030233"
+          }
+        ]
+      },
+      {
+        "day": "Day 10",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2025-05-29",
+        "left": [
+          {
+            "title": "最后一舞",
+            "author": "冬生夏阳",
+            "workId": "sm45033454"
+          },
+          {
+            "title": "本日の正体",
+            "author": "xy",
+            "workId": "sm45033470"
+          },
+          {
+            "title": "Story",
+            "author": "Sankrea",
+            "workId": "sm45033483"
+          }
+        ],
+        "right": [
+          {
+            "title": "《反K艺术》",
+            "author": "夏令L",
+            "workId": "sm45033519"
+          },
+          {
+            "title": "透明な殺意に徹せよ。",
+            "author": "Pravda",
+            "workId": "sm45033498"
+          },
+          {
+            "title": "木叶飞舞之处",
+            "author": "靶子II",
+            "workId": "sm45033510"
+          }
+        ]
+      },
+      {
+        "day": "Day 11",
+        "leftLabel": "昼",
+        "rightLabel": "夜",
+        "voteSources": {
+          "bili": {
+            "url": "https://t.bilibili.com/vote/h5/index/#/result?vote_id=15432124&from=comment",
+            "left": 248,
+            "right": 44
+          },
+          "x": {}
+        },
+        "eventDate": "2025-05-30",
+        "left": [
+          {
+            "title": "Henpri",
+            "author": "是反年代",
+            "workId": "sm45037210"
+          },
+          {
+            "title": "現世巡礼交響曲",
+            "author": "pluvia",
+            "workId": "sm45037174"
+          },
+          {
+            "title": "她們手握刀刃_嘴唱哀歌",
+            "author": "ゴゴさん",
+            "workId": "sm45037118"
+          }
+        ],
+        "right": [
+          {
+            "title": "L’Amour et le Crâne",
+            "author": "enadixoxoxxoO",
+            "workId": "sm45037162"
+          },
+          {
+            "title": "恋爱毁灭世界",
+            "author": "无风落樱",
+            "workId": "sm45037197"
+          },
+          {
+            "title": "山河旅探",
+            "author": "永夜以下",
+            "workId": "sm45037178"
+          }
+        ]
+      }
+    ],
+    "slug": "mmgc",
+    "series": "黄金祭",
+    "intro": "Mirai MAD Team 自 2013 年起举办的静止画 MAD 活动。历届有邀请展映、公开征稿和分组对战等不同安排，分组名称和投票规则随当届主题变化。",
+    "subtitle": "第十二届 · 昼与夜",
+    "organizer": "Mirai MAD Team",
+    "description": "静止画 MAD 专场，入围和受邀作品共 66 部。5 月 20 日至 30 日每天展映 6 部，昼、夜两组各 3 部。观众为整组投票，组内按主办方分集顺序排列。",
+    "logo": "https://assets.mirai-mad.com/2025-01/90c7962f-1e87-429a-ba4d-6bc9e7fc5318.png",
+    "announcements": [
+      {
+        "label": "主办方征稿公告",
+        "url": "https://www.bilibili.com/opus/992158061250478084"
+      },
+      {
+        "label": "日文报名与投稿时间",
+        "url": "https://twipla.jp/events/642204"
+      },
+      {
+        "label": "比赛规则和分组投票说明",
+        "url": "https://madproducer.cn/archives/885",
+        "date": "2024-10-27"
+      }
+    ],
+    "collections": [
+      {
+        "label": "哔哩哔哩展映合集",
+        "url": "https://www.bilibili.com/video/BV1ckEfzeEHR/",
+        "date": "2025-05-20"
+      },
+      {
+        "label": "YouTube 展映播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLCcfdAUUr3qMYyZgmGMiisInwc1JQ26zA"
+      },
+      {
+        "label": "黄金祭官网展映",
+        "url": "https://global.mirai-mad.com/cn/activity/2025/main"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "team",
+    "scope": ""
+  }
+}

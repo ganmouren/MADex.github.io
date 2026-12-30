@@ -1,0 +1,128 @@
+{
+  "MAGIA IC 2021": {
+    "start": "",
+    "end": "",
+    "periodLabel": "比赛",
+    "slug": "magia-ic",
+    "series": "MAGIA IC",
+    "intro": "围绕当届曲包展开的限时 MAD 创作比赛。",
+    "subtitle": "第一届 · 灰姑娘 / 第二届 · 恶作剧",
+    "organizer": "",
+    "description": "本年度举办了两届比赛。6 月发布第一届 Cendrillon 的前十五名作品，12 月发布第二届 Mischief 的前十名作品。",
+    "logo": "https://i2.hdslb.com/bfs/archive/6b8f726be789781d7ddd96045fa73e2be639e50e.jpg",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "第一届 Cendrillon · 前十五名",
+        "url": "https://www.bilibili.com/video/BV1A5411g77x/",
+        "date": "2021-06-01"
+      },
+      {
+        "label": "第二届 Mischief · 前十名",
+        "url": "https://www.bilibili.com/video/BV19M4y1P73g/",
+        "date": "2021-12-04"
+      },
+      {
+        "label": "SFS 第二届成员参赛合集",
+        "url": "https://www.bilibili.com/video/BV1CF41187qe/",
+        "date": "2021-12-05"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV19M4y1P73g-p2",
+        "title": "梦幻旅行者",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "第二届 · Mischief",
+          "eventDate": "2021-12-04",
+          "section": "Drama",
+          "rank": 1
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV19M4y1P73g-p5",
+        "title": "烬燃",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "第二届 · Mischief",
+          "eventDate": "2021-12-04",
+          "section": "Drama",
+          "rank": 4
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV19M4y1P73g-p7",
+        "title": "cheche",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "第二届 · Mischief",
+          "eventDate": "2021-12-04",
+          "section": "Action",
+          "rank": 6
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV19M4y1P73g-p8",
+        "title": "Utilize",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "第二届 · Mischief",
+          "eventDate": "2021-12-04",
+          "section": "Action",
+          "rank": 7
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV19M4y1P73g-p9",
+        "title": "爱",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "第二届 · Mischief",
+          "eventDate": "2021-12-04",
+          "section": "Drama",
+          "rank": 8
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV19M4y1P73g-p10",
+        "title": "嘉燃",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "第二届 · Mischief",
+          "eventDate": "2021-12-04",
+          "section": "Action",
+          "rank": 9
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV19M4y1P73g-p11",
+        "title": "Super Cub",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "group": "第二届 · Mischief",
+          "eventDate": "2021-12-04",
+          "section": "Romance",
+          "rank": 10
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      }
+    ]
+  }
+}

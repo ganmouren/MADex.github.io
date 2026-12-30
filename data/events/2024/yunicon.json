@@ -1,0 +1,25 @@
+{
+  "YuniCon AMV Contest 2024": {
+    "start": "2024-10-31",
+    "end": "2024-11-03",
+    "periodLabel": "漫展会期",
+    "slug": "yunicon",
+    "series": "YuniCon AMV Contest",
+    "intro": "YuniCon 在奥地利施韦夏特举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "YuniCon",
+    "description": "征稿截止日为 2024-10-13。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/05/30/yunicon-2024-amv-wettbewerb/",
+        "date": "2024-05-30"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "",
+    "scope": ""
+  }
+}

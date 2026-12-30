@@ -1,0 +1,263 @@
+{
+  "トップガンVS 2024": {
+    "start": "2024-12-01",
+    "end": "2024-12-21",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1-1",
+        "winner": "left",
+        "eventDate": "2024-12-01",
+        "left": [
+          {
+            "title": "トップガンVS OPパロ",
+            "author": "sola",
+            "workId": "sm44382868"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】あなたの世界を教えて【ゆびさきと恋々】",
+            "author": "ふぇるみ",
+            "workId": "sm44381835"
+          }
+        ]
+      },
+      {
+        "day": "Day 1-2",
+        "winner": "right",
+        "eventDate": "2024-12-01",
+        "left": [
+          {
+            "title": "【MAD】Let Me Entertain You【BLUE GIANT】",
+            "author": "ALINCO",
+            "workId": "sm44381877"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】青春の価値【響け！ユーフォーニアム】",
+            "author": "千代田",
+            "workId": "sm44381908"
+          }
+        ]
+      },
+      {
+        "day": "Day 2-1",
+        "winner": "left",
+        "eventDate": "2024-12-05",
+        "left": [
+          {
+            "title": "【MAD】nano",
+            "author": "ガ茶ピン",
+            "workId": "sm44395563"
+          }
+        ],
+        "right": [
+          {
+            "title": "ほんとだよ",
+            "author": "津名",
+            "workId": "sm44395596"
+          }
+        ]
+      },
+      {
+        "day": "Day 2-2",
+        "winner": "left",
+        "eventDate": "2024-12-05",
+        "left": [
+          {
+            "title": "ドラえもんのび太の祝福兵団",
+            "author": "もんじゅ",
+            "workId": "sm44395604"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】冒険彗星【ウマ娘】",
+            "author": "てけとー",
+            "workId": "sm44395626"
+          }
+        ]
+      },
+      {
+        "day": "Day 3-1",
+        "winner": "left",
+        "eventDate": "2024-12-09",
+        "left": [
+          {
+            "title": "【MAD】Re‐miniscence/start【CLANNAD】",
+            "author": "とある人",
+            "workId": "sm44407461"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】ひゅるりらぱっぱ（covered by togenashitogeari)",
+            "author": "e-style",
+            "workId": "sm44407488"
+          }
+        ]
+      },
+      {
+        "day": "Day 3-2",
+        "winner": "left",
+        "eventDate": "2024-12-09",
+        "left": [
+          {
+            "title": "【複合MAD】On Stage",
+            "author": "すふぉん",
+            "workId": "sm44407508"
+          }
+        ],
+        "right": [
+          {
+            "title": "Nowhere To Go But Up",
+            "author": "じょん",
+            "workId": "sm44407519"
+          }
+        ]
+      },
+      {
+        "day": "Day 4-1",
+        "winner": "left",
+        "eventDate": "2024-12-13",
+        "left": [
+          {
+            "title": "【MAD】 えくすぷろーじょん (このすば)",
+            "author": "にわとり",
+            "workId": "sm44420865"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】トップガンVS主催にどうしても言いたいことがある",
+            "author": "まさか！",
+            "workId": "sm44420879"
+          }
+        ]
+      },
+      {
+        "day": "Day 4-2",
+        "winner": "right",
+        "eventDate": "2024-12-13",
+        "left": [
+          {
+            "title": "それでも闘う者達へ",
+            "author": "ゆきのふ",
+            "workId": "sm44420885"
+          }
+        ],
+        "right": [
+          {
+            "title": "Re:[ﾠﾠﾠﾠﾠﾠﾠﾠﾠﾠﾠﾠﾠﾠﾠ]",
+            "author": "にっち",
+            "workId": "sm44420892"
+          }
+        ]
+      }
+    ],
+    "slug": "topgun-vs",
+    "series": "トップガンVS",
+    "intro": "日本的 MAD 对战活动。观众先提名希望看到的作者，入选作者发布新作，再由观众投票决定当场胜负。",
+    "subtitle": "Top Gun VS",
+    "organizer": "こばやしぃ！",
+    "description": "前四轮各有两场单挑，第五轮由三位作者同场接受观众投票。第六轮为匿名表演赛，展映后公布真理和てつ（XIAO）的署名，未评定胜负。",
+    "logo": "https://nicovideo.cdn.nimg.jp/thumbnails/43246744/43246744.30816121.L",
+    "announcements": [
+      {
+        "label": "参赛规则",
+        "url": "https://topgunvs.hatenablog.com/entry/2023/12/02/181321",
+        "date": "2023-12-02"
+      },
+      {
+        "label": "赛事宣传片",
+        "url": "https://www.nicovideo.jp/watch/sm43246744",
+        "date": "2024-01-07"
+      },
+      {
+        "label": "参赛作者介绍",
+        "url": "https://www.nicovideo.jp/watch/sm43412615",
+        "date": "2024-02-25"
+      },
+      {
+        "label": "发布日程与对阵",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/10/13/232626",
+        "date": "2024-10-13"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方赛果目录",
+        "url": "https://topgunvs.hatenablog.com/archive"
+      },
+      {
+        "label": "AMV JAPAN 作品列表",
+        "url": "https://amv-japan.org/contest/topgun-vs-videos"
+      },
+      {
+        "label": "Day 1-1 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/05/190203",
+        "date": "2024-12-05",
+        "daily": true
+      },
+      {
+        "label": "Day 1-2 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/05/190823",
+        "date": "2024-12-05",
+        "daily": true
+      },
+      {
+        "label": "Day 2-1 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/09/190129",
+        "date": "2024-12-09",
+        "daily": true
+      },
+      {
+        "label": "Day 2-2 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/09/190329",
+        "date": "2024-12-09",
+        "daily": true
+      },
+      {
+        "label": "Day 3-1 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/13/190148",
+        "date": "2024-12-13",
+        "daily": true
+      },
+      {
+        "label": "Day 3-2 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/13/190315",
+        "date": "2024-12-13",
+        "daily": true
+      },
+      {
+        "label": "Day 4-1 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/17/190720",
+        "date": "2024-12-17",
+        "daily": true
+      },
+      {
+        "label": "Day 4-2 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/17/190949",
+        "date": "2024-12-17",
+        "daily": true
+      },
+      {
+        "label": "Day 5 赛果",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/21/190200",
+        "date": "2024-12-21",
+        "daily": true
+      },
+      {
+        "label": "Day 6 表演赛",
+        "url": "https://topgunvs.hatenablog.com/entry/2024/12/22/170155",
+        "date": "2024-12-22",
+        "daily": true
+      }
+    ],
+    "region": "日本",
+    "format": "对战",
+    "scope": "前四天为八组单挑，第五天有三人同场投票。第六天为非竞赛展映。"
+  }
+}

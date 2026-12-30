@@ -1,0 +1,51 @@
+{
+  "SWUST K.ing 元宵祭 MAD 比赛 2022": {
+    "start": "2022-01-15",
+    "end": "2022-02-10",
+    "periodLabel": "征稿",
+    "slug": "swust-lantern",
+    "series": "SWUST K.ing 元宵祭 MAD 比赛",
+    "intro": "西南科技大学 K.ing 动漫社工作室在元宵节前后举办的 MAD 视频制作比赛。",
+    "subtitle": "月夜星河",
+    "organizer": "SWUST K.ing 动漫社工作室",
+    "description": "",
+    "logo": "https://i2.hdslb.com/bfs/archive/f0e6f2c65cfbeb8605e5d6470c311ae75a37aba8.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/614682894637143476",
+        "date": "2022-01-12"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/628090034481261566",
+        "date": "2022-02-17"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛合集",
+        "url": "https://www.bilibili.com/video/BV1mR4y1L7vn/",
+        "date": "2022-02-14"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1mR4y1L7vn-p3",
+        "title": "亲爱的，我饱含杀意",
+        "credits": [
+          "当当猫"
+        ],
+        "result": {
+          "awards": [
+            "二等奖"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "MIDSUMMER MAD FESTIVAL 2026": {
+    "start": "2026-09-05",
+    "end": "2026-09-06",
+    "periodLabel": "展映",
+    "slug": "mdsm",
+    "series": "MIDSUMMER MAD FESTIVAL",
+    "intro": "HAKONIWA CREATORSRING 举办的夏季影像展。作者可在不同平台投稿，主办方通过直播集中放映。",
+    "subtitle": "MIXING STORM ~混ざり合う嵐~",
+    "organizer": "HAKONIWA CREATORSRING",
+    "description": "本届以海为主题，28 位创作者参加了两晚的展映。作者可以选送往年的个人作品，合作稿只参加展映。ブラマン获最有价值剪辑师奖，トリッピー、Emmet、2ephYR、ベクター、ぼっくり分别获酷炫、趣味、流行、戏剧表现和情感表现奖。观众选择奖由 Nero_09 获得。",
+    "logo": "https://cdn-ak.f.st-hatena.com/images/fotolife/H/HAKONIWA_CREATORSRING/20260905/20260905021002.png",
+    "announcements": [
+      {
+        "label": "参赛公告、作者名单与获奖结果",
+        "url": "https://hakoniwa-creatorsring.hateblo.jp/entry/MDSM2026",
+        "date": "2026-05-03"
+      },
+      {
+        "label": "宣传片 STORM OF SUMMER",
+        "url": "https://www.youtube.com/watch?v=_YM5DIBn1kI",
+        "date": "2026-05-03"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1 展映",
+        "url": "https://www.youtube.com/live/5IgPLlKZ5_s",
+        "date": "2026-09-05",
+        "daily": true
+      },
+      {
+        "label": "Day 2 展映",
+        "url": "https://www.youtube.com/live/5DpNyO7Xfus",
+        "date": "2026-09-06",
+        "daily": true
+      },
+      {
+        "label": "YouTube 参展片单",
+        "url": "https://www.youtube.com/playlist?list=PLkj0UeRuzyPr0gmk4Nf6eLg66vtQ2DyJE"
+      },
+      {
+        "label": "Niconico 参展片单",
+        "url": "https://www.nicovideo.jp/mylist/79530715"
+      }
+    ],
+    "region": "日本",
+    "format": "展映与单项奖",
+    "scope": "主办方在 YouTube 和 Niconico 分别公布片单。同一作品的两个投稿版本合并展示。"
+  }
+}

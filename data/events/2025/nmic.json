@@ -1,0 +1,25 @@
+{
+  "NMIC 2025": {
+    "start": "2025-10-21",
+    "end": "",
+    "periodLabel": "合集发布",
+    "slug": "nmic",
+    "series": "NMIC",
+    "intro": "NM-MAD-STUDIO 举办的限时 MAD 比赛。",
+    "subtitle": "第三届",
+    "organizer": "NM-MAD-STUDIO",
+    "description": "NM-MAD-STUDIO 于 2025 年 10 月发布第三届作品合集。",
+    "logo": "https://i1.hdslb.com/bfs/archive/daf48c721710515df03379ae744379496753fb60.jpg",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "作品合集",
+        "url": "https://www.bilibili.com/video/BV1wBWdzMEeu/",
+        "date": "2025-10-21"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

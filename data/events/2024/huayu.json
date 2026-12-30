@@ -1,0 +1,299 @@
+{
+  "华语 MAD 文化祭 2024": {
+    "start": "2024-10-20",
+    "end": "2025-02-20",
+    "periodLabel": "征稿",
+    "slug": "huayu",
+    "series": "华语 MAD 文化祭",
+    "intro": "以华语歌曲为选曲主题的 MAD 比赛，简称华语祭。作品围绕中文歌词、音乐和影像展开，部分届次按传统系、静止系与风格系分别评选。",
+    "subtitle": "甲辰年华语祭",
+    "organizer": "NNZ_studio、登月计划Mad-Project、InFinite_Team、STL_CLUB",
+    "description": "2024 年 10 月开赛，2025 年 2 月 20 日截稿，4 月公布结果。名次与奖项以主办方公布的榜单为准。",
+    "logo": "https://i0.hdslb.com/bfs/article/a5916dea8be70573cfeba53793a0d67a222246922.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/989977935845785605"
+      },
+      {
+        "label": "联合主办与参赛规则",
+        "url": "https://madproducer.cn/archives/842",
+        "date": "2024-10-19"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://www.bilibili.com/opus/1053061955960438791",
+        "date": "2025-04-09"
+      },
+      {
+        "label": "奖项与入围名单",
+        "url": "https://madproducer.cn/archives/1722",
+        "date": "2025-04-09"
+      },
+      {
+        "label": "宣传片 1",
+        "url": "https://www.bilibili.com/video/BV1RVCDYEEtE/",
+        "date": "2024-10-19"
+      },
+      {
+        "label": "宣传片 2",
+        "url": "https://www.bilibili.com/video/BV18UDgYmEUq/",
+        "date": "2024-11-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1 · 君往思意",
+        "url": "https://www.bilibili.com/video/BV1wGZPYeE3J/",
+        "date": "2025-03-29"
+      },
+      {
+        "label": "Day 2 · 回记重忆，何时停，何忘留",
+        "url": "https://www.bilibili.com/video/BV13HZnYYE1R/",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "Day 3 · 故念时华语祭",
+        "url": "https://www.bilibili.com/video/BV1fKfPYaExq/",
+        "date": "2025-04-02"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "主题赛",
+    "scope": "主办方名次、单项奖及可核实的独立投稿。",
+    "pending": [
+      {
+        "slot": "list-huayu-24-1",
+        "title": "余烬",
+        "credits": [
+          "伟伟大的落雨石殿下率领华语天籁唱将团发起冲锋"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 1,
+          "awards": [
+            "状元"
+          ],
+          "day": "Day 1",
+          "eventDate": "2025-03-29",
+          "listOrder": "9"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-3",
+        "title": "心动trap",
+        "credits": [
+          "17169kHz_"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3,
+          "awards": [
+            "探花"
+          ],
+          "day": "Day 3",
+          "eventDate": "2025-04-02",
+          "listOrder": "22"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-5",
+        "title": "业果",
+        "credits": [
+          "厚多支士"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "会元"
+          ],
+          "nominations": [
+            "提名奖"
+          ],
+          "day": "Day 3",
+          "eventDate": "2025-04-02",
+          "listOrder": "28"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-7",
+        "title": "破碎的蔷薇",
+        "credits": [
+          "天弱",
+          "然"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "解首",
+            "最佳新星奖"
+          ],
+          "day": "Day 3",
+          "eventDate": "2025-04-02",
+          "listOrder": "21"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-9",
+        "title": "撞撞撞小鹿乱撞",
+        "credits": [
+          "jiejie"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "贡士"
+          ],
+          "day": "Day 3",
+          "eventDate": "2025-04-02",
+          "listOrder": "32"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-11",
+        "title": "AAA心跳三月七",
+        "credits": [
+          "17169kHz"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 3",
+          "eventDate": "2025-04-02",
+          "listOrder": "23"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-12",
+        "title": "月下梦",
+        "credits": [
+          "茶舞优人"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 1",
+          "eventDate": "2025-03-29",
+          "listOrder": "2"
+        },
+        "note": "赛果图中文字较小，署名或题名待独立投稿复核。"
+      },
+      {
+        "slot": "list-huayu-24-14",
+        "title": "刀剑粤核",
+        "credits": [
+          "鲸の落か"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 1",
+          "eventDate": "2025-03-29",
+          "listOrder": "8"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-17",
+        "title": "问号",
+        "credits": [
+          "赛博香煎包"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 2",
+          "eventDate": "2025-03-31",
+          "listOrder": "19"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-19",
+        "title": "对望",
+        "credits": [
+          "风花"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 1",
+          "eventDate": "2025-03-29",
+          "listOrder": "1"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-21",
+        "title": "哈基半，你这家伙",
+        "credits": [
+          "小敖想去南极_"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 3",
+          "eventDate": "2025-04-02",
+          "listOrder": "24"
+        },
+        "note": "赛果图中文字较小，署名或题名待独立投稿复核。"
+      },
+      {
+        "slot": "list-huayu-24-25",
+        "title": "如果...",
+        "credits": [
+          "海希安的猫"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 3",
+          "eventDate": "2025-04-02",
+          "listOrder": "27"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-26",
+        "title": "整个冬天都是你",
+        "credits": [
+          "AE难民"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 2",
+          "eventDate": "2025-03-31",
+          "listOrder": "16"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-28",
+        "title": "Simple Love",
+        "credits": [
+          "Director"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 2",
+          "eventDate": "2025-03-31",
+          "listOrder": "20"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-huayu-24-32",
+        "title": "【look back】再回首，恍然如梦",
+        "credits": [
+          "绒绒睡不醒Zzz"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 1",
+          "eventDate": "2025-03-29",
+          "listOrder": "5"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

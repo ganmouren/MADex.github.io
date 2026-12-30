@@ -1,0 +1,207 @@
+{
+  "唐 IC 2024": {
+    "start": "2024-08-17",
+    "end": "2024-08-22",
+    "periodLabel": "比赛",
+    "slug": "tang-ic",
+    "series": "唐 IC",
+    "intro": "Tang MAD Club 组织的限时 MAD 创作比赛。",
+    "subtitle": "第一届",
+    "organizer": "Tang MAD Club",
+    "description": "首届由 Tang MAD Club 主办，选手在限定时间内完成作品。公开成绩列出 15 个名次，包含个人作品和多人合作。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/08/1723298535-c0a45e8fc736439f80101a4306cb965b3494369344620644.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/964041749323317254"
+      },
+      {
+        "label": "麦德工坊转载",
+        "url": "https://madproducer.cn/archives/647",
+        "date": "2024-08-10"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://madproducer.cn/archives/701",
+        "date": "2024-09-02"
+      },
+      {
+        "label": "主办方结果公告",
+        "url": "https://www.bilibili.com/read/cv38061941/",
+        "date": "2024-09-02"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "已录主办方列出的十五个名次，缺少作品投稿地址。",
+    "pending": [
+      {
+        "slot": "list-tang-ic-24-1",
+        "title": "猝死日烧",
+        "credits": [
+          "烟妹"
+        ],
+        "result": {
+          "rank": 1
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-2",
+        "title": "苍穹",
+        "credits": [
+          "天地正气浩存"
+        ],
+        "result": {
+          "rank": 2
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-3",
+        "title": "青春舞曲转转转",
+        "credits": [
+          "舞曲二人组"
+        ],
+        "result": {
+          "rank": 3
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-4",
+        "title": "“对不起众神，平局了”",
+        "credits": [
+          "逸凡贼弟是我活爹"
+        ],
+        "result": {
+          "rank": 4
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-5",
+        "title": "虚无色彩",
+        "credits": [
+          "Shaowet"
+        ],
+        "result": {
+          "rank": 5
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-6",
+        "title": "奶龙3 内战",
+        "credits": [
+          "正确车队（奶龙真爱粉版）"
+        ],
+        "result": {
+          "rank": 6
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-7",
+        "title": "救赎",
+        "credits": [
+          "Shadowet（7）"
+        ],
+        "result": {
+          "rank": 7
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-8",
+        "title": "VarolantGO",
+        "credits": [
+          "御飯Rhythm",
+          "YOSAKI"
+        ],
+        "result": {
+          "rank": 8
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-9",
+        "title": "战斗！爽！",
+        "credits": [
+          "风对我的微笑"
+        ],
+        "result": {
+          "rank": 9
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-10",
+        "title": "新人第一次MEP",
+        "credits": [
+          "飞砖新手村"
+        ],
+        "result": {
+          "rank": 10
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-11",
+        "title": "重生之我是无畏契约高手",
+        "credits": [
+          "会哦呵q"
+        ],
+        "result": {
+          "rank": 11
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-12",
+        "title": "Hellsing",
+        "credits": [
+          "余弦定理COSINE"
+        ],
+        "result": {
+          "rank": 12
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-13",
+        "title": "萌芽",
+        "credits": [
+          "失真distortion"
+        ],
+        "result": {
+          "rank": 13
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-14",
+        "title": "里番mep",
+        "credits": [
+          "tes"
+        ],
+        "result": {
+          "rank": 14
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-tang-ic-24-15",
+        "title": "那天，你其实没遇到那个女孩",
+        "credits": [
+          "黯溜便当"
+        ],
+        "result": {
+          "rank": 15
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

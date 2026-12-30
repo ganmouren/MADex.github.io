@@ -1,0 +1,33 @@
+{
+  "Anime Festival Kassel AMV Contest 2025": {
+    "start": "2025-12-05",
+    "end": "2025-12-07",
+    "periodLabel": "漫展会期",
+    "slug": "anime-festival-kassel",
+    "series": "Anime Festival Kassel AMV Contest",
+    "intro": "Anime Festival Kassel 在德国卡塞尔举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "Anime Festival Kassel",
+    "description": "本届分为独家组与自由组，投稿截止于 11 月 28 日，获奖名单在周日的闭幕式上公布。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2025/11/20/anime-festival-kassel-2025-amv-wettbewerb/",
+        "date": "2025-11-20"
+      },
+      {
+        "label": "主办方竞赛说明",
+        "url": "https://www.animefestival.de/programm/140/AMV-Wettbewerb-2025-prasentiert-von-AnimeRadiode"
+      },
+      {
+        "label": "当届节目册发布",
+        "url": "https://www.animefestival.de/news/80/Das-Conheft-ist-da-Anime-Festival-Kassel-2025"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "作品评选",
+    "scope": ""
+  }
+}

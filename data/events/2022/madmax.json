@@ -1,0 +1,377 @@
+{
+  "MADMAX 2022": {
+    "start": "2022-12-20",
+    "end": "2022-12-29",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "status": "双方均未提出",
+        "eventDate": "2022-12-20",
+        "left": [
+          {
+            "title": "",
+            "author": "あああ"
+          }
+        ],
+        "right": [
+          {
+            "title": "",
+            "author": "新月"
+          }
+        ]
+      },
+      {
+        "day": "Day 2-1",
+        "winner": "left",
+        "status": "むん 未提出，ND-NHK 不战而胜",
+        "eventDate": "2022-12-21",
+        "left": [
+          {
+            "title": "A Song for",
+            "author": "ND-NHK",
+            "workId": "sm41532989"
+          }
+        ],
+        "right": [
+          {
+            "title": "",
+            "author": "むん"
+          }
+        ]
+      },
+      {
+        "day": "Day 2-2",
+        "winner": "left",
+        "status": "もんもん 未提出，スンセア 不战而胜",
+        "eventDate": "2022-12-21",
+        "left": [
+          {
+            "title": "カタワレの追憶",
+            "author": "スンセア",
+            "workId": "sm41536374"
+          }
+        ],
+        "right": [
+          {
+            "title": "",
+            "author": "もんもん"
+          }
+        ]
+      },
+      {
+        "day": "Day 3-1",
+        "winner": "right",
+        "status": "Chiba Awako 未提出，あえる 不战而胜",
+        "eventDate": "2022-12-22",
+        "left": [
+          {
+            "title": "",
+            "author": "Chiba Awako"
+          }
+        ],
+        "right": [
+          {
+            "title": "ずっと隣で。",
+            "author": "あえる",
+            "workId": "sm41536442"
+          }
+        ]
+      },
+      {
+        "day": "Day 3-2",
+        "winner": "left",
+        "eventDate": "2022-12-22",
+        "left": [
+          {
+            "title": "君がわたしにくれた七日間。",
+            "author": "SuireNn",
+            "workId": "sm41541221",
+            "votes": 73
+          }
+        ],
+        "right": [
+          {
+            "title": "Still_in_ur_heart_mmxedition",
+            "author": "シープ",
+            "workId": "sm41537136",
+            "votes": 23
+          }
+        ]
+      },
+      {
+        "day": "Day 4-1",
+        "winner": "right",
+        "eventDate": "2022-12-23",
+        "left": [
+          {
+            "title": "オチないあいつ",
+            "author": "CANO",
+            "votes": 26,
+            "workId": "sm41521301"
+          }
+        ],
+        "right": [
+          {
+            "title": "どこまでも続く青",
+            "author": "明",
+            "workId": "sm41536857",
+            "votes": 102
+          }
+        ]
+      },
+      {
+        "day": "Day 4-2",
+        "winner": "left",
+        "eventDate": "2022-12-23",
+        "left": [
+          {
+            "title": "魂の叫びの物語",
+            "author": "Kumiko",
+            "workId": "sm41545633",
+            "votes": 105
+          }
+        ],
+        "right": [
+          {
+            "title": "仮説",
+            "author": "ぼっくり",
+            "workId": "sm41545990",
+            "votes": 12
+          }
+        ]
+      },
+      {
+        "day": "Day 5-1",
+        "winner": "right",
+        "status": "Kobai 未提出，高橋Datto 不战而胜",
+        "eventDate": "2022-12-24",
+        "left": [
+          {
+            "title": "",
+            "author": "Kobai"
+          }
+        ],
+        "right": [
+          {
+            "title": "「永遠の愛」",
+            "author": "高橋Datto",
+            "workId": "sm41540398"
+          }
+        ]
+      },
+      {
+        "day": "Day 5-2",
+        "winner": "left",
+        "eventDate": "2022-12-24",
+        "left": [
+          {
+            "title": "光の本質",
+            "author": "sAlmOn",
+            "workId": "sm41550569",
+            "votes": 45
+          }
+        ],
+        "right": [
+          {
+            "title": "ぼっち･マルガリータ！",
+            "author": "HIROKI",
+            "workId": "sm41548687",
+            "votes": 27
+          }
+        ]
+      },
+      {
+        "day": "Day 6-1",
+        "winner": "left",
+        "eventDate": "2022-12-25",
+        "left": [
+          {
+            "title": "範馬",
+            "author": "97Keys",
+            "workId": "sm41546534",
+            "votes": 80
+          }
+        ],
+        "right": [
+          {
+            "title": "私だけの世界",
+            "author": "オムカ",
+            "workId": "sm41546484",
+            "votes": 22
+          }
+        ]
+      },
+      {
+        "day": "Day 6-2",
+        "winner": "right",
+        "status": "みみ 未提出，Wandered 不战而胜",
+        "eventDate": "2022-12-25",
+        "left": [
+          {
+            "title": "",
+            "author": "みみ"
+          }
+        ],
+        "right": [
+          {
+            "title": "あなたのために書かれた物語",
+            "author": "Wandered",
+            "workId": "sm41551398"
+          }
+        ]
+      },
+      {
+        "day": "Day 7-1",
+        "winner": "right",
+        "eventDate": "2022-12-26",
+        "left": [
+          {
+            "title": "嘘と本当と幸せ",
+            "author": "Mackerel？",
+            "workId": "sm41554662",
+            "votes": 22
+          }
+        ],
+        "right": [
+          {
+            "title": "rabiNico",
+            "author": "MajorMilk",
+            "workId": "sm41551903",
+            "votes": 46
+          }
+        ]
+      },
+      {
+        "day": "Day 7-2",
+        "winner": "right",
+        "status": "Qta 未提出，アニトク 不战而胜",
+        "eventDate": "2022-12-26",
+        "left": [
+          {
+            "title": "",
+            "author": "Qta"
+          }
+        ],
+        "right": [
+          {
+            "title": "汝の隣人を愛せよ",
+            "author": "アニトク",
+            "workId": "sm41554885"
+          }
+        ]
+      },
+      {
+        "day": "Day 8-1",
+        "winner": "left",
+        "status": "Jutsuna 未提出，みっきー 不战而胜",
+        "eventDate": "2022-12-27",
+        "left": [
+          {
+            "title": "2つの原点",
+            "author": "みっきー",
+            "workId": "sm41554842"
+          }
+        ],
+        "right": [
+          {
+            "title": "",
+            "author": "Jutsuna"
+          }
+        ]
+      },
+      {
+        "day": "Day 8-2",
+        "winner": "right",
+        "status": "koi鯉 未提出，Totori 不战而胜",
+        "eventDate": "2022-12-27",
+        "left": [
+          {
+            "title": "",
+            "author": "koi鯉"
+          }
+        ],
+        "right": [
+          {
+            "title": "青藍",
+            "author": "Totori",
+            "workId": "sm41566472"
+          }
+        ]
+      },
+      {
+        "day": "Day 9-1",
+        "winner": "left",
+        "eventDate": "2022-12-28",
+        "left": [
+          {
+            "title": "ベルフェゴールの探求",
+            "author": "くろべ",
+            "workId": "sm41562288",
+            "votes": 46
+          }
+        ],
+        "right": [
+          {
+            "title": "最後の一欠片",
+            "author": "ブラマン",
+            "workId": "sm41565992",
+            "votes": 43
+          }
+        ]
+      },
+      {
+        "day": "Day 10",
+        "winner": "left",
+        "eventDate": "2022-12-29",
+        "left": [
+          {
+            "title": "「I」",
+            "author": "ゆっぴ",
+            "workId": "sm41566164",
+            "votes": 117
+          }
+        ],
+        "right": [
+          {
+            "title": "午前０時の＊透明少女",
+            "author": "大麦",
+            "workId": "sm41566192",
+            "votes": 40
+          }
+        ]
+      }
+    ],
+    "slug": "madmax",
+    "series": "MADMAX",
+    "intro": "日本的静止画 MAD 对战赛。每组作品同时公开，由观众投票决定胜负。赛程按日编排，作者的连胜记录还关系到赛事称号。",
+    "subtitle": "静止画 MAD 对战",
+    "organizer": "ぐんま",
+    "description": "本届安排了 17 场对战，首场双方均未交稿。官网列出的不战而胜场次未计票。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://twipla.jp/events/521197"
+      },
+      {
+        "label": "主办方历年对战及票数",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/mad_max_date.htm"
+      },
+      {
+        "label": "赛程资料",
+        "url": "https://babanba-n.mydns.jp/blog/2022/12/18/2020%E5%B9%B4%E5%B9%B4%E6%9C%ABmad%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%BE%E3%81%A8%E3%82%81",
+        "date": "2022-12-18"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方投稿",
+        "url": "https://www.nicovideo.jp/user/18317506/video"
+      }
+    ],
+    "region": "日本",
+    "format": "一对一对战",
+    "scope": ""
+  }
+}

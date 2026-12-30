@@ -1,0 +1,51 @@
+{
+  "Anime Boston AMV Contest 2020": {
+    "start": "2022-05-27",
+    "end": "2022-05-29",
+    "periodLabel": "现场展映及颁奖",
+    "slug": "anime-boston",
+    "series": "Anime Boston AMV Contest",
+    "intro": "Anime Boston 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Boston",
+    "description": "2020 年展会因疫情取消。本届 35 部决赛作品于 2022 年 5 月 27 日在 Anime Boston 补映，观众现场投票，5 月 29 日展映获奖作品。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2020 年决赛名单与获奖作品",
+        "url": "https://ab.amvawards.org/#h.u3zrwxwwwapn"
+      },
+      {
+        "label": "2022 年现场日程",
+        "url": "https://www.animeboston.com/schedule/category/9/2022"
+      },
+      {
+        "label": "2020 年展会取消公告",
+        "url": "https://www.animeboston.com/news/article/817"
+      }
+    ],
+    "collections": [
+      {
+        "label": "观众整理的展映列表",
+        "url": "https://www.youtube.com/playlist?list=PLS7M9gYBMDtBCd37vas85xF6nnJDQgzjH"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "ab20-u1",
+        "title": "Reverie Road",
+        "credits": [
+          "SuperEltanin"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Upbeat"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

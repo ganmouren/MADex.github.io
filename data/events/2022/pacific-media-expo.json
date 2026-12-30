@@ -1,0 +1,169 @@
+{
+  "Pacific Media Expo AMV Contest 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "pacific-media-expo",
+    "series": "Pacific Media Expo AMV Contest",
+    "intro": "美国 Pacific Media Expo 举办的 AMV 比赛，公布分类入围名单、组别冠军和全场奖。",
+    "subtitle": "",
+    "organizer": "Pacific Media Expo",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届赛果",
+        "url": "https://pmx.amvawards.org/#h.q0z5cb6m5hzt"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-pacific-media-expo-2022-04e4e5bb79f1",
+        "title": "Shadows House",
+        "credits": [
+          "Lelani"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-979060e7d9e4",
+        "title": "Viva La Yu-Gi-Oh",
+        "credits": [
+          "D. Nubs"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-c8c876435e7e",
+        "title": "Pandora's Box",
+        "credits": [
+          "NBXD"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-335e8087a704",
+        "title": "Pretty Cure Friends",
+        "credits": [
+          "MoonieAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Romance/Sentimental",
+          "section": "Romance/Sentimental"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-a98dd0553658",
+        "title": "Kenshin - What if",
+        "credits": [
+          "RaikiriShadow"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Romance/Sentimental",
+          "section": "Romance/Sentimental"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-a75067e33ec1",
+        "title": "High Hopes For A Season",
+        "credits": [
+          "SonsofKorhal9"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-d60a8e11f364",
+        "title": "Pack a Punch",
+        "credits": [
+          "Nashironeko"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-9603a0432059",
+        "title": "Warriors",
+        "credits": [
+          "John Lee"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-9c51fb4ca4be",
+        "title": "Can't Stop JT",
+        "credits": [
+          "SonsofKorhal9"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Upbeat/Fun",
+          "section": "Upbeat/Fun"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-e332f18a9a71",
+        "title": "Evangelion 0.3+0.1 - Three Upon a Time",
+        "credits": [
+          "l33tmeatwad and snapxynith"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Comedy",
+          "section": "Comedy"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-pacific-media-expo-2022-0d9dc5b1bc2d",
+        "title": "IDGAP",
+        "credits": [
+          "MadMegatax"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Comedy",
+          "section": "Comedy"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "Connichi AMV Contest 2024": {
+    "start": "2024-09-06",
+    "end": "2024-09-08",
+    "periodLabel": "漫展会期",
+    "slug": "connichi",
+    "series": "Connichi AMV Contest",
+    "intro": "德国 Connichi 的 AMV 正赛结合评委、观众与参赛作者的评分，AMV Expo 另列榜单。",
+    "subtitle": "",
+    "organizer": "Connichi",
+    "description": "征稿截止日为 2024-08-11。",
+    "logo": "https://www.connichi.de/wp-content/uploads/2024/08/conbuch-connichi-programm-2024-1024x1024.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/05/02/connichi-2024-amv-wettbewerb/",
+        "date": "2024-05-02"
+      },
+      {
+        "label": "正赛及 Expo 排名与得分",
+        "url": "https://animemusikvideos.de/inhalt/events/connichi-amv-contest/connichi-amv-wettbewerb-2024/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://animemusikvideos.de/2024/09/09/connichi-2024-amv-wettbewerb-ergebnisse/",
+        "date": "2024-09-09"
+      }
+    ],
+    "collections": [
+      {
+        "label": "公开作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLYtK8bkENr1SEp4VCQcq-t-XOsSBkV82J"
+      }
+    ],
+    "region": "德国",
+    "format": "",
+    "scope": ""
+  }
+}

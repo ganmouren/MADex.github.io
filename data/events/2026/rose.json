@@ -1,0 +1,87 @@
+{
+  "蔷薇宴 2026": {
+    "start": "2026-04-30",
+    "end": "2026-07-15",
+    "periodLabel": "征稿",
+    "slug": "rose",
+    "series": "蔷薇宴",
+    "intro": "HOVER MAD TEAM 举办的综合 MAD 比赛。红蔷薇和白蔷薇分别接收不同类型的作品，入围展映按主题分辑。各届的分区与奖项以当年规则为准。",
+    "subtitle": "",
+    "organizer": "HOVER MAD TEAM",
+    "description": "第四届蔷薇宴分红、白两个赛区。红蔷薇主要接收动画类作品，白蔷薇面向静止画和风格类作品。两区分别评选金、银、铜奖，另设叙事、创意和最佳合作等单项奖。入围作品按鹿鸣、惊鸿等七个主题分辑公开。主办方公布了 40 部红蔷薇、15 部白蔷薇入围作品，未公开具体名次。团体奖前三名依次为 GCL MAD CLUB、AllLiver Studio、STL CLUB。",
+    "logo": "https://madproducer.com/wp-content/uploads/2026/04/1777469712-78f5f23f174c38ca91254299f48caf643493132519868650.png@1192w.avif",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://madproducer.cn/archives/2348",
+        "date": "2026-04-29"
+      },
+      {
+        "label": "截稿与稿件数公告",
+        "url": "https://www.bilibili.com/opus/1225325144213291064",
+        "date": "2026-07-16"
+      },
+      {
+        "label": "观众竞猜公告",
+        "url": "https://www.bilibili.com/opus/1235248365494599721",
+        "date": "2026-08-11"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/1242980367483273222",
+        "date": "2026-09-01"
+      }
+    ],
+    "collections": [
+      {
+        "label": "鹿鸣",
+        "url": "https://www.bilibili.com/video/BV1LNuB6oEmy/",
+        "date": "2026-08-11",
+        "daily": true
+      },
+      {
+        "label": "惊鸿",
+        "url": "https://www.bilibili.com/video/BV1qcuB6bEDC/",
+        "date": "2026-08-12",
+        "daily": true
+      },
+      {
+        "label": "蝉语",
+        "url": "https://www.bilibili.com/video/BV1Ryui6nE5n/",
+        "date": "2026-08-13",
+        "daily": true
+      },
+      {
+        "label": "鹤影",
+        "url": "https://www.bilibili.com/video/BV16BuB6PEtQ/",
+        "date": "2026-08-14",
+        "daily": true
+      },
+      {
+        "label": "雁书",
+        "url": "https://www.bilibili.com/video/BV1C6gj6jESA/",
+        "date": "2026-08-15",
+        "daily": true
+      },
+      {
+        "label": "蝶梦",
+        "url": "https://www.bilibili.com/video/BV1wkbC6vEpz/",
+        "date": "2026-08-16",
+        "daily": true
+      },
+      {
+        "label": "燕归",
+        "url": "https://www.bilibili.com/video/BV19Eba6HErQ/",
+        "date": "2026-08-17",
+        "daily": true
+      },
+      {
+        "label": "当届投稿",
+        "url": "https://space.bilibili.com/3493132519868650/favlist?fid=3913095150&ftype=create"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分区评选",
+    "scope": ""
+  }
+}

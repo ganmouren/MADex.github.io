@@ -1,0 +1,48 @@
+{
+  "MCG 大赛 2023": {
+    "start": "2022-09-15",
+    "end": "2023-02-01",
+    "periodLabel": "赛期",
+    "slug": "mcg",
+    "series": "MCG 大赛",
+    "intro": "MAD 创作比赛，以分日合集展映作品。",
+    "subtitle": "",
+    "organizer": "",
+    "description": "麦萌赛事年表标明本届从 2022 年 9 月 15 日持续至 2023 年 2 月 1 日。QG-MAD-CLUB 主页列有第三日展映《在芒草丛中，迈步向前。》。",
+    "logo": "https://i1.hdslb.com/bfs/archive/de94096ff16646dea734909c264e0a8a06d1de39.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/read/cv18427162/"
+      },
+      {
+        "label": "麦萌赛事年表",
+        "url": "https://www.bilibili.com/opus/754182981642354696"
+      },
+      {
+        "label": "宣传片",
+        "url": "https://www.bilibili.com/video/BV12e4y1M79r/",
+        "date": "2022-12-02"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第三日展映所在主页",
+        "url": "https://space.bilibili.com/3493086890035344"
+      },
+      {
+        "label": "MCG 之夜",
+        "url": "https://www.bilibili.com/video/BV1sM4y1S792/",
+        "date": "2023-02-14"
+      },
+      {
+        "label": "第四日上 · NUMP 参赛作品补档",
+        "url": "https://www.bilibili.com/video/BV15N411Y7UT/",
+        "date": "2023-07-29"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分日展映",
+    "scope": ""
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "RHC IC 2022": {
+    "start": "2022-01-02",
+    "end": "2022-01-06",
+    "periodLabel": "比赛",
+    "slug": "rhc-ic",
+    "series": "RHC IC",
+    "intro": "Raising Hope Club 举办的限时剪辑比赛。",
+    "subtitle": "第一届 · 涅槃 Nirvana",
+    "organizer": "Raising Hope Club",
+    "description": "",
+    "logo": "https://i0.hdslb.com/bfs/archive/e2e0810be0d74df923f1d96503a8e65b34b02b12.png",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/607014157511278741"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV1Sa411m7T3/",
+        "date": "2022-01-25"
+      },
+      {
+        "label": "SFS 组员参赛合集",
+        "url": "https://www.bilibili.com/video/BV1LL411F7AZ/",
+        "date": "2022-01-23"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

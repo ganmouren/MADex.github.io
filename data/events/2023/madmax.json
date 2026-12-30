@@ -1,0 +1,267 @@
+{
+  "MADMAX 2023": {
+    "start": "2023-12-23",
+    "end": "2023-12-29",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "winner": "left",
+        "eventDate": "2023-12-23",
+        "left": [
+          {
+            "title": "one of a kind",
+            "author": "Ritz",
+            "workId": "sm43181646",
+            "votes": 65
+          }
+        ],
+        "right": [
+          {
+            "title": "Sleep tight, sweetheart",
+            "author": "みかんばこ",
+            "workId": "sm43180850",
+            "votes": 53
+          }
+        ]
+      },
+      {
+        "day": "Day 2-1",
+        "winner": "right",
+        "status": "Mackerel？ 未提出，Chack'n 不战而胜",
+        "eventDate": "2023-12-24",
+        "left": [
+          {
+            "title": "",
+            "author": "Mackerel？"
+          }
+        ],
+        "right": [
+          {
+            "title": "僕たちが恋をした季節",
+            "author": "Chack'n",
+            "workId": "sm43164112"
+          }
+        ]
+      },
+      {
+        "day": "Day 2-2",
+        "winner": "left",
+        "eventDate": "2023-12-24",
+        "left": [
+          {
+            "title": "辿ろう、２人の記憶を",
+            "author": "Moku",
+            "workId": "sm43180899",
+            "votes": 61
+          }
+        ],
+        "right": [
+          {
+            "title": "星が生まれる瞬間に",
+            "author": "久远寺铭心",
+            "workId": "sm43180939",
+            "votes": 33
+          }
+        ]
+      },
+      {
+        "day": "Day 3-1",
+        "winner": "right",
+        "status": "シュート 未提出，檸檬来夢 不战而胜",
+        "eventDate": "2023-12-25",
+        "left": [
+          {
+            "title": "",
+            "author": "シュート"
+          }
+        ],
+        "right": [
+          {
+            "title": "宇宙海賊王女 -黄金の幽霊船-",
+            "author": "檸檬来夢",
+            "workId": "sm43181623"
+          }
+        ]
+      },
+      {
+        "day": "Day 3-2",
+        "winner": "right",
+        "eventDate": "2023-12-25",
+        "left": [
+          {
+            "title": "FREEDOM",
+            "author": "葉脈",
+            "workId": "sm43191386",
+            "votes": 7
+          }
+        ],
+        "right": [
+          {
+            "title": "ЇИḟƩɌηϴ_",
+            "author": "高橋Datto",
+            "workId": "sm43181721",
+            "votes": 84
+          }
+        ]
+      },
+      {
+        "day": "Day 4-1",
+        "winner": "left",
+        "eventDate": "2023-12-26",
+        "left": [
+          {
+            "title": "残光",
+            "author": "かざみ",
+            "workId": "sm43191499",
+            "votes": 57
+          }
+        ],
+        "right": [
+          {
+            "title": "dirty girls",
+            "author": "sAlmOn",
+            "workId": "sm43192075",
+            "votes": 32
+          }
+        ]
+      },
+      {
+        "day": "Day 4-2",
+        "winner": "left",
+        "eventDate": "2023-12-26",
+        "left": [
+          {
+            "title": "群青の火輪",
+            "author": "choco",
+            "workId": "sm43182012",
+            "votes": 40
+          }
+        ],
+        "right": [
+          {
+            "title": "約束と初めての××",
+            "author": "かるあ",
+            "workId": "sm43191670",
+            "votes": 27
+          }
+        ]
+      },
+      {
+        "day": "Day 5-1",
+        "winner": "right",
+        "eventDate": "2023-12-27",
+        "left": [
+          {
+            "title": "迷星叫",
+            "author": "奈无NW",
+            "workId": "sm43181981",
+            "votes": 23
+          }
+        ],
+        "right": [
+          {
+            "title": "西宮硝子 / ヰド",
+            "author": "てつ(XIAO)",
+            "workId": "sm43191589",
+            "votes": 81
+          }
+        ]
+      },
+      {
+        "day": "Day 5-2",
+        "winner": "right",
+        "eventDate": "2023-12-27",
+        "left": [
+          {
+            "title": "最後のさよならを告げるよ。",
+            "author": "SuireNn",
+            "workId": "sm43195917",
+            "votes": 26
+          }
+        ],
+        "right": [
+          {
+            "title": "legend",
+            "author": "YakiYaki",
+            "workId": "sm43195742",
+            "votes": 84
+          }
+        ]
+      },
+      {
+        "day": "Day 6",
+        "winner": "left",
+        "eventDate": "2023-12-28",
+        "left": [
+          {
+            "title": "成層圏と追憶",
+            "author": "くろべ",
+            "workId": "sm43198990",
+            "votes": 69
+          }
+        ],
+        "right": [
+          {
+            "title": "虫出しの雷とほんとうのさいわい",
+            "author": "大麦",
+            "workId": "sm43196211",
+            "votes": 41
+          }
+        ]
+      },
+      {
+        "day": "Day 7",
+        "winner": "left",
+        "eventDate": "2023-12-29",
+        "left": [
+          {
+            "title": "幸福な終わりの物語",
+            "author": "Kumiko",
+            "workId": "sm43201513",
+            "votes": 199
+          }
+        ],
+        "right": [
+          {
+            "title": "世界限界の向日葵と永劫回帰の櫻",
+            "author": "Pluvia",
+            "workId": "sm43203731",
+            "votes": 158
+          }
+        ]
+      }
+    ],
+    "slug": "madmax",
+    "series": "MADMAX",
+    "intro": "日本的静止画 MAD 对战赛。每组作品同时公开，由观众投票决定胜负。赛程按日编排，作者的连胜记录还关系到赛事称号。",
+    "subtitle": "静止画 MAD 对战",
+    "organizer": "ぐんま",
+    "description": "12 月 23 日至 29 日共设 11 组对战。首日和最后两天每天一组，中间四天每天两组。第 2 天第一场 Mackerel？ 未提出，Chack'n 不战而胜。第 3 天第一场シュート未提出，檸檬来夢不战而胜。",
+    "logo": "https://twipla.jp/imgs/2307/780760744386162.png",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://twipla.jp/events/569518"
+      },
+      {
+        "label": "赛程资料",
+        "url": "https://babanba-n.mydns.jp/blog/2023/12/23/%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8Amad-max-2023-%E9%96%8B%E5%A7%8B",
+        "date": "2023-12-23"
+      },
+      {
+        "label": "主办方历年对战及票数",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/mad_max_date.htm"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方投稿",
+        "url": "https://www.nicovideo.jp/user/18317506/video"
+      }
+    ],
+    "region": "日本",
+    "format": "一对一对战",
+    "scope": "11 组对战共展映 20 部，另有两位作者未提出。未提出和不战而胜均不记为零票。"
+  }
+}

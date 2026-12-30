@@ -1,0 +1,44 @@
+{
+  "AKROSS Con 2024": {
+    "start": "2024-09-15",
+    "end": "2024-12-10",
+    "periodLabel": "报名至交稿",
+    "slug": "akross-con",
+    "series": "AKROSS Con",
+    "intro": "俄罗斯 AKROSS 主办的国际 AMV 比赛。参赛者评选最佳影片与各单项奖，观众选择奖单独投票。",
+    "subtitle": "第 23 届",
+    "organizer": "AKROSS",
+    "description": "",
+    "logo": "https://www.akross.ru/pics/contests/2024/ac2024.jpg",
+    "announcements": [
+      {
+        "label": "规则与赛程",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=560;l=e"
+      },
+      {
+        "label": "获奖名单",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=568;l=e",
+        "date": "2024-12-20"
+      },
+      {
+        "label": "作者投票结果",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=567;l=e",
+        "date": "2024-12-20"
+      },
+      {
+        "label": "观众投票结果",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=565;l=e",
+        "date": "2024-12-20"
+      }
+    ],
+    "collections": [
+      {
+        "label": "全部参赛作品",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=562;l=e"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

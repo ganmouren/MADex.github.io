@@ -1,0 +1,29 @@
+{
+  "Animethon AMV Contest 2024": {
+    "start": "2024-08-09",
+    "end": "2024-08-11",
+    "periodLabel": "漫展会期",
+    "slug": "animethon",
+    "series": "Animethon AMV Contest",
+    "intro": "Animethon 在埃德蒙顿举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Animethon",
+    "description": "征稿截止日为 2024-06-21。",
+    "logo": "https://asapa.ca/animethon/2024/images/logo_animethon_2024_teal_magenta.png",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/04/25/animethon-2024-amv-wettbewerb/",
+        "date": "2024-04-25"
+      },
+      {
+        "label": "主办方征稿章程",
+        "url": "https://asapa.ca/animethon/2024/amv-contest"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

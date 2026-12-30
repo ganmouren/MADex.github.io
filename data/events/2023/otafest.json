@@ -1,0 +1,24 @@
+{
+  "Otafest AMV Contest 2023": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "otafest",
+    "series": "Otafest AMV Contest",
+    "intro": "Otafest 在卡尔加里举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Otafest",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "作者投稿及比赛记录",
+        "url": "https://www.youtube.com/watch?v=3Awb4scLQts"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": "按作者公开投稿核对，当前为部分记录。"
+  }
+}

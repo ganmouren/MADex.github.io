@@ -1,0 +1,144 @@
+{
+  "AniPAFE 2026": {
+    "start": "2026-08-31",
+    "end": "2026-09-30",
+    "periodLabel": "征稿",
+    "slug": "anipafe",
+    "series": "AniPAFE",
+    "intro": "日本 Niconico 上的 AMV 和 MAD 投稿比赛。观众投票选出综合奖，并按选曲、结构、幽默、创意和主题分别评奖。",
+    "subtitle": "AMV/MAD FESTIVAL in JAPAN",
+    "organizer": "AniPAFE 運営",
+    "description": "",
+    "logo": "https://cdn.user.blog.st-hatena.com/blog_custom_icon/158751274/1651723001767693",
+    "announcements": [
+      {
+        "label": "征稿规则",
+        "url": "https://anipafe.hatenablog.com/entry/AniPAFE2026",
+        "date": "2026-05-10"
+      },
+      {
+        "label": "赛事预告",
+        "url": "https://www.nicovideo.jp/watch/sm46346821",
+        "date": "2026-05-23"
+      },
+      {
+        "label": "投票公告",
+        "url": "https://anipafe.hatenablog.com/entry/2026/10/05/230438",
+        "date": "2026-10-05"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://anipafe.hatenablog.com/entry/2026/11/03/225120",
+        "date": "2026-11-03"
+      },
+      {
+        "label": "官方短评",
+        "url": "https://anipafe.hatenablog.com/entry/2026/11/07/194841",
+        "date": "2026-11-07"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方参赛目录",
+        "url": "https://anipafe.hatenablog.com/entry/2026/08/30/212020",
+        "date": "2026-08-30"
+      },
+      {
+        "label": "作品摘要",
+        "url": "https://www.nicovideo.jp/watch/sm46880432",
+        "date": "2026-10-04"
+      },
+      {
+        "label": "分类奖回放（上）",
+        "url": "https://www.nicovideo.jp/watch/sm47020657",
+        "date": "2026-11-08"
+      },
+      {
+        "label": "分类奖回放（下）",
+        "url": "https://www.nicovideo.jp/watch/sm47021342",
+        "date": "2026-11-08"
+      },
+      {
+        "label": "综合奖回放 · 50–21",
+        "url": "https://www.nicovideo.jp/watch/sm47021464",
+        "date": "2026-11-08"
+      },
+      {
+        "label": "综合奖回放 · 20–11",
+        "url": "https://www.nicovideo.jp/watch/sm47021485",
+        "date": "2026-11-08"
+      },
+      {
+        "label": "综合奖回放 · 前十名",
+        "url": "https://www.nicovideo.jp/watch/sm47021514",
+        "date": "2026-11-08"
+      }
+    ],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "sm46733985",
+        "title": "【童夢くん】メロディ編PV【Anipafe2026】",
+        "credits": [
+          "くろつき"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "6",
+          "rank": 37
+        },
+        "note": "未单独收录"
+      },
+      {
+        "slot": "sm46740380",
+        "title": "【MAD】ELITE 【ホロライブ・さくらみこ】",
+        "credits": [
+          "Piano@VISITOR"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "8"
+        },
+        "note": "原投稿链接已失效"
+      },
+      {
+        "slot": "sm46753133",
+        "title": "(AniPAFE2026)桜木カナ、レジェンド•オブ•アストルムを解体せよ!「バンディ•ラウディ•ショータイム!!」",
+        "credits": [
+          "岩﨑健"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "28"
+        },
+        "note": "原投稿链接已失效"
+      },
+      {
+        "slot": "AniPAFE-2026-107",
+        "title": "【静止画MAD】積乱雲【AniPAFE2026】",
+        "credits": [
+          "meme"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "29"
+        },
+        "note": "主办目录标为删除"
+      },
+      {
+        "slot": "sm46828951",
+        "title": "【MAD】俺のイナ【ホロライブ・一伊那尓栖】",
+        "credits": [
+          "Piano@VISITOR"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "52"
+        },
+        "note": "原投稿链接已失效"
+      }
+    ]
+  }
+}
