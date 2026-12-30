@@ -1,26 +1,25 @@
-# MAD 图鉴
+# MADex · MAD 图鉴
 
-[打开网站](https://madex.ganmouren.com)　·　[领任务](https://github.com/ganmouren/MADex.github.io/issues)　·　[看大家的修改](https://github.com/ganmouren/MADex.github.io/pulls)
+[浏览图鉴](https://madex.ganmouren.com) · [查看任务](https://github.com/ganmouren/MADex.github.io/issues) · [查看合并申请](https://github.com/ganmouren/MADex.github.io/pulls) · [查看发布进度](https://github.com/ganmouren/MADex.github.io/actions)
 
-**第一次加入？** 看[队友上手](TEAM.md#g-member)。站主从[首次启用](TEAM.md#g-start)开始，再[保护 main](TEAM.md#g-protect)、[邀请队友](TEAM.md#g-invite)。
+**第一次来？** [接受邀请，克隆仓库，用 Codex 打开](TEAM.md#g-member)。受邀队友只需克隆一次，往后用原文件夹同步更新。站主和队友都通过 PR 提交修改。
 
-**一个仓库维护和发布。** 资料在 `data/`，界面在 `web/`，[补录、合并、核查工具](tools/README.md) 在 `tools/`。Pages 只部署由 main 生成的 `_site/`。
+## 今天想改什么？
 
-## 加入仓库
+| 任务 | 例子 | 从这里开始 |
+| --- | --- | --- |
+| **更新数据** | 补作者主页、作品链接、封面、赛事成绩 | [资料流程和 AI 指令](TEAM.md#g-data) |
+| **修改 UI** | 调整名片布局、封面大小、搜索交互、手机显示 | [界面流程和 AI 指令](TEAM.md#g-ui) |
 
-**首次准备**。受邀队友接受 GitHub 邀请，用 GitHub Desktop 克隆[原仓库](https://github.com/ganmouren/MADex.github.io)，再用 Codex 打开文件夹。只需克隆一次。没有写入权限的贡献者可以先 Fork。
+例如，某部作品用了错误的封面，查这部作品的资料。所有作品的封面都被裁掉一半，查界面样式。两类问题同时出现时，分开提交，方便审核和回退。
 
-## 日常修改
+## 怎么把修改交给站主？
 
-1. **认领任务**。在 Issues 写明自己负责什么，避免和别人重复。把下面第一段交给 AI，按需替换任务。
-2. **提交审核**。预览和来源都核对过，再发第二段。PR 是一份修改申请，站主合并到 main 后，GitHub 自动构建并发布网站。
+1. 在 [Issues](https://github.com/ganmouren/MADex.github.io/issues) 看看谁在做，认领一个具体范围。
+2. 选上面一条流程，把对应的指令交给 AI。在自己电脑上检查效果。
+3. [提交 PR](TEAM.md#g-submit)，写清改了什么。资料附公开出处，UI 附改前、改后截图。
+4. [站主审核并合并](TEAM.md#g-owner)后，GitHub 自动检查、打包和发布网站。
 
-> 按 AGENTS.md 操作。先同步原仓库最新 main，开独立分支。完成后给我看变化、证据和本机预览，先不要上传。本次任务是补齐风华回战 2023 其中五部缺失的原稿封面。
+[协作指南](TEAM.md) · [冲突和报错](TEAM.md#g-faq) · [收录原则](rules/收录原则.md) · [资料工具](tools/README.md) · [给 AI 的操作说明](AGENTS.md)
 
-> 我确认了，请只提交这次改动到我的分支，向 ganmouren/MADex.github.io 的 main 发 PR。如果无法代发，请给我提交页面和要填的内容。
-
-**改界面也一样**，把任务换成“调整作者名片，给我看电脑和手机改前改后”。多人改同一页时，一人一套方案，由站主挑选。
-
-[完整协作指南](TEAM.md) · [协作原理](TEAM.md#g-how) · [审核与回退](TEAM.md#g-owner) · [修改收录规则](TEAM.md#g-rule) · [收录原则](rules/收录原则.md) · [常见问题](TEAM.md#g-faq)
-
-这是公开仓库，只提交可公开的资料。请勿上传账号凭据、私人信息、抓取缓存和本地数据库。
+仓库公开。只提交可公开的内容，登录凭据、私人消息、抓取缓存和本地数据库留在自己电脑上。
