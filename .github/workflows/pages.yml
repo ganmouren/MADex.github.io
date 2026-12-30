@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 2
       - name: Validate records and test duplicate detection
         run: |
-          python3 -B -m unittest -v test_madex
+          python3 -B -m unittest -v test_madex tests.test_tools
           python3 -B madex.py build
           node --check _site/catalog.js
       - name: Summarize changed records

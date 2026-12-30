@@ -23,3 +23,9 @@
 !/madex.py
 !/publish_static.py
 !/test_madex.py
+!/tools/
+!/tools/*.py
+!/tools/README.md
+!/tests/
+!/tests/*.py
+/.local/

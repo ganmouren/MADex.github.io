@@ -4,6 +4,8 @@
 
 **第一次加入？** 看[队友上手](TEAM.md#g-member)。站主从[首次启用](TEAM.md#g-start)开始，再[保护 main](TEAM.md#g-protect)、[邀请队友](TEAM.md#g-invite)。
 
+**一个仓库维护和发布。** 资料在 `data/`，界面在 `web/`，[补录、合并、核查工具](tools/README.md) 在 `tools/`。Pages 只部署由 main 生成的 `_site/`。
+
 ## 加入仓库
 
 **首次准备**。受邀队友接受 GitHub 邀请，用 GitHub Desktop 克隆[原仓库](https://github.com/ganmouren/MADex.github.io)，再用 Codex 打开文件夹。只需克隆一次。没有写入权限的贡献者可以先 Fork。
