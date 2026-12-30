@@ -1114,11 +1114,9 @@ body:has(.judge-dialog[open]){overflow:hidden}
 /* The character widget lives only on the owner's profile. */
 .anon-dock{position:fixed;right:0;bottom:0;z-index:7;pointer-events:none;width:min(23vw,43vh,368px);height:min(34.5vw,64.5vh,552px)}
 .anon-dock iframe{border:0;width:100%;height:100%;display:block;pointer-events:none;color-scheme:light}
-.anon-dock button{position:absolute;right:7px;top:5px;width:25px;height:25px;min-height:0;min-width:0;display:grid;place-items:center;background:#ffffffea;color:#536990;box-shadow:0 1px 5px #15304d25;border:1px solid #c5d9f0;border-radius:50%;padding:4px;pointer-events:auto;cursor:pointer;opacity:.72}
-.anon-dock button:is(:focus-visible,:hover){opacity:1}
 body:has(dialog[open],.art-hover) .anon-dock{visibility:hidden}
 @media (max-width:700px){body:has(input:focus,select:focus,textarea:focus) .anon-dock{visibility:hidden}}
-@media(max-width:700px){.anon-dock{width:min(37vw,25vh);height:min(55.5vw,37.5vh);bottom:env(safe-area-inset-bottom)}.anon-dock button{right:1px;top:0;padding:3px}}
+@media(max-width:700px){.anon-dock{width:min(37vw,25vh);height:min(55.5vw,37.5vh);bottom:env(safe-area-inset-bottom)}}
 @media(prefers-reduced-motion:reduce){.anon-dock{transition:none}}
 .anon-parked{display:none!important}
 .anon-dock:not(.is-present){clip-path:inset(0 0 calc(100% - 2px))}

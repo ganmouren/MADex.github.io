@@ -1160,22 +1160,19 @@ function showTournaments(detail,section){
 
 const yearOf=w=>w.published?.slice(0,4)||w.year||'';
 const dateOf=w=>w.published||w.year||'';
-let anonDismissed=false;
 function showAnon(visible){
   const old=document.querySelector('.anon-dock');
   if(!visible){
     if(old?.park)old.park();else old?.remove();
-    anonDismissed=false;return;
+    return;
   }
-  if(anonDismissed||old?.dismiss||location.protocol==='file:')return;
+  if(old?.park||location.protocol==='file:')return;
   const dock=window.madexStage(),stage=dock.querySelector('iframe');
   const visibility=enabled=>stage.contentWindow?.postMessage({type:'madex-visibility',enabled},'*');
   const setVisible=()=>{
     visibility(!document.hidden);
     if(document.hidden)target=null;else schedule();
   };
-  const close=document.createElement('button');close.type='button';close.title='隐藏千早爱音';close.setAttribute('aria-label',close.title);
-  close.innerHTML=icon('close',14);
   const listener=new AbortController(),signal=listener.signal;
   let frame=0,target=null,previous='',ready=false;
   function send(){
@@ -1202,22 +1199,20 @@ function showAnon(visible){
   }
   function check(){stage.contentWindow?.postMessage({type:'madex-status'},'*')}
   function detach(){
-    listener.abort();cancelAnimationFrame(frame);close.remove();
-    delete dock.dismiss;delete dock.park;
+    listener.abort();cancelAnimationFrame(frame);
+    delete dock.park;
   }
-  dock.dismiss=()=>{detach();dock.remove()};
+  function removeDock(){detach();dock.remove()}
   dock.park=()=>{
-    if(!ready){dock.dismiss();return}
+    if(!ready){removeDock();return}
     visibility(false);detach();dock.className='anon-parked';
     dock.expiry=setTimeout(()=>dock.remove(),120000);
   };
-  close.onclick=()=>{anonDismissed=true;dock.dismiss()};
   window.addEventListener('message',e=>{
     if(e.source!==stage.contentWindow||e.origin!=='null')return;
-    if(e.data?.type==='madex-unavailable'){dock.dismiss();return;}
+    if(e.data?.type==='madex-unavailable'){removeDock();return;}
     if(e.data?.type!=='madex-ready')return;
     ready=true;previous='';dock.classList.add('is-present');visibility(!document.hidden);
-    if(!close.isConnected)dock.appendChild(close);
     schedule();
   },{signal});
   document.addEventListener('pointermove',look,{passive:true,signal});
