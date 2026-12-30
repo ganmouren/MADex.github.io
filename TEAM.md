@@ -1,47 +1,12 @@
-# MAD 图鉴 · 团队协作教程
+# MADex 协作指南
 
-已加入原仓库的队友可以直接从[队友上手](#g-member)开始。站主第一次使用，按首次启用、保护主分支、邀请队友的顺序设置。
+站主首次使用时，先启用发布流程，再保护主分支，最后邀请队友。已经接受邀请的队友可以直接看[加入仓库与提交修改](#g-member)。
 
-[邀请队友](#g-invite)
-[首次启用](#g-start)
-[保护主分支](#g-protect)
-[队友上手](#g-member)
-[图解原理](#g-how)
-[审核上线](#g-owner)
-[换收录规则](#g-rule)
-[常见问题](#g-faq)
+**站主**　[首次启用](#g-start) · [保护主分支](#g-protect) · [邀请队友](#g-invite) · [审核与上线](#g-owner) · [修改收录规则](#g-rule)
 
-<a name="g-invite"></a>
+**队友**　[加入仓库与提交修改](#g-member)
 
-## 邀请队友 · 把常驻队友加进同一个仓库
-
-**建议先保护 main，再邀请熟悉的队友。** 他们能直接推自己的工作分支，最后由你决定哪些改动进入正式版。
-
-1. 先按「首次启用」完成迁移，再按「保护主分支」设置权限。已经完成可跳过。
-2. 打开 [仓库成员设置](https://github.com/ganmouren/MADex.github.io/settings/access)，点 **Add people**。搜索对方的 GitHub 用户名，核对头像，点 **Add 用户名 to MADex.github.io**。
-3. 对方用被邀请的账号接受邮件或 GitHub 通知。回到成员列表，确认邀请已经接受。把下面这段转给他。
-
-### 复制邀请说明
-
-> 我邀请你一起维护 MAD 图鉴了。请用自己的 GitHub 账号接受邀请，然后打开 https://github.com/ganmouren/MADex.github.io 。直接克隆原仓库就行。先看 README，再用自己的 Codex 打开项目。每次从最新 main 新开一个分支，做完发 PR 给我，别直接改 main。
-
-### 从仓库首页怎么点进去
-
-用 ganmouren 账号打开[原仓库](https://github.com/ganmouren/MADex.github.io)，选择 **Settings → Access → Collaborators → Add people**。窗口窄时，Settings 可能收在菜单里。没有 Settings 时先确认账号和仓库所有者。邀请还显示 Pending 时，成员还没接受，通常暂时不能推送。
-
-有人退出时，在同一页找到账号，选择移除并确认。移除权限不会删除对方已经克隆的副本。
-
-### 什么时候用直接加入，什么时候用 Fork
-
-| 参与方式 | 能做什么 | 建议人选 |
-| --- | --- | --- |
-| 直接加入 Collaborators | 可以向这个仓库写入，受主分支规则限制 | 长期、可信的队友 |
-| Fork 后发 PR | 写自己的副本，向你提修改申请 | 偶尔补录的作者和陌生贡献者 |
-| 只提 Issue | 给你报错、提建议或提供公开来源 | 不想装开发工具的人 |
-
-个人仓库没有可随意细分的成员权限。公开仓库的工作分支、提交和 PR 也会公开。只邀请你信任的人，人人使用自己的账号。不要传密码、SSH 私钥、登录 Cookie、私信截图或本地 SQLite。
-
-[GitHub 邀请协作者说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository) · [个人仓库权限](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/permission-levels-for-a-personal-account-repository)
+**原理与排错**　[协作原理](#g-how) · [常见问题](#g-faq)
 
 <a name="g-start"></a>
 
@@ -124,9 +89,85 @@
 
 [GitHub 发布环境设置](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments) · [部署保护规则](https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments)
 
+<a name="g-invite"></a>
+
+## 邀请队友 · 把常驻队友加进同一个仓库
+
+**建议先保护 main，再邀请熟悉的队友。** 他们能直接推自己的工作分支，最后由你决定哪些改动进入正式版。
+
+1. 先按「首次启用」完成迁移，再按「保护主分支」设置权限。已经完成可跳过。
+2. 打开 [仓库成员设置](https://github.com/ganmouren/MADex.github.io/settings/access)，点 **Add people**。搜索对方的 GitHub 用户名，核对头像，点 **Add 用户名 to MADex.github.io**。
+3. 对方用被邀请的账号接受邮件或 GitHub 通知。回到成员列表，确认邀请已经接受。把下面这段转给他。
+
+### 复制邀请说明
+
+> 我邀请你一起维护 MAD 图鉴了。请用自己的 GitHub 账号接受邀请，然后打开 https://github.com/ganmouren/MADex.github.io 。直接克隆原仓库就行。先看 README，再用自己的 Codex 打开项目。每次从最新 main 新开一个分支，做完发 PR 给我，别直接改 main。
+
+### 从仓库首页怎么点进去
+
+用 ganmouren 账号打开[原仓库](https://github.com/ganmouren/MADex.github.io)，选择 **Settings → Access → Collaborators → Add people**。窗口窄时，Settings 可能收在菜单里。没有 Settings 时先确认账号和仓库所有者。邀请还显示 Pending 时，成员还没接受，通常暂时不能推送。
+
+有人退出时，在同一页找到账号，选择移除并确认。移除权限不会删除对方已经克隆的副本。
+
+### 什么时候用直接加入，什么时候用 Fork
+
+| 参与方式 | 能做什么 | 建议人选 |
+| --- | --- | --- |
+| 直接加入 Collaborators | 可以向这个仓库写入，受主分支规则限制 | 长期、可信的队友 |
+| Fork 后发 PR | 写自己的副本，向你提修改申请 | 偶尔补录的作者和陌生贡献者 |
+| 只提 Issue | 给你报错、提建议或提供公开来源 | 不想装开发工具的人 |
+
+个人仓库没有可随意细分的成员权限。公开仓库的工作分支、提交和 PR 也会公开。只邀请你信任的人，人人使用自己的账号。不要传密码、SSH 私钥、登录 Cookie、私信截图或本地 SQLite。
+
+[GitHub 邀请协作者说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository) · [个人仓库权限](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/permission-levels-for-a-personal-account-repository)
+
+<a name="g-owner"></a>
+
+## 审核与上线 · 如何审核修改、发布和回退？
+
+1. **分工**。在 [Issues](https://github.com/ganmouren/MADex.github.io/issues) 写清谁做哪一届、哪几位作者或哪个页面。两人做同一页时先说好是比较两版还是分模块合作。
+2. **审核**。在 [Pull requests](https://github.com/ganmouren/MADex.github.io/pulls) 打开申请，点 **Files changed** 看差异。核对来源和预览，等 **check** 通过。确认无误再点 **Squash and merge → Confirm squash and merge**。
+3. **核对结果**。到 [Actions](https://github.com/ganmouren/MADex.github.io/actions) 找刚合并的提交，确认 **publish** 成功，再看对应[线上页面](https://madex.ganmouren.com)。
+
+### 复制给审查用的 AI
+
+> 请只读检查这份 PR。对照当前 main 和收录原则，列出新增、修改、删除的资料，以及是否改了脚本、工作流或权限。逐项检查原作者与上传者、分 P、跨站同作、比赛成绩和历史链接。界面修改还要看手机与桌面布局。列出可以合并、需修改、待核三组结论，标明来源。不要执行不熟悉的脚本，不要发评论或合并。
+
+### 绿色检查到底保证什么
+
+check 会校验数据格式、引用、常见重复视频和页面构建。可以在对应工作流的 Summary 查看作者、作品、组织和比赛的变动量。纯界面 PR 可能显示资料零变化。
+
+“绿色”无法证明主创署名、分组和分数全都正确。资料要看原始链接，界面要看实际效果。若只补资料却改动了 `.github/workflows`、其他脚本或加入陌生外链脚本，先让对方拆开说明。首次贡献者可能需要你批准运行检查，批准前要审查工作流变化。
+
+### 怎么退回
+
+未合并时在原 PR 里点 Review changes → Request changes，指出具体哪一条要改。接受新提交后再复核。
+
+合并后发现问题，可打开那份已合并的 PR，点 **Revert**，核对回退变更，再合并回退 PR。若冲突或缺少按钮，让 AI 基于最新 main 另开修正分支，只改错的条目。切勿把整份旧数据库重新覆盖到网站。
+
+首次迁移需要整体回退时，另核对原 Pages 发布来源和分支，恢复已知正常的静态版本。若涉及密钥泄露，先撤销或轮换凭据，普通 Revert 无法抹去提交历史。
+
+[GitHub 如何还原 PR](https://docs.github.com/zh/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/reverting-a-pull-request)
+
+<a name="g-rule"></a>
+
+## 修改收录规则 · 修改收录规则后，怎样让大家用上新版？
+
+1. 先开一个 [Issue](https://github.com/ganmouren/MADex.github.io/issues/new)，说清想变更的规则、例外和旧作品是否要重查。
+2. 请 AI 先列影响。你确认后再让它开规则分支，更新 `rules/收录原则.md` 和 `rules/变更记录.md`。涉及新分类时还要调整校验、展示和测试。
+3. 合并后提醒队友同步最新 main，再让 AI 读一遍规则，复核正在提交的内容。
+
+### 复制给 AI
+
+> 我想修改图鉴收录规则【写具体变化】。先列现行规则、新规则、应该收与不该收的例子、可能受影响的作品和需改的程序。把从未入库的作品另列为待查，先不要批量改数据。等我确定是否回查旧稿，再单独提规则 PR。
+
+### 合并新规则后，旧稿会自动变吗
+
+不会。当前单仓库方案把规则当作团队共同遵守的说明，只有写进程序的检查才会自动执行。AI 的旧对话也不会自动知道规则变化。通知大家拉取新版本，重读规则和正在处理的 PR。若要重查历年作品，按年份单独认领，保留原始来源。
+
 <a name="g-member"></a>
 
-## 队友上手 · 第一次加入后，跟着 AI 做一件小事
+## 加入仓库与提交修改 · 第一次加入后，跟着 AI 做一件小事
 
 1. **接受邀请**。登录受邀账号，打开邮件或 GitHub 通知，点 **Accept invitation**。之后在[原仓库](https://github.com/ganmouren/MADex.github.io)直接工作。
 2. **把仓库放到电脑上**。安装 [GitHub Desktop](https://desktop.github.com/)、[Git](https://git-scm.com/downloads) 和 [Python 3.11 或更新版](https://www.python.org/downloads/)。在 Desktop 登录，点 **File → Clone repository**，选 `ganmouren/MADex.github.io` 和空目录，点 Clone。
@@ -173,7 +214,7 @@
 
 <a name="g-how"></a>
 
-## 图解原理 · 为什么四个人能同时改一个网站？
+## 协作原理 · 多人如何同时维护一个网站？
 
 把一次更新拆成三段就很好理解。
 
@@ -228,50 +269,6 @@
 每个队友在开工前拉取 main，拿到同一份数据、规则和源代码。AI 在自己的电脑上查资料、写改动。未合并的 PR 不会自动进入别人的 main。GitHub Actions 负责检查和打包，不会主动去 B 站搜视频。
 
 构建程序把 JSON 组合成浏览器使用的 `catalog.js`，并生成作者页、赛事页等公开文件。站点前端仍能搜索和筛选。没有在线多人直写的数据库。旧 SQLite 只作历史备份，不能再用旧发布脚本覆盖新版。
-
-<a name="g-owner"></a>
-
-## 审核上线 · 每天只看任务、申请和发布结果
-
-1. **分工**。在 [Issues](https://github.com/ganmouren/MADex.github.io/issues) 写清谁做哪一届、哪几位作者或哪个页面。两人做同一页时先说好是比较两版还是分模块合作。
-2. **审核**。在 [Pull requests](https://github.com/ganmouren/MADex.github.io/pulls) 打开申请，点 **Files changed** 看差异。核对来源和预览，等 **check** 通过。确认无误再点 **Squash and merge → Confirm squash and merge**。
-3. **核对结果**。到 [Actions](https://github.com/ganmouren/MADex.github.io/actions) 找刚合并的提交，确认 **publish** 成功，再看对应[线上页面](https://madex.ganmouren.com)。
-
-### 复制给审查用的 AI
-
-> 请只读检查这份 PR。对照当前 main 和收录原则，列出新增、修改、删除的资料，以及是否改了脚本、工作流或权限。逐项检查原作者与上传者、分 P、跨站同作、比赛成绩和历史链接。界面修改还要看手机与桌面布局。列出可以合并、需修改、待核三组结论，标明来源。不要执行不熟悉的脚本，不要发评论或合并。
-
-### 绿色检查到底保证什么
-
-check 会校验数据格式、引用、常见重复视频和页面构建。可以在对应工作流的 Summary 查看作者、作品、组织和比赛的变动量。纯界面 PR 可能显示资料零变化。
-
-“绿色”无法证明主创署名、分组和分数全都正确。资料要看原始链接，界面要看实际效果。若只补资料却改动了 `.github/workflows`、其他脚本或加入陌生外链脚本，先让对方拆开说明。首次贡献者可能需要你批准运行检查，批准前要审查工作流变化。
-
-### 怎么退回
-
-未合并时在原 PR 里点 Review changes → Request changes，指出具体哪一条要改。接受新提交后再复核。
-
-合并后发现问题，可打开那份已合并的 PR，点 **Revert**，核对回退变更，再合并回退 PR。若冲突或缺少按钮，让 AI 基于最新 main 另开修正分支，只改错的条目。切勿把整份旧数据库重新覆盖到网站。
-
-首次迁移需要整体回退时，另核对原 Pages 发布来源和分支，恢复已知正常的静态版本。若涉及密钥泄露，先撤销或轮换凭据，普通 Revert 无法抹去提交历史。
-
-[GitHub 如何还原 PR](https://docs.github.com/zh/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/reverting-a-pull-request)
-
-<a name="g-rule"></a>
-
-## 换收录规则 · 改一次，让每个人都读到新版
-
-1. 先开一个 [Issue](https://github.com/ganmouren/MADex.github.io/issues/new)，说清想变更的规则、例外和旧作品是否要重查。
-2. 请 AI 先列影响。你确认后再让它开规则分支，更新 `rules/收录原则.md` 和 `rules/变更记录.md`。涉及新分类时还要调整校验、展示和测试。
-3. 合并后提醒队友同步最新 main，再让 AI 读一遍规则，复核正在提交的内容。
-
-### 复制给 AI
-
-> 我想修改图鉴收录规则【写具体变化】。先列现行规则、新规则、应该收与不该收的例子、可能受影响的作品和需改的程序。把从未入库的作品另列为待查，先不要批量改数据。等我确定是否回查旧稿，再单独提规则 PR。
-
-### 合并新规则后，旧稿会自动变吗
-
-不会。当前单仓库方案把规则当作团队共同遵守的说明，只有写进程序的检查才会自动执行。AI 的旧对话也不会自动知道规则变化。通知大家拉取新版本，重读规则和正在处理的 PR。若要重查历年作品，按年份单独认领，保留原始来源。
 
 <a name="g-faq"></a>
 
