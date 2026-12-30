@@ -1,0 +1,24 @@
+{
+  "THIC 2022": {
+    "start": "2022-01-20",
+    "end": "2022-01-30",
+    "periodLabel": "比赛",
+    "slug": "thic",
+    "series": "THIC",
+    "intro": "以指定主题征集限时制作的剪辑作品。",
+    "subtitle": "第二届 · Bizarre Festivals",
+    "organizer": "木记-洛城（主催）、STAR MAD TEAM（合办）",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/608205894970464332"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

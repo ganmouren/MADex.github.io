@@ -1,0 +1,28 @@
+{
+  "AniNite AMV Contest 2023": {
+    "start": "2023-08-11",
+    "end": "2023-08-13",
+    "periodLabel": "漫展会期",
+    "slug": "aninite",
+    "series": "AniNite AMV Contest",
+    "intro": "AniNite 在奥地利维也纳举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "AniNite",
+    "description": "本届 AMV 比赛在现场展映，观众参与投票。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方会刊第 16 页",
+        "url": "https://www.aninite.at/wp-content/uploads/Con2023.pdf#page=16"
+      },
+      {
+        "label": "当届 AMV 比赛规则",
+        "url": "https://2023.aninite.at/amv-wettbewerb/"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "观众投票",
+    "scope": ""
+  }
+}

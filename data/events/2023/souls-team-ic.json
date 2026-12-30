@@ -1,0 +1,982 @@
+{
+  "Soul's Team Iron Chef 2023": {
+    "start": "",
+    "end": "",
+    "periodLabel": "开赛",
+    "slug": "souls-team-ic",
+    "series": "Soul's Team Iron Chef",
+    "intro": "法国 Soul’s Team 举办的限时 AMV 比赛。参赛者从主办方给出的曲目中选曲，组队方式与评选规则按当届安排。",
+    "subtitle": "第 19 届 · Coliseum",
+    "organizer": "Soul's Team",
+    "description": "团队前三名为 S-RANK、Persona Ride 和 Sora To Koliseum。个人名次取官方总榜，分类成绩以各组榜单为准。",
+    "logo": "https://souls.team/images/past-editions/iron-chef-19-banner.jpg",
+    "announcements": [
+      {
+        "label": "主办方论坛",
+        "url": "https://souls-team.1fr1.net/"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://souls.team/results/ic19/"
+      },
+      {
+        "label": "主办方赛事视频",
+        "url": "https://www.youtube.com/watch?v=5rTgsM1XIII"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-stic23-9691b874324a",
+        "title": "AE86",
+        "credits": [
+          "KazeShin"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Gladiator Pit",
+          "result": "团队积分 100",
+          "section": "Gladiator Pit 组第 1 名",
+          "teamRank": "17",
+          "team": "Team Name",
+          "rank": 10
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-00c0d1f1668e",
+        "title": "Bounce",
+        "credits": [
+          "Ingo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 89",
+          "section": "Action 组第 6 名",
+          "teamRank": "19",
+          "team": "FEUR"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-503458e33046",
+        "title": "Socked",
+        "credits": [
+          "Li0n"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 72",
+          "section": "Action 组第 7 名",
+          "teamRank": "24",
+          "team": "Ethereal Cats"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-41d4268a5a6e",
+        "title": "IIIest TAKEOVER",
+        "credits": [
+          "AZe"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 52",
+          "section": "Action 组第 8 名",
+          "teamRank": "31",
+          "team": "LATE SPARK"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-9f8c574e437e",
+        "title": "Chēnsō",
+        "credits": [
+          "Crows Corvus"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 145",
+          "section": "Action 组第 9 名",
+          "teamRank": "9",
+          "team": "Hashira"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-d35889abb8bf",
+        "title": "Go TO Death",
+        "credits": [
+          "Maple leaf"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 142",
+          "section": "Action 组第 10 名",
+          "teamRank": "10",
+          "team": "Wolf Warriors"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-c04f31f5cd20",
+        "title": "Rebirth of the Goddess",
+        "credits": [
+          "LordAMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Gladiator Pit",
+          "result": "团队积分 133",
+          "section": "Gladiator Pit 组第 3 名",
+          "teamRank": "11",
+          "team": "ÉLJÚÕNIR",
+          "awards": [
+            "ShinRyu 评委推荐"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-7880cc3d07df",
+        "title": "Tales Of The Dragon Warrior",
+        "credits": [
+          "Gemini"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Gladiator Pit",
+          "result": "团队积分 145",
+          "section": "Gladiator Pit 组第 4 名",
+          "teamRank": "9",
+          "team": "Hashira"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-7aef4bbfdcee",
+        "title": "Boxe",
+        "credits": [
+          "Tsuaz"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Gladiator Pit",
+          "result": "团队积分 126",
+          "section": "Gladiator Pit 组第 6 名",
+          "teamRank": "12",
+          "team": "Cross Guild"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-e14ceca3ddfe",
+        "title": "Shihai",
+        "credits": [
+          "Raitojuro"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Gladiator Pit",
+          "result": "团队积分 89",
+          "section": "Gladiator Pit 组第 8 名",
+          "teamRank": "19",
+          "team": "FEUR"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-4ca645b06ae6",
+        "title": "Out of Rage",
+        "credits": [
+          "F5"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Gladiator Pit",
+          "result": "团队积分 14",
+          "section": "Gladiator Pit 组第 9 名",
+          "teamRank": "43",
+          "team": "Three Ass"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-486b61b2446e",
+        "title": "Apocrypha Gladiator Pit",
+        "credits": [
+          "Kuroo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Gladiator Pit",
+          "result": "团队积分 73",
+          "section": "Gladiator Pit 组第 10 名",
+          "teamRank": "23",
+          "team": "Ojama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-a2bd3976dddb",
+        "title": "P4L",
+        "credits": [
+          "Hayasa"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun/Dance",
+          "result": "团队积分 260",
+          "section": "Fun/Dance 组第 4 名",
+          "teamRank": "5",
+          "team": "Hurricane to Kasai"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-ae1825b8e6a1",
+        "title": "MENFOU",
+        "credits": [
+          "Maeru"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun/Dance",
+          "result": "团队积分 117",
+          "section": "Fun/Dance 组第 8 名",
+          "teamRank": "14",
+          "team": "La Trifraude"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-3e9a71dff17c",
+        "title": "Golden Midsummer Dream",
+        "credits": [
+          "哈娜zZ"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 85",
+          "section": "Drama/Romance 组第 4 名",
+          "teamRank": "20",
+          "team": "Predators",
+          "awards": [
+            "Fury 评委推荐"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-9a34e6045614",
+        "title": "H E A V E N",
+        "credits": [
+          "Envy."
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 67",
+          "section": "Drama/Romance 组第 8 名",
+          "teamRank": "28",
+          "team": "THE BOYS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-e4690b4268c8",
+        "title": "Once Again",
+        "credits": [
+          "EX"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 65",
+          "section": "Drama/Romance 组第 10 名",
+          "teamRank": "29",
+          "team": "CN SHOCK"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-319b2f5d6bd5",
+        "title": "Cordyceps",
+        "credits": [
+          "NoVaX"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 270",
+          "section": "Psyche 组第 3 名",
+          "teamRank": "3",
+          "team": "Sora To Koliseum",
+          "awards": [
+            "Dn@ 评委推荐"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-5806436c01cc",
+        "title": "Nightmare 3",
+        "credits": [
+          "Airone"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 270",
+          "section": "Psyche 组第 5 名",
+          "teamRank": "4",
+          "team": "La Rachacha"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-165fa4bb95b1",
+        "title": "Shadows",
+        "credits": [
+          "BXP"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 50",
+          "section": "Psyche 组第 10 名",
+          "teamRank": "33",
+          "team": "DROP EM ELDERS TEAM"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-b75d96ee2d62",
+        "title": "Tvoroyri",
+        "credits": [
+          "Kyoos"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 5 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-1af126b1d34a",
+        "title": "A Quiet Place",
+        "credits": [
+          "Luna"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "result": "团队积分 164",
+          "section": "Horror 组第 6 名",
+          "teamRank": "8",
+          "team": "Cardinal"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-4d3cd7e12836",
+        "title": "Whisper of The Darkness",
+        "credits": [
+          "E.N.D."
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "result": "团队积分 125",
+          "section": "Horror 组第 8 名",
+          "teamRank": "13",
+          "team": "Frog Time"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-45f513319f40",
+        "title": "ȺVƩƝiЯ ϻӨЯẞiĐΣ 2",
+        "credits": [
+          "Kyutana"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "result": "团队积分 39",
+          "section": "Horror 组第 9 名",
+          "teamRank": "35",
+          "team": "Space GanG"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic23-9ea584bb3f2e",
+        "title": "BRUJERIA",
+        "credits": [
+          "Fuzzy AMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "result": "团队积分 17",
+          "section": "Horror 组第 10 名",
+          "teamRank": "42",
+          "team": "L3"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-11-0",
+        "title": "BARBARIE",
+        "credits": [
+          "TATE"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 71",
+          "section": "Action 组第 11 名",
+          "teamRank": "25",
+          "team": "Tribus Sauvage"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-12-0",
+        "title": "First Blood",
+        "credits": [
+          "Ming"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 51",
+          "section": "Action 组第 12 名",
+          "teamRank": "32",
+          "team": "Mermaid Corps"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-13-0",
+        "title": "Moonlight Sonata",
+        "credits": [
+          "Netonane"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 34",
+          "section": "Action 组第 13 名",
+          "teamRank": "37",
+          "team": "Nine Turn Large Intestine"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-14-0",
+        "title": "Running Out",
+        "credits": [
+          "Old Summer"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 21",
+          "section": "Action 组第 14 名",
+          "teamRank": "41",
+          "team": "Midnight Cowboy"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-15-0",
+        "title": "Lost Identity",
+        "credits": [
+          "Spike"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 9",
+          "section": "Action 组第 15 名",
+          "teamRank": "47",
+          "team": "We didnt think of a name in time"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-16-0",
+        "title": "Fight Song",
+        "credits": [
+          "BAKA"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 10",
+          "section": "Action 组第 16 名",
+          "teamRank": "46",
+          "team": "Midnight Warriors"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-17-0",
+        "title": "Railway Guerrillas",
+        "credits": [
+          "Rabbit"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 12",
+          "section": "Action 组第 17 名",
+          "teamRank": "44",
+          "team": "Railway guerrillas"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-18-0",
+        "title": "Don’t Let Me Drown",
+        "credits": [
+          "kaste.ll"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 2",
+          "section": "Action 组第 18 名",
+          "teamRank": "49",
+          "team": "Toha Heavy Industries"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-actionRanking-19-0",
+        "title": "The End of The World That You Know",
+        "credits": [
+          "Uch1h4"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 11",
+          "section": "Action 组第 19 名",
+          "teamRank": "45",
+          "team": "NL-TEAM"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-funDanceRanking-11-0",
+        "title": "Doo-Doo GΔme",
+        "credits": [
+          "HuiZhi"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun/Dance",
+          "result": "团队积分 65",
+          "section": "Fun/Dance 组第 11 名",
+          "teamRank": "29",
+          "team": "CN SHOCK"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-funDanceRanking-12-0",
+        "title": "Good Mood",
+        "credits": [
+          "XXKuma"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun/Dance",
+          "result": "团队积分 21",
+          "section": "Fun/Dance 组第 12 名",
+          "teamRank": "41",
+          "team": "Midnight Cowboy"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-funDanceRanking-13-0",
+        "title": "Railway guerrillas",
+        "credits": [
+          "sac"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun/Dance",
+          "result": "团队积分 12",
+          "section": "Fun/Dance 组第 13 名",
+          "teamRank": "44",
+          "team": "Railway guerrillas"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-funDanceRanking-14-0",
+        "title": "Anomaly",
+        "credits": [
+          "Shinzo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun/Dance",
+          "result": "团队积分 11",
+          "section": "Fun/Dance 组第 14 名",
+          "teamRank": "45",
+          "team": "NL-TEAM"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-11-0",
+        "title": "Highway of us",
+        "credits": [
+          "Pedro"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 43",
+          "section": "Drama/Romance 组第 11 名",
+          "teamRank": "34",
+          "team": "The Last Of Us"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-13-0",
+        "title": "HARMONY",
+        "credits": [
+          "Kuta"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 64",
+          "section": "Drama/Romance 组第 13 名",
+          "teamRank": "30",
+          "team": "K.N.K"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-16-0",
+        "title": "Hinamiza Love Story",
+        "credits": [
+          "Kumaneko"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 34",
+          "section": "Drama/Romance 组第 16 名",
+          "teamRank": "37",
+          "team": "Nine Turn Large Intestine"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-17-0",
+        "title": "Twilight Embrace",
+        "credits": [
+          "Crommv"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 31",
+          "section": "Drama/Romance 组第 17 名",
+          "teamRank": "38",
+          "team": "NEPHILIM"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-19-0",
+        "title": "Abyss",
+        "credits": [
+          "SAKUTA"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 117",
+          "section": "Drama/Romance 组第 19 名",
+          "teamRank": "14",
+          "team": "La Trifraude"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-20-0",
+        "title": "Drama",
+        "credits": [
+          "KAZUO"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 126",
+          "section": "Drama/Romance 组第 20 名",
+          "teamRank": "12",
+          "team": "Cross Guild"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-21-0",
+        "title": "twins",
+        "credits": [
+          "Paul"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 21",
+          "section": "Drama/Romance 组第 21 名",
+          "teamRank": "41",
+          "team": "Midnight Cowboy"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-22-0",
+        "title": "SensoNoKodomo",
+        "credits": [
+          "Chad-leeB"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 73",
+          "section": "Drama/Romance 组第 22 名",
+          "teamRank": "23",
+          "team": "Ojama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-23-0",
+        "title": "S&S",
+        "credits": [
+          "Coffin"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 90",
+          "section": "Drama/Romance 组第 23 名",
+          "teamRank": "18",
+          "team": "Luxiao"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-24-0",
+        "title": "moonlight’s perseverance",
+        "credits": [
+          "bluelightvisions"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 17",
+          "section": "Drama/Romance 组第 24 名",
+          "teamRank": "42",
+          "team": "L3"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-dramaRomanceRanking-25-0",
+        "title": "ocean blue",
+        "credits": [
+          "viderico"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "result": "团队积分 10",
+          "section": "Drama/Romance 组第 25 名",
+          "teamRank": "46",
+          "team": "Midnight Warriors"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-11-0",
+        "title": "Hellgates",
+        "credits": [
+          "Ryouski"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 133",
+          "section": "Psyche 组第 11 名",
+          "teamRank": "11",
+          "team": "ÉLJÚÕNIR"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-12-0",
+        "title": "Fallen",
+        "credits": [
+          "YNHDice"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 12 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-13-0",
+        "title": "Maverick",
+        "credits": [
+          "Onleye"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 29",
+          "section": "Psyche 组第 13 名",
+          "teamRank": "40",
+          "team": "Family Dodgers"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-16-0",
+        "title": "Vertigo",
+        "credits": [
+          "Chaiberry"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 72",
+          "section": "Psyche 组第 16 名",
+          "teamRank": "24",
+          "team": "Ethereal Cats"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-17-0",
+        "title": "OH MY GOD",
+        "credits": [
+          "LND"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 125",
+          "section": "Psyche 组第 17 名",
+          "teamRank": "13",
+          "team": "Frog Time"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-18-0",
+        "title": "Dark Mirror",
+        "credits": [
+          "KVSJM"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 65",
+          "section": "Psyche 组第 18 名",
+          "teamRank": "29",
+          "team": "CN SHOCK"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-19-0",
+        "title": "Oedipus complex",
+        "credits": [
+          "F0B47F"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 14",
+          "section": "Psyche 组第 19 名",
+          "teamRank": "43",
+          "team": "Three Ass"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-20-0",
+        "title": "Rainbow Glitch",
+        "credits": [
+          "DSk"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 11",
+          "section": "Psyche 组第 20 名",
+          "teamRank": "45",
+          "team": "NL-TEAM"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-22-0",
+        "title": "The chosen one",
+        "credits": [
+          "Skeleton"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 34",
+          "section": "Psyche 组第 22 名",
+          "teamRank": "37",
+          "team": "Nine Turn Large Intestine"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "st19-19-psycheRanking-23-0",
+        "title": "After Dark",
+        "credits": [
+          "MentalMandur"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 17",
+          "section": "Psyche 组第 23 名",
+          "teamRank": "42",
+          "team": "L3"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

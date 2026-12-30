@@ -1,0 +1,452 @@
+{
+  "AniPAFE 2020": {
+    "start": "2020-08-31",
+    "end": "2020-09-30",
+    "periodLabel": "征稿",
+    "slug": "anipafe",
+    "series": "AniPAFE",
+    "intro": "日本 Niconico 上的 AMV 和 MAD 投稿比赛。观众投票选出综合奖，并按选曲、结构、幽默、创意和主题分别评奖。",
+    "subtitle": "AMV/MAD FESTIVAL in JAPAN",
+    "organizer": "AniPAFE 運営",
+    "description": "",
+    "logo": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AniPAFE/20220505/20220505105012.png",
+    "announcements": [
+      {
+        "label": "征稿规则",
+        "url": "https://i-ha.hatenablog.com/entry/ar1891212"
+      },
+      {
+        "label": "综合奖结果",
+        "url": "https://i-ha.hatenablog.com/entry/ar1981461"
+      },
+      {
+        "label": "分类奖结果",
+        "url": "https://i-ha.hatenablog.com/entry/ar1995854"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方参赛目录",
+        "url": "https://i-ha.hatenablog.com/entry/ar1897542"
+      },
+      {
+        "label": "官方播放列表",
+        "url": "https://www.nicovideo.jp/mylist/68326980"
+      }
+    ],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "sm37426241",
+        "title": "【手描きMAD】しぶりんでパタリロ！OPパロ【AniPAFE2020＆ニコマス昭和メドレー】",
+        "credits": [
+          "ニーサン"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "10",
+          "awards": [
+            "幽默奖第 16 名"
+          ]
+        },
+        "note": "未单独收录"
+      },
+      {
+        "slot": "sm37448693",
+        "title": "【MAD】selfish【コードギアス復活のルルーシュ】",
+        "credits": [
+          "むげん"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "30"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37449174",
+        "title": "【MAD】FLYing witch AGAIN [ふらいんぐうぃっち]",
+        "credits": [
+          "すふぉん"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "31",
+          "awards": [
+            "幽默奖第 16 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37449539",
+        "title": "【MAD】とある科学の超電磁砲TでブリーチOPをそれなりに再現してみた",
+        "credits": [
+          "TokiQ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "36"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37429403",
+        "title": "【MAD】水着をもげ！【AniPAFE2020】",
+        "credits": [
+          "無駄無駄とあかぎ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "37",
+          "awards": [
+            "幽默奖第 14 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37450150",
+        "title": "【MAD】Listen【AniPAFE2020】",
+        "credits": [
+          "ハァ～くん"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "40",
+          "rank": 84
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37448905",
+        "title": "【運命邂逅】Fate/Requiem 【MAD】",
+        "credits": [
+          "リャマ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "45",
+          "awards": [
+            "结构奖第 15 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37460252",
+        "title": "【MAD】Fate/stay night［Heaven’s Feel］「今夜死ぬ訳にはいかない」【AniPAFE2020】",
+        "credits": [
+          "Smug"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "55"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37473025",
+        "title": "【静止画MAD】「キミとなら、どこまででも」【Re：ゼロから始める異世界生活】",
+        "credits": [
+          "ひーぷ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "70"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37472324",
+        "title": "【SILHOUETTE】 Fate/帝都聖杯奇譚【MAD】",
+        "credits": [
+          "しょー"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "71",
+          "rank": 1,
+          "awards": [
+            "选曲奖第 15 名",
+            "演出奖第 1 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37483049",
+        "title": "地下アイドルだけど武道館目指しても問題ないよねっ",
+        "credits": [
+          "ｎｏｈｏ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "79"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37493217",
+        "title": "【複合MAD】英雄×ジャンプ主人公",
+        "credits": [
+          "あっとむん"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "86"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37509647",
+        "title": "【ロード・エルメロイII世の事件簿】臣下の旅路【MAD】",
+        "credits": [
+          "シア"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "101",
+          "rank": 43
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37507081",
+        "title": "【シンフォギアMAD】戦姫絶唱シンフォギアXY&Z【2020立花響誕生祭】",
+        "credits": [
+          "セレマリ推し"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "102"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37511368",
+        "title": "【MAD】チェンソーマン【トウキョウダイバアフェイクショウ】",
+        "credits": [
+          "無地"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "104"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37513912",
+        "title": "アイドルライダーKUROI詩花",
+        "credits": [
+          "ダークぴゅあＰ／ばにあみるる"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "109"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37516276",
+        "title": "【MAD】THE BLADE 【BLEACH】",
+        "credits": [
+          "DOMINO"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "113"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37535683",
+        "title": "【MAD】Gravity【あの花×BUMP】",
+        "credits": [
+          "とある人"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "133",
+          "awards": [
+            "选曲奖第 12 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37546069",
+        "title": "【SPY×FAMILY】ワンルームスパイライフ【AniPAFE2020】",
+        "credits": [
+          "無駄無駄とあかぎ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "145"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37505291",
+        "title": "【MAD】多田くんは恋をしない スピッツ「愛のことば」",
+        "credits": [
+          "とむそん"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "146"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37554823",
+        "title": "【ネタＭＡＤ】レヴュえもん",
+        "credits": [
+          "ｎｏｈｏ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "152",
+          "awards": [
+            "幽默奖第 18 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37561711",
+        "title": "【映画このすば】我が名は！【I AM】",
+        "credits": [
+          "37yuuki"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "156"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37574945",
+        "title": "【Anipafe2020】あなたたちに、天下無敵の幸運を",
+        "credits": [
+          "いりやすひぃる"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "165"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37580453",
+        "title": "【MAD/AMV】とある科学の超電磁砲/I bet my life",
+        "credits": [
+          "手塚"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "167",
+          "rank": 84
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37581128",
+        "title": "GO ON STRAIGHT - 俺だけレベルアップな件 【MAD】",
+        "credits": [
+          "宇治"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "168",
+          "rank": 24,
+          "awards": [
+            "演出奖第 12 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37584832",
+        "title": "やはり俺の青春ラブコメはまちがっている。～クラブハウスサンド～笑顔で言えたんだ、Bye bye",
+        "credits": [
+          "ゆきのふ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "174",
+          "awards": [
+            "选曲奖第 10 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37596444",
+        "title": "【MAD】アンヘル『青春は、「いたみ」なしでは過ごせない』【傷物語】",
+        "credits": [
+          "しもつき"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "195"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37600783",
+        "title": "【MAD】CUTE SILHOUETTE【K-ON】",
+        "credits": [
+          "ba-yashi"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "204",
+          "awards": [
+            "演出奖第 18 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37602060",
+        "title": "【ジュリア生誕祭2020】nameless story【未】",
+        "credits": [
+          "Uniboshi",
+          "えのみ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "213"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37602672",
+        "title": "秒速5センチメートルで、私達は",
+        "credits": [
+          "nakanoichi"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "219"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm37452369",
+        "title": "【エムステMAD】サ·ヨ·ナ·ラSummer Holiday /S.E.M【勢いだけのエムステMAD】",
+        "credits": [
+          "Kakitama"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "226"
+        },
+        "note": "原投稿无法访问"
+      }
+    ]
+  }
+}

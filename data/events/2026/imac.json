@@ -1,0 +1,29 @@
+{
+  "IMAC 2026": {
+    "start": "2026-05-16",
+    "end": "2026-09-13",
+    "periodLabel": "征稿",
+    "slug": "imac",
+    "series": "IMAC",
+    "intro": "围绕漫画剪辑与影像风格展开的创作比赛，分赛道征集作品。",
+    "subtitle": "第四届 · IMAC FUN · 天性使然",
+    "organizer": "Funai、InFinite Team、MAD Producer Studio",
+    "description": "第四届改用 IMAC FUN 名称，由 Funai 主办，InFinite Team 和 MAD Producer Studio 协办。以「燥动」为创作关键词，接受动画系、静止系与风格系 MAD。作品通过入围评审后再排定名次，允许并列。原定 8 月 15 日截稿，后延至 9 月 13 日。",
+    "logo": "https://i0.hdslb.com/bfs/new_dyn/dd570dc094c997f53bd1c7d8cebb00431700339619.png",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/1203002472552988705",
+        "date": "2026-05-16"
+      },
+      {
+        "label": "麦德工坊规则与延期说明",
+        "url": "https://madproducer.com/archives/2355"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

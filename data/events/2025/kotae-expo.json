@@ -1,0 +1,78 @@
+{
+  "Kotae Expo AMV Contest 2025": {
+    "start": "2025-11-23",
+    "end": "2025-11-23",
+    "periodLabel": "决赛",
+    "slug": "kotae-expo",
+    "series": "Kotae Expo AMV Contest",
+    "intro": "芬兰坦佩雷 Kotae Expo 举办的 AMV 竞赛。",
+    "subtitle": "",
+    "organizer": "Kotae Expo",
+    "description": "本届于 10 月 20 日截止收稿，11 月 23 日下午在主舞台举行 AMV 决赛。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "决赛规则与日程",
+        "url": "https://2025.kotae.fi/ohjelma/amv/"
+      },
+      {
+        "label": "主办方赛果公告",
+        "url": "https://2025.kotae.fi/2025/11/23/kilpailuiden-voittajia/",
+        "date": "2025-11-23"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "排名制",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "kt25-f963df19ae3663c4d",
+        "title": "RIOT",
+        "credits": [
+          "Lozzi"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2025-11-23",
+          "rank": 3,
+          "awards": [
+            "最佳技术"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "kt25-f32502c5cdf26b2b3",
+        "title": "Infinite Cloister of Flowers and Sins",
+        "credits": [
+          "xappalose"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2025-11-23",
+          "awards": [
+            "最佳奇幻"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "kt25-848ecf3b3fc4f9694",
+        "title": "Halo",
+        "credits": [
+          "Kiiisseli"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "观众票占比 18.83%",
+          "eventDate": "2025-11-23",
+          "awards": [
+            "观众选择奖"
+          ]
+        },
+        "note": ""
+      }
+    ]
+  }
+}

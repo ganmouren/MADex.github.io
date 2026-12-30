@@ -1,0 +1,128 @@
+{
+  "蔷薇宴 2024": {
+    "start": "2024-04-01",
+    "end": "2024-07-01",
+    "periodLabel": "征稿",
+    "slug": "rose",
+    "series": "蔷薇宴",
+    "intro": "HOVER MAD TEAM 举办的综合 MAD 比赛。红蔷薇和白蔷薇分别接收不同类型的作品，入围展映按主题分辑。各届的分区与奖项以当年规则为准。",
+    "subtitle": "第二届 · Rosa Festa",
+    "organizer": "HOVER MAD TEAM",
+    "description": "主办方 HOVER MAD TEAM 将比赛分为红蔷薇与白蔷薇两个赛道。红蔷薇以动画系、AMV、ASMV 为主，白蔷薇包括静止系和风格系。7 月 1 日截稿，7 月 16 至 22 日分七辑展映入围作品，8 月 25 日分别颁发两组的金、银、铜奖。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/05/48ce4c548e3d9948d5d9e9ad2746c4463493132519868650-scaled-e1716436963554.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/914910506017358052",
+        "date": "2024-03-31"
+      },
+      {
+        "label": "赛事标志更正",
+        "url": "https://www.bilibili.com/opus/915232516893310977",
+        "date": "2024-04-01"
+      },
+      {
+        "label": "截稿通知",
+        "url": "https://www.bilibili.com/opus/949248782478868484",
+        "date": "2024-07-02"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/969460026645151783",
+        "date": "2024-08-25"
+      },
+      {
+        "label": "赛果与作品链接",
+        "url": "https://madproducer.cn/archives/673",
+        "date": "2024-08-25"
+      }
+    ],
+    "collections": [
+      {
+        "label": "春萌",
+        "url": "https://www.bilibili.com/video/BV1Qm421G7CM/",
+        "date": "2024-07-16",
+        "daily": true
+      },
+      {
+        "label": "夏绚",
+        "url": "https://www.bilibili.com/video/BV1Jw4m1a77i/",
+        "date": "2024-07-17",
+        "daily": true
+      },
+      {
+        "label": "秋澄",
+        "url": "https://www.bilibili.com/video/BV1Dr421T7Ry/",
+        "date": "2024-07-18",
+        "daily": true
+      },
+      {
+        "label": "冬晖",
+        "url": "https://www.bilibili.com/video/BV1jf421z7aY/",
+        "date": "2024-07-19",
+        "daily": true
+      },
+      {
+        "label": "雨霁",
+        "url": "https://www.bilibili.com/video/BV1eE4m1R79z/",
+        "date": "2024-07-20",
+        "daily": true
+      },
+      {
+        "label": "青恋",
+        "url": "https://www.bilibili.com/video/BV1Uf421q7ie/",
+        "date": "2024-07-21",
+        "daily": true
+      },
+      {
+        "label": "轶旅",
+        "url": "https://www.bilibili.com/video/BV1EZ421K7uC/",
+        "date": "2024-07-22",
+        "daily": true
+      },
+      {
+        "label": "当届投稿",
+        "url": "https://space.bilibili.com/3493132519868650/favlist?fid=3084202350&ftype=create"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分区评选",
+    "scope": "七辑展映以主办方各辑简介为准。另收录获奖名单中的《因你而在的最后一梦》，展映日期待核。",
+    "pending": [
+      {
+        "slot": "list-rose-24-11",
+        "title": "与你共担",
+        "credits": [
+          "60"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "红蔷薇",
+          "awards": [
+            "红蔷薇入围奖"
+          ],
+          "section": "青恋",
+          "eventDate": "2024-07-21"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-rose-24-45",
+        "title": "归途",
+        "credits": [
+          "月鹿DRILL"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "白蔷薇",
+          "awards": [
+            "白蔷薇入围奖"
+          ],
+          "section": "青恋",
+          "eventDate": "2024-07-21"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

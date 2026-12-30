@@ -1,0 +1,36 @@
+{
+  "极昼祭 2024": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "jizhou-festival",
+    "series": "极昼祭",
+    "intro": "くろいよる主办的跨年 MAD 比赛，由评委打分，名次在公开直播中公布。",
+    "subtitle": "第一届",
+    "organizer": "くろいよる",
+    "description": "首届极昼祭由くろいよる主办，比赛和 Galgame 贺年祝福企划同期筹备，MAD 部分单独评审。原公告所列日程后来调整，参赛者在三月陆续公开作品。",
+    "logo": "https://i0.hdslb.com/bfs/article/1ffdc503f6e125b1824eead8dcf413f1611088278.jpg",
+    "announcements": [
+      {
+        "label": "首届征稿公告",
+        "url": "https://www.bilibili.com/read/cv28192050/",
+        "date": "2023-11-30"
+      }
+    ],
+    "collections": [
+      {
+        "label": "个人赛 · 第1–5名",
+        "url": "https://www.bilibili.com/video/BV1Lr421x7fm/",
+        "date": "2024-04-10"
+      },
+      {
+        "label": "个人赛 · 第6–8名",
+        "url": "https://www.bilibili.com/video/BV1QC41157aL/",
+        "date": "2024-04-10"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

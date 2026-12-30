@@ -1,0 +1,34 @@
+{
+  "AMVNews Mixed Reality 2023": {
+    "start": "2023-07-01",
+    "end": "2023-10-31",
+    "periodLabel": "比赛时间",
+    "slug": "mixed-reality",
+    "series": "AMVNews Mixed Reality",
+    "intro": "AMVNews 举办的 AMV 比赛，设总榜和最佳 AI 运用奖。",
+    "subtitle": "",
+    "organizer": "AMVNews",
+    "description": "27 部作品参赛，第二轮总榜列出 10 部，AI 运用奖另列 4 部。分数和并列名次按主办方最终公告记录。",
+    "logo": "https://amvnews.ru/images/contests/MixedReality2023/poster.png",
+    "announcements": [
+      {
+        "label": "活动档案",
+        "url": "https://amvnews.ru/page/67"
+      },
+      {
+        "label": "总榜和 AI 奖",
+        "url": "https://amvnews.ru/news/5481",
+        "date": "2023-11-16"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛名单与作品页",
+        "url": "https://amvnews.ru/contests/44"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

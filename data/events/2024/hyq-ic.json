@@ -1,0 +1,24 @@
+{
+  "HYQ IC 2024": {
+    "start": "2024-03-23",
+    "end": "2024-03-30",
+    "periodLabel": "比赛",
+    "slug": "hyq-ic",
+    "series": "HYQ IC",
+    "intro": "在规定时间内选曲、制作并提交作品的 MAD 比赛。",
+    "subtitle": "第一届",
+    "organizer": "不悲夜（主催）、月染asteria（副催）",
+    "description": "第一届为新人娱乐赛。参赛者从指定分类曲包中选曲，接受单人或多人合作。选手在 3 月 23 日 21 时至 30 日 24 时之间，使用动作、舞曲与趣味、迷幻与恐怖、剧情与浪漫四类曲包之一制作作品。除动画外也接受电影、游戏和实拍素材。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv33244232/"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "已收录本届赛事资料，参赛名单待补。"
+  }
+}

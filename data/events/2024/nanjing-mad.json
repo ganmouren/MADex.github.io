@@ -1,0 +1,60 @@
+{
+  "南京高校 MAD 大赛 2024": {
+    "start": "2024-06-03",
+    "end": "2024-10-22",
+    "periodLabel": "征稿",
+    "slug": "nanjing-mad",
+    "series": "南京高校 MAD 大赛",
+    "intro": "南京高校 MAD 研主办，面向各地作者征稿，以入围合集展映作品并公布排名和单项奖。",
+    "subtitle": "第十届",
+    "organizer": "南京高校MAD研",
+    "description": "第 7 至 15 名按主办方颁奖公告的列出顺序标注。10 月 23 至 25 日，主办方先举行三场表演交流会，其中最后一天专门展示南京高校 MAD 研新人的作品。主赛随后展映 35 部入围作品。",
+    "logo": "https://i0.hdslb.com/bfs/article/6f6b64dce42c9d305cf6670c938c7f80250006741.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/938296242214010952",
+        "date": "2024-06-02"
+      },
+      {
+        "label": "入围结果预告",
+        "url": "https://www.bilibili.com/opus/991376742286360593",
+        "date": "2024-10-23"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/1007074727468990467",
+        "date": "2024-12-04"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围合集",
+        "url": "https://www.bilibili.com/video/BV16Y1sY4ErB/",
+        "date": "2024-10-26"
+      },
+      {
+        "label": "表演交流会 · B站十年前全是这种视频",
+        "url": "https://www.bilibili.com/video/BV1RiyZYzEFE/",
+        "date": "2024-10-23"
+      },
+      {
+        "label": "表演交流会 · 蓦然回首",
+        "url": "https://www.bilibili.com/video/BV1uJ1KYWERA/",
+        "date": "2024-10-24"
+      },
+      {
+        "label": "表演交流会 · 后浪",
+        "url": "https://www.bilibili.com/video/BV1DsymYTEGE/",
+        "date": "2024-10-25"
+      },
+      {
+        "label": "主办方投稿收藏夹",
+        "url": "https://space.bilibili.com/250006741/favlist?fid=3438149141"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "入围合集、主办方公开收藏和可核实的参赛投稿。"
+  }
+}

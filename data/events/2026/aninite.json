@@ -1,0 +1,29 @@
+{
+  "AniNite AMV Contest 2026": {
+    "start": "2026-08-07",
+    "end": "2026-08-09",
+    "periodLabel": "漫展会期",
+    "slug": "aninite",
+    "series": "AniNite AMV Contest",
+    "intro": "AniNite 在奥地利维也纳举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "AniNite",
+    "description": "投稿者按创作经验选择参赛组别，每人限投一部，首映前不得公开。7 月 27 日截止投稿。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2026/07/23/aninite-2026-amv-wettbewerb/",
+        "date": "2026-07-23"
+      },
+      {
+        "label": "主办方参赛说明",
+        "url": "https://www.aninite.at/en/contests-2/en-amv-wettbewerb/"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "华语 MAD 文化祭 2021": {
+    "start": "2021-06-10",
+    "end": "2021-09-10",
+    "periodLabel": "征稿",
+    "slug": "huayu",
+    "series": "华语 MAD 文化祭",
+    "intro": "以华语歌曲为选曲主题的 MAD 比赛，简称华语祭。作品围绕中文歌词、音乐和影像展开，部分届次按传统系、静止系与风格系分别评选。",
+    "subtitle": "2021 华语 MAD 文化祭",
+    "organizer": "登月计划 Mad-Project、华语祭活动委",
+    "description": "登月计划与华语祭活动委联合主办，Initial MAD Team 协办。赛事接收 80 部投稿，42 部入围。9 月 17 日先行放送「第零日」，9 月 19 至 26 日放送正赛八辑。10 月 6 日公布前十五名和三部华语新星作品。",
+    "logo": "https://i0.hdslb.com/bfs/article/8853463f57f9c3c8c02b1a13e14432ad902072a6.jpg",
+    "announcements": [
+      {
+        "label": "开幕与征稿",
+        "url": "https://www.bilibili.com/read/cv11807484/",
+        "date": "2021-06-20"
+      },
+      {
+        "label": "最终结果及华语新星",
+        "url": "https://www.bilibili.com/read/cv13469988/",
+        "date": "2021-10-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 0 · 回到夏天",
+        "url": "https://www.bilibili.com/video/BV1Bb4y127P5/",
+        "date": "2021-09-17",
+        "daily": true
+      },
+      {
+        "label": "Day 1 · 向快乐出发",
+        "url": "https://www.bilibili.com/video/BV17L4y1a7ne/",
+        "date": "2021-09-19",
+        "daily": true
+      },
+      {
+        "label": "Day 2 · 多远的未来",
+        "url": "https://www.bilibili.com/video/BV1jv411A7ap/",
+        "date": "2021-09-20",
+        "daily": true
+      },
+      {
+        "label": "Day 3 · 跌入梦境",
+        "url": "https://www.bilibili.com/video/BV1eQ4y1r7cr/",
+        "date": "2021-09-21",
+        "daily": true
+      },
+      {
+        "label": "Day 4 · 全速前进",
+        "url": "https://www.bilibili.com/video/BV1xQ4y1z7Rm/",
+        "date": "2021-09-22",
+        "daily": true
+      },
+      {
+        "label": "Day 5 · 多想留在你的身边",
+        "url": "https://www.bilibili.com/video/BV1sh411n7e3/",
+        "date": "2021-09-23",
+        "daily": true
+      },
+      {
+        "label": "Day 6 · 我怀念的",
+        "url": "https://www.bilibili.com/video/BV1XP4y1h7aK/",
+        "date": "2021-09-24",
+        "daily": true
+      },
+      {
+        "label": "Day 7 · 恋爱的感觉",
+        "url": "https://www.bilibili.com/video/BV1jL41147s5/",
+        "date": "2021-09-25",
+        "daily": true
+      },
+      {
+        "label": "Day 8 · 相遇的那天",
+        "url": "https://www.bilibili.com/video/BV1F44y187sS/",
+        "date": "2021-09-26",
+        "daily": true
+      },
+      {
+        "label": "SFS 成员参赛合集",
+        "url": "https://www.bilibili.com/video/BV1RP4y187tb/",
+        "date": "2021-10-14"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "huayu21-0-4",
+        "title": "emmm",
+        "credits": [
+          "龙泉2333"
+        ],
+        "result": {
+          "status": "未入围",
+          "day": "0",
+          "eventDate": "2021-09-17",
+          "listOrder": "4"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-0-7",
+        "title": "花海-夏日无法留住的爱",
+        "credits": [
+          "sunset丶"
+        ],
+        "result": {
+          "status": "未入围",
+          "day": "0",
+          "eventDate": "2021-09-17",
+          "listOrder": "7"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-1-2",
+        "title": "夜色",
+        "credits": [
+          "月见"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "1",
+          "eventDate": "2021-09-19",
+          "listOrder": "2"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-1-4",
+        "title": "内浦市结丘虹之音学园文艺演出录像",
+        "credits": [
+          "ときめき戦士"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "1",
+          "eventDate": "2021-09-19",
+          "listOrder": "4"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-1-5",
+        "title": "猴子打架舞",
+        "credits": [
+          "简州熊猫"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "1",
+          "eventDate": "2021-09-19",
+          "listOrder": "5"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-4-1",
+        "title": "饕餮",
+        "credits": [
+          "乔雨_"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2021-09-22",
+          "listOrder": "1"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-4-2",
+        "title": "耳盲",
+        "credits": [
+          "幽灵mini"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "4",
+          "eventDate": "2021-09-22",
+          "listOrder": "2"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-5-3",
+        "title": "多情种",
+        "credits": [
+          "醒山邪"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "eventDate": "2021-09-23",
+          "listOrder": "3"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-5-4",
+        "title": "夏至未至",
+        "credits": [
+          "白给四人"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "eventDate": "2021-09-23",
+          "listOrder": "4"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-5-5",
+        "title": "天&晴",
+        "credits": [
+          "我这就夏海"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "5",
+          "eventDate": "2021-09-23",
+          "listOrder": "5"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-6-1",
+        "title": "我怀念的",
+        "credits": [
+          "F31gu0"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "eventDate": "2021-09-24",
+          "listOrder": "1"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-6-2",
+        "title": "逝去的夏日，不变的恋情",
+        "credits": [
+          "碳化猫"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "eventDate": "2021-09-24",
+          "listOrder": "2"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-6-4",
+        "title": "请记住这个如繁星的我",
+        "credits": [
+          "板鸭"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "eventDate": "2021-09-24",
+          "listOrder": "4"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-6-5",
+        "title": "降落的樱",
+        "credits": [
+          "三木千代"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "eventDate": "2021-09-24",
+          "listOrder": "5"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-6-6",
+        "title": "爱意随风起，风起意难平",
+        "credits": [
+          "心形の糖"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "6",
+          "eventDate": "2021-09-24",
+          "listOrder": "6",
+          "rank": 15
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-7-1",
+        "title": "我想要甜甜的恋爱",
+        "credits": [
+          "HUANG-HJ"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2021-09-25",
+          "listOrder": "1"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-7-3",
+        "title": "“as the moon,so beautiful”",
+        "credits": [
+          "rrrrrrrrrice"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2021-09-25",
+          "listOrder": "3"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-7-4",
+        "title": "逃",
+        "credits": [
+          "银子茶坊"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2021-09-25",
+          "listOrder": "4"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-7-5",
+        "title": "我喜欢你，无法形容",
+        "credits": [
+          "一只不会取名字的朱"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "7",
+          "eventDate": "2021-09-25",
+          "listOrder": "5"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      },
+      {
+        "slot": "huayu21-8-5",
+        "title": "起风了",
+        "credits": [
+          "江沐涵"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "8",
+          "eventDate": "2021-09-26",
+          "listOrder": "5"
+        },
+        "note": "主办方节目单，待核独立投稿或展映时间。"
+      }
+    ]
+  }
+}

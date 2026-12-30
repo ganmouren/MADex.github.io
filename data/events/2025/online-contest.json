@@ -1,0 +1,32 @@
+{
+  "AMV France Online Contest 2025": {
+    "start": "",
+    "end": "2025-12-07",
+    "periodLabel": "截稿",
+    "slug": "online-contest",
+    "series": "AMV France Online Contest",
+    "intro": "AMV France 的匿名线上比赛，评委排名与观众投票分开公布。",
+    "subtitle": "",
+    "organizer": "AMV France",
+    "description": "主办方匿名展映 14 部作品，公布评委排名和观众投票结果。按每位观众的投票顺序计分，同票数可得到不同的分数。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.amv-france.com/fr/contest/61"
+      },
+      {
+        "label": "官方排名与作品",
+        "url": "https://www.amv-france.com/fr/contest/61/result"
+      },
+      {
+        "label": "观众投票",
+        "url": "https://www.amv-france.com/fr/contest/61/votes"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

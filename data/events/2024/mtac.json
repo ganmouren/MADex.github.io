@@ -1,0 +1,25 @@
+{
+  "MTAC AMV Contest 2024": {
+    "start": "2024-03-29",
+    "end": "2024-03-31",
+    "periodLabel": "漫展会期",
+    "slug": "mtac",
+    "series": "MTAC AMV Contest",
+    "intro": "MTAC 在纳什维尔举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "MTAC",
+    "description": "征稿截止日为 2024-02-25。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/10/26/mtac-2024-amv-wettbewerb/",
+        "date": "2023-10-26"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

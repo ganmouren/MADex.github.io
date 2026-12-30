@@ -1,0 +1,25 @@
+{
+  "DeDeCo AMV Contest 2026": {
+    "start": "2026-02-13",
+    "end": "2026-02-15",
+    "periodLabel": "漫展会期",
+    "slug": "dedeco",
+    "series": "DeDeCo AMV Contest",
+    "intro": "德累斯顿 DeDeCo 在动漫展期间举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "DeDeCo",
+    "description": "本届接受已经发表的作品，但不得曾在其他比赛获奖。成片时长须在 1 分钟至 3 分 30 秒之间。2 月 2 日截止投稿。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2025/09/18/dedeco-2026-amv-wettbewerb/",
+        "date": "2025-09-18"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "作品评选",
+    "scope": ""
+  }
+}

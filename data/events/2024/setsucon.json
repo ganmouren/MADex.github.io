@@ -1,0 +1,45 @@
+{
+  "Setsucon AMV Contest 2024": {
+    "start": "2024-02-02",
+    "end": "2024-02-04",
+    "periodLabel": "漫展会期",
+    "slug": "setsucon",
+    "series": "Setsucon AMV Contest",
+    "intro": "Setsucon 在宾夕法尼亚州阿尔图纳举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Setsucon",
+    "description": "征稿截止日为 2023-12-08。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/10/12/setsucon-2024-amv-wettbewerb/",
+        "date": "2023-10-12"
+      },
+      {
+        "label": "官方历届获奖名单 · 2024",
+        "url": "https://setsucon.com/programming/amv-contest/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-35682d1ee3b281a",
+        "title": "Love, Death, Chainsaw Man!",
+        "credits": [
+          "Yo CD"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Action"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

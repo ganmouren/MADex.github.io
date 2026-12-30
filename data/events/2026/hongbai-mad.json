@@ -1,0 +1,331 @@
+{
+  "红白 MAD 合战 2026": {
+    "start": "2026-10-04",
+    "end": "2026-11-28",
+    "periodLabel": "征稿",
+    "matches": [
+      {
+        "day": "第 1 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "青春印记",
+            "author": "mjm",
+            "group": "红组 · 中飞院",
+            "workId": "BV1LXCwzoEtK"
+          }
+        ],
+        "right": [
+          {
+            "title": "爱满溢的花束",
+            "author": "ASUKA",
+            "group": "白组 · 中飞院",
+            "workId": "BV17UCwz8EEn"
+          }
+        ]
+      },
+      {
+        "day": "第 2 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "乱春",
+            "author": "韵水",
+            "group": "红组 · 川传",
+            "workId": "BV1o2kUzWEen"
+          }
+        ],
+        "right": [
+          {
+            "title": "啊 若能再次与你相遇",
+            "author": "染",
+            "group": "白组 · 西交"
+          }
+        ]
+      },
+      {
+        "day": "第 3 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "宿命轮回",
+            "author": "归幌",
+            "group": "红组 · 西油"
+          }
+        ],
+        "right": [
+          {
+            "title": "黄金魔女的AB测试",
+            "author": "混乱的黑暗233",
+            "group": "白组 · 西交",
+            "workId": "BV12cCgzeEQp"
+          }
+        ]
+      },
+      {
+        "day": "第 4 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "独白",
+            "author": "温书楠",
+            "group": "红组 · 西交",
+            "workId": "BV18sCPz9ESx"
+          }
+        ],
+        "right": [
+          {
+            "title": "别恋",
+            "author": "不习惯",
+            "group": "白组 · 中飞院"
+          }
+        ]
+      },
+      {
+        "day": "第 5 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "现在那边是几点",
+            "author": "罗马尼",
+            "group": "红组 · 西财",
+            "workId": "BV1U4CwzyEua"
+          }
+        ],
+        "right": [
+          {
+            "title": "爱意",
+            "author": "木棉",
+            "group": "白组 · 中飞院",
+            "workId": "BV1L6kYzVEx1"
+          }
+        ]
+      },
+      {
+        "day": "第 6 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "献给2025",
+            "author": "药丸酱QZ",
+            "group": "红组 · 西交",
+            "workId": "BV1xaCwz3E8Q"
+          }
+        ],
+        "right": [
+          {
+            "title": "谨以此纪念学生时代",
+            "author": "星辰",
+            "group": "白组 · 川师"
+          }
+        ]
+      },
+      {
+        "day": "第 7 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "恨意之爱",
+            "author": "夏-物自猫KARMA",
+            "group": "红组 · 电科"
+          }
+        ],
+        "right": [
+          {
+            "title": "SAKURA STORY",
+            "author": "鲜血与荣耀",
+            "group": "白组 · 重理",
+            "workId": "BV1xxkxzzEWR"
+          }
+        ]
+      },
+      {
+        "day": "第 8 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "If I Know It Was A Dream",
+            "author": "namui",
+            "group": "红组 · 成理"
+          }
+        ],
+        "right": [
+          {
+            "title": "再会",
+            "author": "LEVI_凌",
+            "group": "白组 · 成信大"
+          }
+        ]
+      },
+      {
+        "day": "第 9 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "致美好的明天",
+            "author": "多汁多汁堕炙酱",
+            "group": "红组 · 成信大",
+            "workId": "BV1zxkQzvEaZ"
+          }
+        ],
+        "right": [
+          {
+            "title": "天谴圣物",
+            "author": "BEBOO",
+            "group": "白组 · 中飞院",
+            "workId": "BV1yaCwz3Emp"
+          }
+        ]
+      },
+      {
+        "day": "第 10 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "匙ノ咒",
+            "author": "米娅MIYA",
+            "group": "红组 · 北二外成都附中",
+            "programmeOnly": true,
+            "programmeNote": "手书 · 节目单",
+            "publicURL": "https://www.bilibili.com/video/BV1FgkezXEQo/"
+          }
+        ],
+        "right": [
+          {
+            "title": "你定格在我生命中最美丽的时刻",
+            "author": "Avoid啊",
+            "group": "白组 · MAD ⑨课"
+          }
+        ]
+      },
+      {
+        "day": "第 11 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "“R” Message.",
+            "author": "TXAY",
+            "group": "红组 · 西油",
+            "workId": "BV1dVCwzWEKh"
+          }
+        ],
+        "right": [
+          {
+            "title": "那些年",
+            "author": "来夏",
+            "group": "白组 · 西交",
+            "workId": "BV1JXCKzVEJ8"
+          }
+        ]
+      },
+      {
+        "day": "第 12 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "Annihilate",
+            "author": "皮小羊",
+            "group": "红组 · 中飞院",
+            "workId": "BV1eVCwzWExA"
+          }
+        ],
+        "right": [
+          {
+            "title": "八千代の存活千年",
+            "author": "伤沽",
+            "group": "白组 · 成信大",
+            "workId": "BV1svCwzuEPZ"
+          }
+        ]
+      },
+      {
+        "day": "第 13 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "小孩",
+            "author": "字御",
+            "group": "红组 · 川大",
+            "workId": "BV1QJCwzJEpA"
+          }
+        ],
+        "right": [
+          {
+            "title": "残锈旧梦",
+            "author": "黒川_KUROKAWA",
+            "group": "白组 · HOVER MAD TEAM",
+            "workId": "BV17kCuzmEcU"
+          }
+        ]
+      },
+      {
+        "day": "第 14 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "有朝一日与樱花路",
+            "author": "青鸟",
+            "group": "红组 · 成信大",
+            "workId": "BV1BPC3zHEiC"
+          }
+        ],
+        "right": [
+          {
+            "title": "漫拾旧音",
+            "author": "阿木AMUOI",
+            "group": "白组 · 中飞院",
+            "workId": "BV1y9CczTELd"
+          }
+        ]
+      },
+      {
+        "day": "第 15 场",
+        "eventDate": "2026-12-05",
+        "left": [
+          {
+            "title": "师者匠心",
+            "author": "一只老法克",
+            "group": "红组 · 西油",
+            "workId": "BV11TCgz8ErZ"
+          }
+        ],
+        "right": [
+          {
+            "title": "做完这个mad就去死",
+            "author": "洛潇叶",
+            "group": "白组 · 蓬莱电机",
+            "workId": "BV18pCwz7EkE"
+          }
+        ]
+      }
+    ],
+    "slug": "hongbai-mad",
+    "series": "红白 MAD 合战",
+    "intro": "蓬萊電機发起的 MAD 合战，近年与成都高校联办，设有线下放映和评选。",
+    "subtitle": "第 30 回 · 暨第五届成都高校 MAD 合战",
+    "organizer": "蓬莱电机 MAD TEAM",
+    "description": "本届与第五届成都高校 MAD 合战联办，12 月 5 日在成都线下放映。蓬莱电机 MAD TEAM 主办，HOVER MAD TEAM 与 InFinite Team 协办。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2026/10/1791091246-19e2e973323b6d39dfaf5635b7035139485450109.webp",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/1254875996677472259",
+        "date": "2026-10-04"
+      },
+      {
+        "label": "麦德工坊转载",
+        "url": "https://madproducer.cn/archives/2743",
+        "date": "2026-10-04"
+      },
+      {
+        "label": "场地变更",
+        "url": "https://www.bilibili.com/opus/1276568171400134662",
+        "date": "2026-12-01"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "分组对战",
+    "scope": "按第 30 回节目单排列，共 15 场。左侧为红组，右侧为白组。"
+  }
+}

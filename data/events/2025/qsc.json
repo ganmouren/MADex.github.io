@@ -1,0 +1,462 @@
+{
+  "QG SOLO MAD CONTEST 2025": {
+    "start": "2025-02-01",
+    "end": "2025-04-30",
+    "periodLabel": "征稿",
+    "matches": [
+      {
+        "day": "Day 1",
+        "group": "AMV",
+        "round": "1",
+        "winner": "left",
+        "eventDate": "2025-05-16",
+        "left": [
+          {
+            "title": "绛宇星漩",
+            "author": "滚筒玉米饭 & 凉鸢Mivuskite",
+            "group": "AMV",
+            "workId": "BV1E5VazgEQK"
+          }
+        ],
+        "right": [
+          {
+            "title": "CA(R)THODE",
+            "author": "逸凡zed",
+            "group": "AMV",
+            "workId": "BV1Y25AzUEqR"
+          }
+        ]
+      },
+      {
+        "day": "Day 1",
+        "round": "2",
+        "winner": "left",
+        "eventDate": "2025-05-16",
+        "left": [
+          {
+            "title": "歌虽无形",
+            "author": "笃向DREA",
+            "group": "AMV",
+            "workId": "BV1zi5NzPEVc"
+          }
+        ],
+        "right": [
+          {
+            "title": "地狱之歌",
+            "author": "黒川_kurokawa",
+            "group": "ASMV",
+            "workId": "BV1GT5AzjEu4"
+          }
+        ]
+      },
+      {
+        "day": "Day 1",
+        "group": "AMV",
+        "round": "3",
+        "winner": "right",
+        "eventDate": "2025-05-16",
+        "left": [
+          {
+            "title": "剑之道",
+            "author": "hiyou22_く",
+            "group": "AMV",
+            "workId": "BV1YSVYzNEJy"
+          }
+        ],
+        "right": [
+          {
+            "title": "蓝毛青梅和偷腥猫",
+            "author": "风不会停息__",
+            "group": "AMV",
+            "workId": "BV1fd5PzhEE1"
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "group": "AMV",
+        "round": "1",
+        "winner": "right",
+        "eventDate": "2025-05-17",
+        "left": [
+          {
+            "title": "BACK FROM THE DEAD",
+            "author": "雪下残樱",
+            "group": "AMV"
+          }
+        ],
+        "right": [
+          {
+            "title": "Asteroid",
+            "author": "厚多支士",
+            "group": "AMV"
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "round": "2",
+        "winner": "right",
+        "eventDate": "2025-05-17",
+        "left": [
+          {
+            "title": "燃烧吧！今夏",
+            "author": "尘垢",
+            "group": "ASMV",
+            "workId": "BV19g5TzfE9d"
+          }
+        ],
+        "right": [
+          {
+            "title": "我们仰望着同一片天空",
+            "author": "喜多郁代-SAMA",
+            "group": "AMV",
+            "workId": "BV1A35Kz3EMr"
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "round": "3",
+        "winner": "left",
+        "eventDate": "2025-05-17",
+        "left": [
+          {
+            "title": "无条件",
+            "author": "恪-kE",
+            "group": "ASMV",
+            "workId": "BV1bFVeztEyH"
+          }
+        ],
+        "right": [
+          {
+            "title": "SPIRAL",
+            "author": "天地正气浩存",
+            "group": "AMV",
+            "workId": "BV1sc5PzuErq"
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "group": "ASMV",
+        "round": "1",
+        "winner": "left",
+        "eventDate": "2025-05-18",
+        "left": [
+          {
+            "title": "飞天之剑，为谁而执",
+            "author": "ZARZARD_",
+            "group": "ASMV",
+            "workId": "BV1UJVYzREsX"
+          }
+        ],
+        "right": [
+          {
+            "title": "糸",
+            "author": "blue_cage",
+            "group": "ASMV",
+            "workId": "BV1245uzdEH4"
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "group": "ASMV",
+        "round": "2",
+        "winner": "right",
+        "eventDate": "2025-05-18",
+        "left": [
+          {
+            "title": "我的创作理由",
+            "author": "春宵Zzz_",
+            "group": "ASMV",
+            "workId": "BV1EwVdziEgL"
+          }
+        ],
+        "right": [
+          {
+            "title": "遗失的时间",
+            "author": "夜寂无影",
+            "group": "ASMV"
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "group": "AMV",
+        "round": "3",
+        "winner": "left",
+        "eventDate": "2025-05-18",
+        "left": [
+          {
+            "title": "记录者2",
+            "author": "青须_BeArd",
+            "group": "AMV",
+            "workId": "BV1R553zkELn"
+          }
+        ],
+        "right": [
+          {
+            "title": "what is LOVE",
+            "author": "灬Asuka灬",
+            "group": "AMV",
+            "workId": "BV14PVezREdi"
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "round": "1",
+        "winner": "left",
+        "eventDate": "2025-05-19",
+        "left": [
+          {
+            "title": "折镜的交影",
+            "author": "秋叶颜Akiyoru",
+            "group": "AMV",
+            "workId": "BV1JJ5MzkEHA"
+          }
+        ],
+        "right": [
+          {
+            "title": "绯刀染血，我佛慈悲",
+            "author": "_表表表面_",
+            "group": "ASMV",
+            "workId": "BV1isE9z6ET7"
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "group": "ASMV",
+        "round": "2",
+        "winner": "left",
+        "eventDate": "2025-05-19",
+        "left": [
+          {
+            "title": "飞鸟来信",
+            "author": "御鹿YLU",
+            "group": "ASMV",
+            "workId": "BV1ya5TzyEPr"
+          }
+        ],
+        "right": [
+          {
+            "title": "雪舞",
+            "author": "菲多莉",
+            "group": "ASMV",
+            "workId": "BV1KKVezsE5C"
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "round": "3",
+        "winner": "left",
+        "eventDate": "2025-05-19",
+        "left": [
+          {
+            "title": "我们与过去永不重逢",
+            "author": "一与孤",
+            "group": "ASMV",
+            "workId": "BV1L7GdzaEqc"
+          }
+        ],
+        "right": [
+          {
+            "title": "反乌托邦",
+            "author": "sk队长",
+            "group": "AMV",
+            "workId": "BV1JHVezVELA"
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "group": "AMV",
+        "round": "1",
+        "winner": "left",
+        "eventDate": "2025-05-20",
+        "left": [
+          {
+            "title": "微光之下",
+            "author": "猫德oxo",
+            "group": "AMV",
+            "workId": "BV1eSVYzNEg2"
+          }
+        ],
+        "right": [
+          {
+            "title": "练练音效",
+            "author": "栗子冲击波",
+            "group": "AMV",
+            "workId": "BV13vVezeE3n"
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "group": "ASMV",
+        "round": "2",
+        "winner": "left",
+        "eventDate": "2025-05-20",
+        "left": [
+          {
+            "title": "我想对你说，却害怕都说错",
+            "author": "五块钱的洗衣机",
+            "group": "ASMV",
+            "workId": "BV1GnEfzUE18"
+          }
+        ],
+        "right": [
+          {
+            "title": "戒烟",
+            "author": "青泽乡风真",
+            "group": "ASMV",
+            "workId": "BV1Rp5LzXENo"
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "group": "AMV",
+        "round": "3",
+        "winner": "right",
+        "eventDate": "2025-05-20",
+        "left": [
+          {
+            "title": "波奇酱找主唱",
+            "author": "五河士士士织",
+            "group": "AMV",
+            "workId": "BV14f5Az6EmA"
+          }
+        ],
+        "right": [
+          {
+            "title": "Not over",
+            "author": "鲸の落か",
+            "group": "AMV",
+            "workId": "BV1VSVYzKEPD"
+          }
+        ]
+      }
+    ],
+    "slug": "qsc",
+    "series": "QG SOLO MAD CONTEST",
+    "intro": "QG MAD CLUB 举办的个人对战赛，简称 QSC。入围者两两配对，由观众投票决定各场胜负，分赛道的名次另行评定。",
+    "subtitle": "第一届",
+    "organizer": "QG MAD CLUB",
+    "description": "第一届共收到 56 部作品，30 部入围。五天共 15 场对决，观众投票决定每场胜负。AMV 和 ASMV 两条赛道另由评委评出前三名和最佳新人。",
+    "logo": "https://i0.hdslb.com/bfs/article/7ddf3d48f409e4a711c23c727a6cdb7e3493086890035344.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/1017453704907849731",
+        "date": "2025-01-01"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/1072745391616688169",
+        "date": "2025-05-30"
+      },
+      {
+        "label": "分赛道结果与单场胜者",
+        "url": "https://madproducer.cn/archives/2023",
+        "date": "2025-06-02"
+      }
+    ],
+    "collections": [
+      {
+        "label": "QSC 2025 入围合集 · 全五日",
+        "url": "https://space.bilibili.com/3493086890035344/lists/5439277?type=season"
+      },
+      {
+        "label": "第一日",
+        "url": "https://www.bilibili.com/video/BV12sE1zBEzp/",
+        "date": "2025-05-16",
+        "daily": true
+      },
+      {
+        "label": "第二日",
+        "url": "https://www.bilibili.com/video/BV1gsE4zdEHL/",
+        "date": "2025-05-17",
+        "daily": true
+      },
+      {
+        "label": "第三日",
+        "url": "https://www.bilibili.com/video/BV1g8EbzcEgH/",
+        "date": "2025-05-18",
+        "daily": true
+      },
+      {
+        "label": "第四日",
+        "url": "https://www.bilibili.com/video/BV1KvJGz2E72/",
+        "date": "2025-05-19",
+        "daily": true
+      },
+      {
+        "label": "第五日",
+        "url": "https://www.bilibili.com/video/BV13LEoz5E1n/",
+        "date": "2025-05-20",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "matches",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "qsc-25-aafbfa7dad22",
+        "title": "BACK FROM THE DEAD",
+        "credits": [
+          "雪下残樱"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 2",
+          "group": "AMV",
+          "eventDate": "2025-05-17",
+          "result": "负",
+          "opponent": "厚多支士",
+          "round": "1"
+        },
+        "note": ""
+      },
+      {
+        "slot": "qsc-25-4554cb1f56f9",
+        "title": "Asteroid",
+        "credits": [
+          "厚多支士"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 2",
+          "group": "AMV",
+          "eventDate": "2025-05-17",
+          "result": "胜",
+          "opponent": "雪下残樱",
+          "round": "1"
+        },
+        "note": ""
+      },
+      {
+        "slot": "qsc-25-d77b51163035",
+        "title": "遗失的时间",
+        "credits": [
+          "夜寂无影"
+        ],
+        "result": {
+          "status": "入围",
+          "day": "Day 3",
+          "group": "ASMV",
+          "eventDate": "2025-05-18",
+          "result": "胜",
+          "opponent": "春宵Zzz_",
+          "round": "2"
+        },
+        "note": ""
+      }
+    ]
+  }
+}

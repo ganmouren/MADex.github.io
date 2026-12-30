@@ -1,0 +1,130 @@
+{
+  "Anime Detour AMV Contest 2024": {
+    "start": "2024-03-29",
+    "end": "2024-03-31",
+    "periodLabel": "漫展会期",
+    "slug": "anime-detour",
+    "series": "Anime Detour AMV Contest",
+    "intro": "Anime Detour 在明尼阿波利斯举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Detour",
+    "description": "原征稿公告将截止日期定为 2024-03-01。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "赛事负责人公布的入围与获奖名单",
+        "url": "https://www.reddit.com/r/amv/comments/1bxejt5",
+        "date": "2024-04-06"
+      },
+      {
+        "label": "历年会期记录",
+        "url": "https://www.animedetour.com/history/"
+      },
+      {
+        "label": "赛事负责人征稿",
+        "url": "https://www.reddit.com/r/amv/comments/1aceumr",
+        "date": "2024-01-27"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-0f14bf54365fca1",
+        "title": "Signal Lost",
+        "credits": [
+          "Silvercoat"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-a2440cee6addc64",
+        "title": "Demon Slayer AMV",
+        "credits": [
+          "Dinky Donk"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-89c30cff6641a79",
+        "title": "Pokémon Vacation",
+        "credits": [
+          "Hilovids"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-9fa0123753a12e2",
+        "title": "Good in Red",
+        "credits": [
+          "bilbo bargains"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-ffe366d8404d35f",
+        "title": "Unlimited",
+        "credits": [
+          "AltruisticCrono"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "“Glow Up” Theme Award"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-57f94da4384d8e3",
+        "title": "Just One Life to Take",
+        "credits": [
+          "Benike"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-9a6caeb32e5e8dd",
+        "title": "Ed's Claymation",
+        "credits": [
+          "Drohack"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Judge’s Choice"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-746ca7b0f522e42",
+        "title": "Run Away With Me",
+        "credits": [
+          "Lord Rae"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

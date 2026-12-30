@@ -1,0 +1,25 @@
+{
+  "Otakon AMV Contest 2024": {
+    "start": "2024-08-02",
+    "end": "2024-08-04",
+    "periodLabel": "漫展会期",
+    "slug": "otakon",
+    "series": "Otakon AMV Contest",
+    "intro": "Otakon 在华盛顿特区举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Otakon",
+    "description": "征稿截止日为 2024-06-24。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/05/16/otakon-2024-amv-wettbewerb/",
+        "date": "2024-05-16"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

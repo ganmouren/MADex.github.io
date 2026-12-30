@@ -1,0 +1,34 @@
+{
+  "SFS IC 2023": {
+    "start": "2023-06-21",
+    "end": "2023-06-26",
+    "periodLabel": "比赛",
+    "slug": "sfs-ic",
+    "series": "SFS IC",
+    "intro": "Still Fantasy Studio 举办的限时 AMV 比赛，参赛者从赛时公布的曲目中选曲创作。",
+    "subtitle": "第二届 · 刀马旦",
+    "organizer": "Still Fantasy Studio",
+    "description": "第二届「刀马旦」按北京时间 6 月 21 日 23:59 起计，至 26 日 23:59 截稿。官号分别发布先行和正式宣传片。",
+    "logo": "https://i1.hdslb.com/bfs/archive/983fb799adf67d1a5521989b340088d6ada41ef7.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/795050003526582375"
+      },
+      {
+        "label": "先行宣传片",
+        "url": "https://www.bilibili.com/video/BV1To4y1u7rx/",
+        "date": "2023-06-02"
+      },
+      {
+        "label": "正式宣传片",
+        "url": "https://www.bilibili.com/video/BV13j411X7y4/",
+        "date": "2023-06-16"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

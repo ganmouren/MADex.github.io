@@ -1,0 +1,25 @@
+{
+  "San Japan AMV Contest 2024": {
+    "start": "2024-08-30",
+    "end": "2024-09-01",
+    "periodLabel": "漫展会期",
+    "slug": "san-japan",
+    "series": "San Japan AMV Contest",
+    "intro": "San Japan 在圣安东尼奥举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "San Japan",
+    "description": "征稿截止日为 2024-08-01。",
+    "logo": "https://www.eventeny.com/event-pics/83351-cover-1g2xdkl2wqhv1709656224-1200.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/07/11/san-japan-2024-amv-wettbewerb/",
+        "date": "2024-07-11"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

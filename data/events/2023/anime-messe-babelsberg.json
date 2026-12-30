@@ -1,0 +1,29 @@
+{
+  "Anime Messe Babelsberg AMV Contest 2023": {
+    "start": "2023-07-21",
+    "end": "2023-07-23",
+    "periodLabel": "漫展会期",
+    "slug": "anime-messe-babelsberg",
+    "series": "Anime Messe Babelsberg AMV Contest",
+    "intro": "Anime Messe Babelsberg 在德国波茨坦举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "Anime Messe Babelsberg",
+    "description": "交稿截止日期为 7 月 14 日。首映组和公开组分别评选前三名，首映组另设评委奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/05/21/anime-messe-babelsberg-2023-amv-wettbewerb/",
+        "date": "2023-05-21"
+      },
+      {
+        "label": "主办方章程和赛果",
+        "url": "https://www.animemesse.de/programm/108/AMV-Wettbewerb"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

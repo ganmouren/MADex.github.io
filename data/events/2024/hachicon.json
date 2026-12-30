@@ -1,0 +1,25 @@
+{
+  "HachiCon AMV Contest 2024": {
+    "start": "2024-08-09",
+    "end": "2024-08-10",
+    "periodLabel": "漫展会期",
+    "slug": "hachicon",
+    "series": "HachiCon AMV Contest",
+    "intro": "HachiCon 在盐湖城举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "HachiCon",
+    "description": "征稿截止日为 2024-07-24。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/07/04/hachicon-2024-amv-wettbewerb/",
+        "date": "2024-07-04"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "EAC MAD 大赛 2024": {
+    "start": "2024-01-01",
+    "end": "2024-07-15",
+    "periodLabel": "征稿",
+    "slug": "eac",
+    "series": "EAC MAD 大赛",
+    "intro": "日食组举办的 MAD 大赛，接受不同风格的作品，按终审成绩排名并评选单项奖。",
+    "subtitle": "第一届 · Eclipse Amv Contest",
+    "organizer": "Eclipse Mad Club",
+    "description": "首届 Eclipse AMV Contest 由日食组主办。最终榜单按投稿时的作品名与署名公布 37 个名次，另设单项奖。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/05/9ed225f65ef5823ba5acc838db1d11c31447804600-e1716436985961.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/read/cv33218113/"
+      },
+      {
+        "label": "赛制与时间",
+        "url": "https://madproducer.cn/archives/196"
+      },
+      {
+        "label": "最终排名",
+        "url": "https://madproducer.cn/archives/643",
+        "date": "2024-08-08"
+      },
+      {
+        "label": "完整赛果表",
+        "url": "https://madproducer.cn/wp-content/uploads/2024/08/1742034970-1723106038-IMG_5278-scaled.webp"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "排名赛",
+    "scope": "主办方总榜及可核实的独立投稿。",
+    "pending": [
+      {
+        "slot": "list-eac-24-3",
+        "title": "杀死比赛",
+        "credits": [
+          "V7er"
+        ],
+        "result": {
+          "rank": 3,
+          "awards": [
+            "最佳合成特效"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-4",
+        "title": "黄金数",
+        "credits": [
+          "wry"
+        ],
+        "result": {
+          "rank": 4
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-5",
+        "title": "eac终",
+        "credits": [
+          "lilkyo"
+        ],
+        "result": {
+          "rank": 5
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-7",
+        "title": "雏菊",
+        "credits": [
+          "T1DE"
+        ],
+        "result": {
+          "rank": 7
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-8",
+        "title": "Endless",
+        "credits": [
+          "暗中线"
+        ],
+        "result": {
+          "rank": 8
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-10",
+        "title": "Pipe Down1 比赛版",
+        "credits": [
+          "Wodima"
+        ],
+        "result": {
+          "rank": 10
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-11",
+        "title": "CKCS--Hover Mad Team",
+        "credits": [
+          "CKCS--Hover Mad Team"
+        ],
+        "result": {
+          "rank": 11
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-12",
+        "title": "Equinox 1",
+        "credits": [
+          "0725"
+        ],
+        "result": {
+          "rank": 12,
+          "awards": [
+            "最佳分镜"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-13",
+        "title": "Panzi的作品",
+        "credits": [
+          "盘子"
+        ],
+        "result": {
+          "rank": 13
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-14",
+        "title": "编号0625",
+        "credits": [
+          "Njla奈嘉"
+        ],
+        "result": {
+          "rank": 14
+        },
+        "note": "赛果图片中部分字形较小，原署名或题名待作者投稿复核。"
+      },
+      {
+        "slot": "list-eac-24-15",
+        "title": "一个flowww",
+        "credits": [
+          "鬼脸杀手肚狼忌"
+        ],
+        "result": {
+          "rank": 15
+        },
+        "note": "赛果图片中部分字形较小，原署名或题名待作者投稿复核。"
+      },
+      {
+        "slot": "list-eac-24-16",
+        "title": "永不停歇的旅程",
+        "credits": [
+          "ywy_夜未央"
+        ],
+        "result": {
+          "rank": 16,
+          "awards": [
+            "最佳静止"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-17",
+        "title": "野生三十 - 我要2K",
+        "credits": [
+          "是阿漠不是阿沫"
+        ],
+        "result": {
+          "rank": 17
+        },
+        "note": "赛果图片中部分字形较小，原署名或题名待作者投稿复核。"
+      },
+      {
+        "slot": "list-eac-24-18",
+        "title": "逃離城市",
+        "credits": [
+          "酷Cohiko"
+        ],
+        "result": {
+          "rank": 18
+        },
+        "note": "赛果图片中部分字形较小，原署名或题名待作者投稿复核。"
+      },
+      {
+        "slot": "list-eac-24-19",
+        "title": "sn",
+        "credits": [
+          "sn"
+        ],
+        "result": {
+          "rank": 19
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-20",
+        "title": "主催该死",
+        "credits": [
+          "ift组员mep的比赛作品"
+        ],
+        "result": {
+          "rank": 20
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-21",
+        "title": "无需争执，我们势必凯旋",
+        "credits": [
+          "小甲鱼desu"
+        ],
+        "result": {
+          "rank": 21
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-23",
+        "title": "haarlem.",
+        "credits": [
+          "别样红"
+        ],
+        "result": {
+          "rank": 23
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-24",
+        "title": "预合成 11_3",
+        "credits": [
+          "NoT1cE"
+        ],
+        "result": {
+          "rank": 24
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-26",
+        "title": "自由的大鸟",
+        "credits": [
+          "R"
+        ],
+        "result": {
+          "rank": 26
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-27",
+        "title": "献给丰川祥子的歌曲",
+        "credits": [
+          "堀白HoriShiro"
+        ],
+        "result": {
+          "rank": 27
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-28",
+        "title": "总",
+        "credits": [
+          "shlmo"
+        ],
+        "result": {
+          "rank": 28
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-29",
+        "title": "Moth To A Flame",
+        "credits": [
+          "发光发亮的小逗比"
+        ],
+        "result": {
+          "rank": 29
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-30",
+        "title": "蝉之恋——成长的足迹",
+        "credits": [
+          "雪凛SnowLin"
+        ],
+        "result": {
+          "rank": 30
+        },
+        "note": "赛果图片中部分字形较小，原署名或题名待作者投稿复核。"
+      },
+      {
+        "slot": "list-eac-24-31",
+        "title": "春来夏往，秋收冬藏",
+        "credits": [
+          "Falling-Stars_"
+        ],
+        "result": {
+          "rank": 31
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-32",
+        "title": "一生所爱",
+        "credits": [
+          "黒川kulokawa"
+        ],
+        "result": {
+          "rank": 32
+        },
+        "note": "赛果图片中部分字形较小，原署名或题名待作者投稿复核。"
+      },
+      {
+        "slot": "list-eac-24-33",
+        "title": "Will-Wow",
+        "credits": [
+          "Flyux"
+        ],
+        "result": {
+          "rank": 33
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-34",
+        "title": "霖小佳首作",
+        "credits": [
+          "霖小佳"
+        ],
+        "result": {
+          "rank": 34
+        },
+        "note": "赛果图片中部分字形较小，原署名或题名待作者投稿复核。"
+      },
+      {
+        "slot": "list-eac-24-35",
+        "title": "eac稿件",
+        "credits": [
+          "冬阳雪恋"
+        ],
+        "result": {
+          "rank": 35
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-eac-24-36",
+        "title": "守候",
+        "credits": [
+          "无畏的管"
+        ],
+        "result": {
+          "rank": 36
+        },
+        "note": "赛果图片中部分字形较小，原署名或题名待作者投稿复核。"
+      },
+      {
+        "slot": "list-eac-24-37",
+        "title": "君名_AME",
+        "credits": [
+          "奋斗的鸽子"
+        ],
+        "result": {
+          "rank": 37
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

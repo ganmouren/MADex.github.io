@@ -1,0 +1,25 @@
+{
+  "GZ IC 2020": {
+    "start": "2020-08-07",
+    "end": "2020-08-10",
+    "periodLabel": "比赛",
+    "slug": "gz-ic",
+    "series": "GZ IC",
+    "intro": "GZ MAD Club 发起的限时 MAD 制作比赛。",
+    "subtitle": "第一届",
+    "organizer": "GZ MAD Club",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv6928894/",
+        "date": "2020-07-27"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

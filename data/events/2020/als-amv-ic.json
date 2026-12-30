@@ -1,0 +1,41 @@
+{
+  "ALS AMV IC 2020": {
+    "start": "2020-05-01",
+    "end": "2020-05-03",
+    "periodLabel": "比赛",
+    "slug": "als-amv-ic",
+    "series": "ALS AMV IC",
+    "intro": "AllLiver Studio 举办的限时 AMV 比赛，按当届发布的曲包选曲。",
+    "subtitle": "第四届 · 数逃循环 Digital Escape Loop",
+    "organizer": "AllLiver Studio",
+    "description": "第四届以「数逃循环」为主题。主办方的前二十名合集中现有 18 个分 P，分 P 标题直接标出名次，第三名和第十七名暂缺。",
+    "logo": "https://i1.hdslb.com/bfs/archive/ba250f0766ef4f0232fb51e43a8bfc5ae386a6ed.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv5675396/",
+        "date": "2020-04-19"
+      },
+      {
+        "label": "宣传片",
+        "url": "https://www.bilibili.com/video/BV1e64y1M7ZP/",
+        "date": "2020-04-23"
+      },
+      {
+        "label": "预热公告",
+        "url": "https://www.bilibili.com/video/BV1si4y1t7K6/",
+        "date": "2020-04-19"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前二十名合集",
+        "url": "https://www.bilibili.com/video/BV1VZ4y1W7NK/",
+        "date": "2020-05-30"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

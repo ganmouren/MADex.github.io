@@ -1,0 +1,44 @@
+{
+  "Japan Expo AMV Contest 2026": {
+    "start": "2026-04-20",
+    "end": "2026-06-14",
+    "periodLabel": "征稿",
+    "slug": "japan-expo",
+    "series": "Japan Expo AMV Contest",
+    "intro": "由 AMV France 为法国 Japan Expo 举办。评审选出入围作品并排名，展会现场另设观众投票。",
+    "subtitle": "Conquest",
+    "organizer": "AMV France",
+    "description": "",
+    "logo": "https://www.amv-france.com/images/contest/AFFICHE-JAPAN-EXPO-2026-V1-Light.jpg",
+    "announcements": [
+      {
+        "label": "赛事公告",
+        "url": "https://www.amv-france.com/en/contest/64",
+        "date": "2026-04-20"
+      },
+      {
+        "label": "赛制与规则",
+        "url": "https://www.amv-france.com/en/contest/64/rules"
+      },
+      {
+        "label": "决赛排名与奖项",
+        "url": "https://www.amv-france.com/en/contest/64/result",
+        "date": "2026-07-13"
+      },
+      {
+        "label": "评分表",
+        "url": "https://docs.google.com/spreadsheets/d/1Nn5e97iX9yG571SZiG7Wer9CrDolPYte/edit?gid=2143718142#gid=2143718142"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围作品",
+        "url": "https://www.amv-france.com/en/contest/64/result",
+        "date": "2026-07-13"
+      }
+    ],
+    "region": "法国",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "KuroNekoCon AMV Contest 2024": {
+    "start": "2024-07-19",
+    "end": "2024-07-21",
+    "periodLabel": "漫展会期",
+    "slug": "kuronekocon",
+    "series": "KuroNekoCon AMV Contest",
+    "intro": "KuroNekoCon 在斯波坎举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "KuroNekoCon",
+    "description": "征稿截止日为 2024-07-06。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/05/23/kuronekocon-2024-amv-wettbewerb/",
+        "date": "2024-05-23"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

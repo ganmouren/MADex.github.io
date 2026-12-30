@@ -1,0 +1,50 @@
+{
+  "IMT IC 2021": {
+    "start": "",
+    "end": "",
+    "periodLabel": "比赛",
+    "slug": "imt-ic",
+    "series": "IMT IC",
+    "intro": "Initial MAD Team 举办的限时 MAD 创作比赛。",
+    "subtitle": "",
+    "organizer": "Initial MAD Team",
+    "description": "首届共收到 66 份稿件。主办方在同一投稿中发布前十名连播和二十部单片，另有 SFS 参赛成员合集。作品按分 P 顺序整理。",
+    "logo": "https://i0.hdslb.com/bfs/archive/f0607a5713bb122a6877043883ea06577af0a719.png",
+    "announcements": [
+      {
+        "label": "首届宣传片",
+        "url": "https://www.bilibili.com/video/BV1QP4y137f7/",
+        "date": "2021-12-08"
+      }
+    ],
+    "collections": [
+      {
+        "label": "SFS 组员参赛合集",
+        "url": "https://www.bilibili.com/video/BV11S4y1K7F9/",
+        "date": "2021-12-31"
+      },
+      {
+        "label": "首届前二十名合集",
+        "url": "https://www.bilibili.com/video/BV1HM4y1F7Er/",
+        "date": "2021-12-31"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1HM4y1F7Er-p16",
+        "title": "Tengoku 天国",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-12-31",
+          "section": "Dramance",
+          "listOrder": "16"
+        },
+        "note": "主办方仅列出队名 Tacos 3 viandes，个人作者待核。"
+      }
+    ]
+  }
+}

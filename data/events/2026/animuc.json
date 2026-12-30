@@ -1,0 +1,25 @@
+{
+  "aniMUC AMV Contest 2026": {
+    "start": "2026-04-10",
+    "end": "2026-04-12",
+    "periodLabel": "漫展会期",
+    "slug": "animuc",
+    "series": "aniMUC AMV Contest",
+    "intro": "aniMUC 在德国菲尔斯滕费尔德布鲁克举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "aniMUC",
+    "description": "每人最多可提交两部作品，允许已发表作品参赛，最早公开日期不得早于 2025 年 4 月 27 日。投稿于 3 月 15 日截止。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2026/02/19/animuc-2026-amv-wettbewerb/",
+        "date": "2026-02-19"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "评委及观众评选",
+    "scope": ""
+  }
+}

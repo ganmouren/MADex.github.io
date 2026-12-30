@@ -1,0 +1,264 @@
+{
+  "あなたが選ぶ静止画M@D大賞 2021": {
+    "start": "2022-01-22",
+    "end": "2022-02-06",
+    "periodLabel": "投票",
+    "slug": "mvm",
+    "series": "あなたが選ぶ静止画M@D大賞",
+    "intro": "日本静止画 MAD 年度票选。观众从前一年公开的作品中选出年度佳作，主办方另设作者榜。",
+    "subtitle": "年度静止画 MAD 票选",
+    "organizer": "baban",
+    "description": "观众从 2021 年公开的静止画 MAD 中选出喜爱的作品，2022 年投票。本页列年度作品榜，名次与票数按主办方的逐项结果保留。 当年主办方汇总页称 189 部，年度作品榜逐项列有 190 条。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "票选规则",
+        "url": "https://babanba-n.mydns.jp/mvm/2021/"
+      },
+      {
+        "label": "中国区投票",
+        "url": "https://www.bilibili.com/read/cv14938499"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://babanba-n.mydns.jp/mvm/2021/result.html"
+      }
+    ],
+    "collections": [
+      {
+        "label": "年度作品榜",
+        "url": "https://babanba-n.mydns.jp/mvm/2021/result_works.html"
+      },
+      {
+        "label": "年度作者榜",
+        "url": "https://babanba-n.mydns.jp/mvm/2021/result_creater.html"
+      }
+    ],
+    "region": "日本",
+    "format": "年度票选",
+    "scope": "保留原榜并列名次。作者榜另见主办方原表。",
+    "pending": [
+      {
+        "slot": "sm38232153",
+        "title": "【AMV/MAD】　メダリスト　【Squall】",
+        "credits": [
+          "Nanatsuki"
+        ],
+        "result": {
+          "score": "28 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 2
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "mvm-2021-028",
+        "title": "【MAD】lapis adamans（シャニマス）",
+        "credits": [
+          "大麦"
+        ],
+        "result": {
+          "score": "9 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 21
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm38643510",
+        "title": "【静止画MAD】恋と嘘　「まだあなたに恋してる」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "7 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 35
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm39798516",
+        "title": "【MAD】がんばれ同期ちゃん PV",
+        "credits": [
+          "yuu"
+        ],
+        "result": {
+          "score": "5 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 47
+        },
+        "note": "非收录类型，仅保留年度榜记录"
+      },
+      {
+        "slot": "sm39145294",
+        "title": "【静止画MAD】よふかしのうた「ふたりぼっちの特別な夜」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "3 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 66
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm39376838",
+        "title": "【静止画MAD】ホリミヤ「きっかけと出逢い」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "3 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 66
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm39407787",
+        "title": "【静止画MAD】IDOL【その淑女は偶像となる】",
+        "credits": [
+          "しもつき"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 82
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm38727559",
+        "title": "【静止画PV】14平米にスーベニア【久川凪】",
+        "credits": [
+          "ととろP"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 82
+        },
+        "note": "非收录类型，仅保留年度榜记录"
+      },
+      {
+        "slot": "sm39136583",
+        "title": "【MAD】ICHIDAIJI【ワンダーエッグ・プライオリティ】",
+        "credits": [
+          "ALINCO"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm38235718",
+        "title": "【静止画MAD】Let Me Hear【チェンソーマン】",
+        "credits": [
+          "ALINCO"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "yt-BVUt7SIkpRU",
+        "title": "【Squall】 ブルーピリオド 【MAD】",
+        "credits": [
+          "Anikii"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm38249039",
+        "title": "【静止画MAD】青のオーケストラ「始まりの音」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "yt-rDVIrcPwu9c",
+        "title": "【愛の呪い】呪術廻戦 0【MAD】",
+        "credits": [
+          "Gift"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm39408739",
+        "title": "【静止画MAD】宿敵が強さをくれる【ウマ娘シンデレラグレイ】",
+        "credits": [
+          "ぼっくり"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm39138225",
+        "title": "【MAD/AMV】最弱の英雄【この素晴らしい世界に祝福を！】",
+        "credits": [
+          "六花の王女アイリス"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "mvm-2021-173",
+        "title": "Shiny Summer~ Muisc Gril~",
+        "credits": [
+          "合作"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "mvm-2021-181",
+        "title": "【FLCL】思春期 心因性皮肤硬化症【特别的她】",
+        "credits": [
+          "好想恰汉堡包"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 114
+        },
+        "note": "待补独立投稿"
+      }
+    ]
+  }
+}

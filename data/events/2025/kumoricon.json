@@ -1,0 +1,40 @@
+{
+  "Kumoricon AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "kumoricon",
+    "series": "Kumoricon AMV Contest",
+    "intro": "美国波特兰 Kumoricon 的 AMV 比赛设观众票选的类别奖及评委特别奖。",
+    "subtitle": "",
+    "organizer": "Kumoricon",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方获奖名单与投稿链接",
+        "url": "https://www.kumoricon.org/amv-contest/2025"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "收录主办方公布的奖项及视频，另有作者明确标注的入围、非入围作品。",
+    "pending": [
+      {
+        "slot": "naend-957dfc39786f6f2f",
+        "title": "Rapid Unplanned Disassembly",
+        "credits": [
+          "Xophilarus"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Judge's Choice"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

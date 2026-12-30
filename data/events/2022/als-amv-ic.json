@@ -1,0 +1,260 @@
+{
+  "ALS AMV IC 2022": {
+    "start": "2022-06-02",
+    "end": "2022-06-05",
+    "periodLabel": "比赛",
+    "slug": "als-amv-ic",
+    "series": "ALS AMV IC",
+    "intro": "AllLiver Studio 举办的限时 AMV 比赛，按当届发布的曲包选曲。",
+    "subtitle": "第六届 · 爱与和平 Love and Peace",
+    "organizer": "AllLiver Studio",
+    "description": "",
+    "logo": "https://i2.hdslb.com/bfs/archive/86fcd6103dff2ad3327d2bcc273161e4f3c32da8.png",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/657377386426269732"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前二十名合集",
+        "url": "https://www.bilibili.com/video/BV1EN4y1G7zT/",
+        "date": "2022-06-25"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1EN4y1G7zT-p2",
+        "title": "",
+        "credits": [
+          "Glave"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 1
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p3",
+        "title": "",
+        "credits": [
+          "Selena"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 2
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p4",
+        "title": "",
+        "credits": [
+          "Shadox"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p5",
+        "title": "",
+        "credits": [
+          "DAEZX"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 4
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p6",
+        "title": "",
+        "credits": [
+          "Alarm"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 5
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p7",
+        "title": "",
+        "credits": [
+          "Jinzo"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 6
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p8",
+        "title": "",
+        "credits": [
+          "Fallout"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 7
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p9",
+        "title": "",
+        "credits": [
+          "E_01"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 8
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p10",
+        "title": "",
+        "credits": [
+          "Lyon"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 9
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p11",
+        "title": "",
+        "credits": [
+          "Courtesy"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 10
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p12",
+        "title": "",
+        "credits": [
+          "Burn"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 12
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p13",
+        "title": "",
+        "credits": [
+          "Jakeh"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 13
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p14",
+        "title": "",
+        "credits": [
+          "Kurobane"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 14
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p15",
+        "title": "",
+        "credits": [
+          "Nora Hine"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 15
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p16",
+        "title": "",
+        "credits": [
+          "XX.kuma"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 16
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p17",
+        "title": "",
+        "credits": [
+          "Min柯呀"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 17
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p18",
+        "title": "",
+        "credits": [
+          "老大爷"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 18
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p19",
+        "title": "",
+        "credits": [
+          "H²"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 19
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      },
+      {
+        "slot": "BV1EN4y1G7zT-p20",
+        "title": "",
+        "credits": [
+          "牵思木"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 20
+        },
+        "note": "主办方分 P 只列名次与署名，原题待核。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "MAD CONTEST LIVE 2022": {
+    "start": "2022-09-03",
+    "end": "2022-09-30",
+    "periodLabel": "征稿",
+    "slug": "mcl",
+    "series": "MAD CONTEST LIVE",
+    "intro": "由てんくん发起的日本 MAD 与 AMV 比赛，作者向 YouTube 投稿，评委分组打分。不同届次的组别以当年公告为准。",
+    "subtitle": "第6届",
+    "organizer": "てんくん",
+    "description": "第六届分单一题材、多题材和静止画三组。每人限一稿，旧作、合作、已参加其他比赛的作品均可参赛。评分包括选曲、构成、技术和个人偏好。不同组别的侧重点各异，单一题材组的选曲占 40 分，多题材组的构成占 50 分，静止画组的技术占 40 分。",
+    "logo": "https://i.ytimg.com/vi/2wiM1mswZ6o/hqdefault.jpg",
+    "announcements": [
+      {
+        "label": "主办方赛事介绍",
+        "url": "https://mcl-mad-contest-live.webnode.jp/"
+      },
+      {
+        "label": "第六届单一作品组投稿",
+        "url": "https://www.nicovideo.jp/watch/sm41155711"
+      },
+      {
+        "label": "主办方征稿与评分规则",
+        "url": "https://www.youtube.com/watch?v=2wiM1mswZ6o",
+        "date": "2022-09-03"
+      }
+    ],
+    "collections": [
+      {
+        "label": "单一题材组参赛片单",
+        "url": "https://www.youtube.com/playlist?list=PLZ0Z8nLlduPooSSu1b3AyqpeVnZVP2Swp"
+      },
+      {
+        "label": "多题材组参赛片单",
+        "url": "https://www.youtube.com/playlist?list=PLZ0Z8nLlduPrW-FLVBa3f2E70clShSnlt"
+      },
+      {
+        "label": "静止画组参赛片单",
+        "url": "https://www.youtube.com/playlist?list=PLZ0Z8nLlduPqU5cgsH4vUrmHARFtar9e4"
+      },
+      {
+        "label": "单一题材组预选",
+        "url": "https://www.youtube.com/watch?v=OZqJaLpYgA0",
+        "date": "2022-10-23"
+      },
+      {
+        "label": "多题材组及静止画组预选",
+        "url": "https://www.youtube.com/watch?v=8s6x_qj8Oto",
+        "date": "2022-10-23"
+      },
+      {
+        "label": "决选与结果公布",
+        "url": "https://www.youtube.com/watch?v=x1Mdop4VJdM",
+        "date": "2022-10-23"
+      }
+    ],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "按主办方完整片单和作者本人参赛说明核对，保留可确认的分组及已公开名次。",
+    "pending": [
+      {
+        "slot": "sm41114059",
+        "title": "MAD『BLEACH 千年血戦篇』 OPインチキ版",
+        "credits": [
+          "yuu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "静止画组",
+          "dateZone": "Asia/Tokyo"
+        },
+        "note": "作者指向的 Niconico 完整版已删除，YouTube 现存对比版。"
+      }
+    ]
+  }
+}

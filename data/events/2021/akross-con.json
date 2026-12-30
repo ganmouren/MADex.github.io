@@ -1,0 +1,45 @@
+{
+  "AKROSS Con 2021": {
+    "start": "2021-09-01",
+    "end": "2021-12-15",
+    "periodLabel": "规则所列创作期",
+    "slug": "akross-con",
+    "series": "AKROSS Con",
+    "intro": "俄罗斯 AKROSS 主办的国际 AMV 比赛。参赛者评选最佳影片与各单项奖，观众选择奖单独投票。",
+    "subtitle": "第 20 届",
+    "organizer": "AKROSS",
+    "description": "主办方作品目录共列 31 部，31 部进入最佳影片决赛总榜。作品首映跨年时沿用赛事官方年份。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "规则及原定日程",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=504;l=e"
+      },
+      {
+        "label": "参赛名单",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=506;l=e"
+      },
+      {
+        "label": "获奖名单",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=518;l=e"
+      },
+      {
+        "label": "决赛投票和积分",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=515;l=e"
+      },
+      {
+        "label": "观众票选",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=513;l=e"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品",
+        "url": "https://www.akross.ru/index.cgi?sec=contest;id=508;l=e"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

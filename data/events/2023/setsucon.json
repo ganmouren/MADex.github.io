@@ -1,0 +1,44 @@
+{
+  "Setsucon AMV Contest 2023": {
+    "start": "2023-01-13",
+    "end": "2023-01-15",
+    "periodLabel": "漫展会期",
+    "slug": "setsucon",
+    "series": "Setsucon AMV Contest",
+    "intro": "Setsucon 在宾夕法尼亚州阿尔图纳举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Setsucon",
+    "description": "",
+    "logo": "https://i0.wp.com/setsucon.com/wp-content/uploads/2022/05/Setsucon-2023-Dates-Announcement-Image.png?fit=640%2C640&ssl=1",
+    "announcements": [
+      {
+        "label": "主办方历届获奖名单",
+        "url": "https://setsucon.com/programming/amv-contest/"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://setsucon.com/2022/05/13/celebrate-anime-at-setsucon-2023/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-6f5ac4666014eb5",
+        "title": "Vehemence",
+        "credits": [
+          "Mihanbao"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Action/Drama"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

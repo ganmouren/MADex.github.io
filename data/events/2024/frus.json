@@ -1,0 +1,42 @@
+{
+  "FRus 2024": {
+    "start": "2024-06-04",
+    "end": "2024-09-10",
+    "periodLabel": "征稿",
+    "slug": "frus",
+    "series": "FRus",
+    "intro": "按法语与斯拉夫语歌曲分组的 AMV 比赛，同时公布总榜和各语种名次。",
+    "subtitle": "",
+    "organizer": "AMVNews",
+    "description": "",
+    "logo": "https://amvnews.ru/images/contests/FRus2024/v2_g.png",
+    "announcements": [
+      {
+        "label": "原定赛程",
+        "url": "https://amvnews.ru/page/69"
+      },
+      {
+        "label": "延期与展映公告",
+        "url": "https://amvnews.ru/news/cat/8?page=5"
+      },
+      {
+        "label": "活动公告",
+        "url": "https://amvnews.ru/news/5539"
+      },
+      {
+        "label": "投票与名次",
+        "url": "https://amvnews.ru/news/5565",
+        "date": "2024-09-18"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品目录",
+        "url": "https://amvnews.ru/files/cat/72"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "",
+    "scope": ""
+  }
+}

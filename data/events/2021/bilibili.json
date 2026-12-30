@@ -1,0 +1,38 @@
+{
+  "bilibili MAD 创作大赛 2021": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "bilibili",
+    "series": "bilibili MAD 创作大赛",
+    "intro": "哔哩哔哩动画区面向 MAD 和 AMV 创作者举办的比赛。部分赛季和风华回战联合征稿，同年各赛季的投稿要求和获奖名单分别列出。",
+    "subtitle": "冬夏合战",
+    "organizer": "不动的ACG大图书馆",
+    "description": "冬队和夏队嘉宾逐日对决，另有两队应援投稿。与第二届风华回战联动。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "正式开催",
+        "url": "https://www.bilibili.com/read/cv11951868/",
+        "date": "2021-06-30"
+      },
+      {
+        "label": "官方宣传片",
+        "url": "https://www.bilibili.com/video/BV1a64y1b7pP/"
+      },
+      {
+        "label": "赛事公布页",
+        "url": "https://www.bilibili.com/blackboard/activity-MAD2021h5-prize.html"
+      }
+    ],
+    "collections": [
+      {
+        "label": "冬夏合战主舞台",
+        "url": "https://www.bilibili.com/blackboard/activity-winterVSSummer1st.html"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "征稿评选",
+    "scope": ""
+  }
+}

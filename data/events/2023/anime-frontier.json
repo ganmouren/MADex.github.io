@@ -1,0 +1,25 @@
+{
+  "Anime Frontier AMV Contest 2023": {
+    "start": "2023-12-08",
+    "end": "2023-12-10",
+    "periodLabel": "漫展会期",
+    "slug": "anime-frontier",
+    "series": "Anime Frontier AMV Contest",
+    "intro": "美国得克萨斯州 Anime Frontier 的 AMV 比赛，由现场观众票选分组优胜及全场大奖。",
+    "subtitle": "",
+    "organizer": "Anime Frontier",
+    "description": "征稿于 11 月 5 日截止。每位作者最多提交两件作品，同一组别限一件。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/09/28/anime-frontier-2023-amv-wettbewerb/",
+        "date": "2023-09-28"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

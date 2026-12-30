@@ -1,0 +1,34 @@
+{
+  "Anime Central AMV Contest 2024": {
+    "start": "2024-05-17",
+    "end": "2024-05-19",
+    "periodLabel": "漫展会期",
+    "slug": "anime-central",
+    "series": "Anime Central AMV Contest",
+    "intro": "Anime Central 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Central",
+    "description": "征稿截止日为 2024-04-05。 按主办方决赛预告提供的播放列表记录入围稿，列表次序不代表排名。",
+    "logo": "https://i.ytimg.com/vi/c_57mR57YRA/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/12/14/anime-central-2024-amv-wettbewerb/",
+        "date": "2023-12-14"
+      },
+      {
+        "label": "2024 年决赛预告",
+        "url": "https://www.youtube.com/watch?v=c_57mR57YRA"
+      }
+    ],
+    "collections": [
+      {
+        "label": "2024 决赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLhzOOIjEGIRHeGZ9WwufUT42GgfXbKRCO"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

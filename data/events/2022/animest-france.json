@@ -1,0 +1,33 @@
+{
+  "Anim’est 2022": {
+    "start": "2022-11-13",
+    "end": "",
+    "periodLabel": "截稿",
+    "slug": "animest-france",
+    "series": "Anim’est",
+    "intro": "AMV France 与 Anim’est 活动相关的限时 AMV 比赛，接受个人和多人合作作品。",
+    "subtitle": "Anim’est 2022",
+    "organizer": "AMV France",
+    "description": "",
+    "logo": "https://www.amv-france.com/images/contest/animest-ic-2022.png",
+    "announcements": [
+      {
+        "label": "当届比赛页面",
+        "url": "https://www.amv-france.com/fr/contest/48"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://www.amv-france.com/fr/contest/48/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映作品",
+        "url": "https://www.amv-france.com/fr/contest/48/result"
+      }
+    ],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

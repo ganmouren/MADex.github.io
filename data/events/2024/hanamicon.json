@@ -1,0 +1,25 @@
+{
+  "HanamiCon AMV Contest 2024": {
+    "start": "2024-05-10",
+    "end": "2024-05-12",
+    "periodLabel": "漫展会期",
+    "slug": "hanamicon",
+    "series": "HanamiCon AMV Contest",
+    "intro": "HanamiCon 在奥地利格拉茨举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "HanamiCon",
+    "description": "征稿截止日为 2024-04-28。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/03/14/hanamicon-2024-amv-wettbewerb/",
+        "date": "2024-03-14"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "",
+    "scope": "已收录本届赛事资料，参赛名单待补。"
+  }
+}

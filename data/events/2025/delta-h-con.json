@@ -1,0 +1,53 @@
+{
+  "Delta H Con AMV Contest 2025": {
+    "start": "2025-07-18",
+    "end": "2025-07-20",
+    "periodLabel": "展映及颁奖",
+    "slug": "delta-h-con",
+    "series": "Delta H Con AMV Contest",
+    "intro": "美国休斯敦 Delta H Con 举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Delta H Con",
+    "description": "本届展映由观众和评委分别评选，另有评委个人推荐及特别表彰。参赛播放列表与颁奖播放列表按用途分列。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2025 年入围与获奖名单",
+        "url": "https://delta.amvawards.org/#h.2ct4cwjk9cbo"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围作品",
+        "url": "https://www.youtube.com/playlist?list=PL6xiRiy_ELq5musIxNxI0doLVIw1VJDS8"
+      },
+      {
+        "label": "颁奖作品",
+        "url": "https://www.youtube.com/playlist?list=PL6xiRiy_ELq4Cq7kbjtsCcfw3-jZ1YmLl"
+      },
+      {
+        "label": "评委特别表彰",
+        "url": "https://www.youtube.com/playlist?list=PL6xiRiy_ELq6CPdjnsf8tNm_Jsyy5Z4TD"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-a5c3dfd0fa979709a",
+        "title": "Herp X Derp",
+        "credits": [
+          "AbyssBreakingStudios"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "评委个人推荐 · Carli / Onna Arts"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

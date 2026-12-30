@@ -1,0 +1,55 @@
+{
+  "DerpyCon AMV Contest 2024": {
+    "start": "2024-10-25",
+    "end": "2024-10-27",
+    "periodLabel": "漫展会期",
+    "slug": "derpycon",
+    "series": "DerpyCon AMV Contest",
+    "intro": "DerpyCon 在新泽西州新不伦瑞克举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "DerpyCon",
+    "description": "征稿截止日为 2024-09-06。 当届资料按五个组别列出作品，未逐项标注获奖者。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/08/15/derpycon-2024-amv-wettbewerb/",
+        "date": "2024-08-15"
+      },
+      {
+        "label": "官方历届名单 · 2024",
+        "url": "https://derpycon.com/programming/amv-contest/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-4b2f1dcc11aa14d",
+        "title": "A Certain Special A.T.M.",
+        "credits": [
+          "Crescentpheonix"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Action/Adventure"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-ac2d9157a4a079f",
+        "title": "Beyond Our Boundary",
+        "credits": [
+          "Crescentpheonix"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Romance/Sentimental"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

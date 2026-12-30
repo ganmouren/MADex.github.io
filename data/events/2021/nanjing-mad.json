@@ -1,0 +1,175 @@
+{
+  "南京高校 MAD 大赛 2021": {
+    "start": "2021-07-04",
+    "end": "2021-08-25",
+    "periodLabel": "征稿",
+    "slug": "nanjing-mad",
+    "series": "南京高校 MAD 大赛",
+    "intro": "南京高校 MAD 研主办，面向各地作者征稿，以入围合集展映作品并公布排名和单项奖。",
+    "subtitle": "第七届",
+    "organizer": "南航流火学生动漫社",
+    "description": "本届共收到 33 份稿件，主办方公布了 25 部初审通过作品，并评出前三名、最佳人气奖和最佳创意奖。",
+    "logo": "https://i1.hdslb.com/bfs/archive/b8bfb36c03002ae99df06b87d72486a84481b26a.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv12006395/",
+        "date": "2021-07-04"
+      },
+      {
+        "label": "截稿延期及奖项调整",
+        "url": "https://www.bilibili.com/read/cv12593599/",
+        "date": "2021-08-10"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/read/cv12980846/",
+        "date": "2021-09-01"
+      }
+    ],
+    "collections": [
+      {
+        "label": "初审通过作品",
+        "url": "https://www.bilibili.com/video/BV1gq4y1D716/",
+        "date": "2021-08-26"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1gq4y1D716-p2",
+        "title": "【静止画 半误解】红昼恋.蜕鬼",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "2"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p3",
+        "title": "ASL的曲包真好用",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "3"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p5",
+        "title": "Goodbye",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "5"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p9",
+        "title": "少女心",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "9"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p11",
+        "title": "不会取名",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "11"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p13",
+        "title": "感",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "13"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p16",
+        "title": "快递",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "16"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p18",
+        "title": "七夕一人在家凑个MAD",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "18"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p20",
+        "title": "无数次的心动 无数次的失恋",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "20"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p22",
+        "title": "葬礼",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "22"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p23",
+        "title": "愿你的荣耀永不退场",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "23"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      },
+      {
+        "slot": "BV1gq4y1D716-p25",
+        "title": "space girl 2",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-26",
+          "listOrder": "25"
+        },
+        "note": "主办方展映分 P 未注明作者。"
+      }
+    ]
+  }
+}

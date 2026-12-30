@@ -1,0 +1,138 @@
+{
+  "DoKomi AMV Contest 2023": {
+    "start": "2023-06-30",
+    "end": "2023-07-02",
+    "periodLabel": "漫展会期",
+    "slug": "dokomi",
+    "series": "DoKomi AMV Contest",
+    "intro": "DoKomi 在杜塞尔多夫举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "DoKomi",
+    "description": "交稿截止日期为 4 月 30 日。在杜塞尔多夫举办。",
+    "logo": "https://i.ytimg.com/vi/xaQVm86Pizo/hqdefault.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/04/13/dokomi-2023-amv-wettbewerb/",
+        "date": "2023-04-13"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方颁奖及展映录像",
+        "url": "https://www.youtube.com/watch?v=xaQVm86Pizo"
+      }
+    ],
+    "region": "德国",
+    "format": "评奖",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "dok-a269b0a2e5fb5011e",
+        "title": "Blinding Lights",
+        "credits": [
+          "Sweetcatpaw"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 5
+        },
+        "note": ""
+      },
+      {
+        "slot": "dok-e8c8bd14951f86660",
+        "title": "Project: Starlight",
+        "credits": [
+          "67TheShadown"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 4
+        },
+        "note": ""
+      },
+      {
+        "slot": "dok-fd74d2edaa61eba25",
+        "title": "Code Red",
+        "credits": [
+          "Kozumiice"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": ""
+      },
+      {
+        "slot": "dok-e83fffcc5146da398",
+        "title": "I Lost My Krabby Patty Gummy Under The Couch",
+        "credits": [
+          "Sedateprod"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Honorable Mention"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "dok-ccedb816a76b187b0",
+        "title": "Fly Away",
+        "credits": [
+          "Nhi T."
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Honorable Mention"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "dok-cdbc02751e468f9c6",
+        "title": "Galloxy",
+        "credits": [
+          "Gallo"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Honorable Mention"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "dok-157be70318b36bf04",
+        "title": "Alienation",
+        "credits": [
+          "Laura A."
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Honorable Mention"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "dok-b228c1739e76a7b52",
+        "title": "Space Cowboy",
+        "credits": [
+          "Mox"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Honorable Mention"
+          ]
+        },
+        "note": ""
+      }
+    ]
+  }
+}

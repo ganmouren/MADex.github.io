@@ -1,0 +1,25 @@
+{
+  "NärCon Sommar AMV Contest 2023": {
+    "start": "2023-07-27",
+    "end": "2023-07-30",
+    "periodLabel": "漫展会期",
+    "slug": "narcon-sommar",
+    "series": "NärCon Sommar AMV Contest",
+    "intro": "瑞典林雪平 NärCon 夏季展的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "NärCon Sommar",
+    "description": "交稿截止日期为 7 月 9 日。参赛作品须在展会首映。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/05/13/ncs-2023-amv-wettbewerb/",
+        "date": "2023-05-13"
+      }
+    ],
+    "collections": [],
+    "region": "瑞典",
+    "format": "评奖",
+    "scope": ""
+  }
+}

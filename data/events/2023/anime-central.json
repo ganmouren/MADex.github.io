@@ -1,0 +1,54 @@
+{
+  "Anime Central AMV Contest 2023": {
+    "start": "2023-05-19",
+    "end": "2023-05-21",
+    "periodLabel": "漫展会期",
+    "slug": "anime-central",
+    "series": "Anime Central AMV Contest",
+    "intro": "Anime Central 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Central",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://acen.amvawards.org/#h.q0z5cb6m5hzt"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://japc.kisekinohana.net/anime-central-2023/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-9610b68793aed5e",
+        "title": "Rising from the Sea",
+        "credits": [
+          "fizzybubblespop"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-2b03ca74bd66194",
+        "title": "The Tanjiro Terrible Adventure Time",
+        "credits": [
+          "Tyken"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Comedy"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

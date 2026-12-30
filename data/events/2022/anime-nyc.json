@@ -1,0 +1,43 @@
+{
+  "Anime NYC AMV Contest 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-nyc",
+    "series": "Anime NYC AMV Contest",
+    "intro": "Anime NYC 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime NYC",
+    "description": "六个竞赛组各入围五部作品，另有五部短片展映。设全场最佳、评委选择奖及主办方选择奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2022 年入围及获奖名单",
+        "url": "https://anyc.amvawards.org/#h.kqsystmkdhfz"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLKwoiKh2otyuWW7nEytFPozXI92QaEKP6"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "anyc2022-242",
+        "title": "Things I Almost Remember",
+        "credits": [
+          "fizzybubblespop"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama"
+        },
+        "note": "官方名录未列播放地址，公开播放列表也未找到同名作品。"
+      }
+    ]
+  }
+}

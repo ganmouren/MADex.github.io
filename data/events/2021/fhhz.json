@@ -1,0 +1,1613 @@
+{
+  "风华回战 2021": {
+    "start": "2021-07-01",
+    "end": "2021-07-31",
+    "periodLabel": "交稿",
+    "slug": "fhhz",
+    "series": "风华回战",
+    "intro": "由 Initial MAD Team 发起的年度 MAD 比赛，近年与哔哩哔哩动画区联办。入围作品按日展映，评审另设单项奖。",
+    "subtitle": "第二届",
+    "organizer": "Initial MAD Team",
+    "description": "本届与哔哩哔哩冬夏合战联动。常规交稿截止 7 月 31 日，特殊稿件可延至 8 月 10 日。主办方合集收录第零日至第二十一日共 22 个展映视频。据主办方公布的成绩，动画组收稿 247 部，82 部入围。静止组收稿 74 部，64 部入围。两组各自排名，分数为六位决赛评委的评分总和。",
+    "logo": "https://i0.hdslb.com/bfs/article/f1cb778a9fe4a580b89e4be0dcb6f77db1445167.jpg",
+    "announcements": [
+      {
+        "label": "第二届开幕公告",
+        "url": "https://www.bilibili.com/read/cv10058788/"
+      },
+      {
+        "label": "与冬夏合战联动的公告",
+        "url": "https://www.bilibili.com/read/cv11666084/",
+        "date": "2021-06-10"
+      },
+      {
+        "label": "赛制全攻略",
+        "url": "https://www.bilibili.com/read/cv10058703/"
+      },
+      {
+        "label": "第二届结果公开",
+        "url": "https://www.bilibili.com/read/cv13148205/"
+      },
+      {
+        "label": "各日展映索引与收稿记录",
+        "url": "https://moegirl.uk/index.php?title=Skialys&variant=zh-hans"
+      },
+      {
+        "label": "动画组决赛成绩",
+        "url": "https://docs.qq.com/sheet/DSnJ3bE1FcWNYTWlM"
+      },
+      {
+        "label": "静止组决赛成绩",
+        "url": "https://docs.qq.com/sheet/DSm5NdEVVd0hSWW1r"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第零日",
+        "url": "https://www.bilibili.com/video/BV1ig411L7qH/",
+        "date": "2021-08-06",
+        "daily": true
+      },
+      {
+        "label": "第一日",
+        "url": "https://www.bilibili.com/video/BV1P44y127kN/",
+        "date": "2021-08-07",
+        "daily": true
+      },
+      {
+        "label": "第二日",
+        "url": "https://www.bilibili.com/video/BV1Jf4y1V7v7/",
+        "date": "2021-08-08",
+        "daily": true
+      },
+      {
+        "label": "第三日",
+        "url": "https://www.bilibili.com/video/BV1KU4y1n77W/",
+        "date": "2021-08-09",
+        "daily": true
+      },
+      {
+        "label": "第四日",
+        "url": "https://www.bilibili.com/video/BV1a44y1C7vj/",
+        "date": "2021-08-10",
+        "daily": true
+      },
+      {
+        "label": "第五日",
+        "url": "https://www.bilibili.com/video/BV1Zy4y15743/",
+        "date": "2021-08-11",
+        "daily": true
+      },
+      {
+        "label": "第六日",
+        "url": "https://www.bilibili.com/video/BV1EL411J74w/",
+        "date": "2021-08-12",
+        "daily": true
+      },
+      {
+        "label": "第七日",
+        "url": "https://www.bilibili.com/video/BV1uL4y1e7g4/",
+        "date": "2021-08-13",
+        "daily": true
+      },
+      {
+        "label": "第八日",
+        "url": "https://www.bilibili.com/video/BV1C64y1i7xj/",
+        "date": "2021-08-14",
+        "daily": true
+      },
+      {
+        "label": "第九日",
+        "url": "https://www.bilibili.com/video/BV1q64y1s7yD/",
+        "date": "2021-08-15",
+        "daily": true
+      },
+      {
+        "label": "第十日",
+        "url": "https://www.bilibili.com/video/BV11v411P73X/",
+        "date": "2021-08-16",
+        "daily": true
+      },
+      {
+        "label": "第十一日",
+        "url": "https://www.bilibili.com/video/BV1xQ4y127Gh/",
+        "date": "2021-08-17",
+        "daily": true
+      },
+      {
+        "label": "第十二日",
+        "url": "https://www.bilibili.com/video/BV1tP4y1s7r5/",
+        "date": "2021-08-18",
+        "daily": true
+      },
+      {
+        "label": "第十三日",
+        "url": "https://www.bilibili.com/video/BV1Hg41157JA/",
+        "date": "2021-08-19",
+        "daily": true
+      },
+      {
+        "label": "第十四日",
+        "url": "https://www.bilibili.com/video/BV1CU4y1E7Pa/",
+        "date": "2021-08-20",
+        "daily": true
+      },
+      {
+        "label": "第十五日",
+        "url": "https://www.bilibili.com/video/BV1sP4y1s7no/",
+        "date": "2021-08-21",
+        "daily": true
+      },
+      {
+        "label": "第十六日",
+        "url": "https://www.bilibili.com/video/BV1h64y1q725/",
+        "date": "2021-08-22",
+        "daily": true
+      },
+      {
+        "label": "第十七日",
+        "url": "https://www.bilibili.com/video/BV1iP4y1p7SY/",
+        "date": "2021-08-23",
+        "daily": true
+      },
+      {
+        "label": "第十八日",
+        "url": "https://www.bilibili.com/video/BV1W64y1q7dM/",
+        "date": "2021-08-24",
+        "daily": true
+      },
+      {
+        "label": "第十九日",
+        "url": "https://www.bilibili.com/video/BV11v411N7CH/",
+        "date": "2021-08-25",
+        "daily": true
+      },
+      {
+        "label": "第二十日",
+        "url": "https://www.bilibili.com/video/BV1tf4y1G7Fr/",
+        "date": "2021-08-26",
+        "daily": true
+      },
+      {
+        "label": "第二十一日",
+        "url": "https://www.bilibili.com/video/BV1YQ4y117Vq/",
+        "date": "2021-08-27",
+        "daily": true
+      },
+      {
+        "label": "SFS 入围成员作品分 P",
+        "url": "https://www.bilibili.com/video/BV1Hb4y1U73H/"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "fh21-a201",
+        "title": "耻兮",
+        "credits": [
+          "上官雨安"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "531",
+          "group": "动画组",
+          "number": "201",
+          "rank": 9
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a181",
+        "title": "Daddy Cool",
+        "credits": [
+          "送咸鱼"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "530",
+          "group": "动画组",
+          "number": "181",
+          "rank": 10
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a210",
+        "title": "Freedom 自由",
+        "credits": [
+          "srzk_"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "529",
+          "group": "动画组",
+          "number": "210",
+          "rank": 11
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a232",
+        "title": "C-Show",
+        "credits": [
+          "zone-3【MEP】"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "525",
+          "group": "动画组",
+          "number": "232",
+          "rank": 12
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a102",
+        "title": "Vivy-紫罗兰 使命与爱的赞歌",
+        "credits": [
+          "夕晖の谎言"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "523",
+          "group": "动画组",
+          "number": "102",
+          "rank": 13
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a180",
+        "title": "shattered memento",
+        "credits": [
+          "风味小香肠"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "520",
+          "group": "动画组",
+          "number": "180",
+          "rank": 14
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a136",
+        "title": "狐狸的童话",
+        "credits": [
+          "萝卜钦菜"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "515",
+          "group": "动画组",
+          "number": "136",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a229",
+        "title": "歌に形はないけれど",
+        "credits": [
+          "雪狐不想起床"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "515",
+          "group": "动画组",
+          "number": "229",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a108",
+        "title": "熠熠生辉的回忆依然一去不返",
+        "credits": [
+          "奈无绫岚"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "507",
+          "group": "动画组",
+          "number": "108",
+          "rank": 16
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a196",
+        "title": "偷袭闪闪计划",
+        "credits": [
+          "亚萨西"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "507",
+          "group": "动画组",
+          "number": "196",
+          "rank": 16
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a182",
+        "title": "恶魔之焰",
+        "credits": [
+          "C8"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "506",
+          "group": "动画组",
+          "number": "182",
+          "rank": 17
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a199",
+        "title": "Ball",
+        "credits": [
+          "Masud"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "501",
+          "group": "动画组",
+          "number": "199",
+          "rank": 19
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a177",
+        "title": "剧场",
+        "credits": [
+          "牛村长"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "498",
+          "group": "动画组",
+          "number": "177",
+          "rank": 20
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a148",
+        "title": "半分青蓝",
+        "credits": [
+          "蓝白BwHey"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "494",
+          "group": "动画组",
+          "number": "148",
+          "rank": 22
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a225",
+        "title": "把把c",
+        "credits": [
+          "RAIN_syu"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "489",
+          "group": "动画组",
+          "number": "225",
+          "rank": 23
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a4",
+        "title": "XX",
+        "credits": [
+          "木子RORO"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "483",
+          "group": "动画组",
+          "number": "4",
+          "rank": 24
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a138",
+        "title": "紫罗兰-永恒的爱",
+        "credits": [
+          "六等星の猫"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "478",
+          "group": "动画组",
+          "number": "138",
+          "rank": 25
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a28",
+        "title": "到站了",
+        "credits": [
+          "木子RORO"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "477",
+          "group": "动画组",
+          "number": "28",
+          "rank": 26
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a226",
+        "title": "木薯你麻麻的",
+        "credits": [
+          "幽灵plus"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "473",
+          "group": "动画组",
+          "number": "226",
+          "rank": 27
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a34",
+        "title": "仇恨的轮回",
+        "credits": [
+          "脸长得比手帅的薯片"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "472",
+          "group": "动画组",
+          "number": "34",
+          "rank": 28
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a115",
+        "title": "自由",
+        "credits": [
+          "J1mmy"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "460",
+          "group": "动画组",
+          "number": "115",
+          "rank": 31
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a205",
+        "title": "缚咒",
+        "credits": [
+          "lastsoy"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "456",
+          "group": "动画组",
+          "number": "205",
+          "rank": 32
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a207",
+        "title": "降临",
+        "credits": [
+          "是个真的"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "454",
+          "group": "动画组",
+          "number": "207",
+          "rank": 33
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a173",
+        "title": "心之镇魂曲",
+        "credits": [
+          "原力汪"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "445",
+          "group": "动画组",
+          "number": "173",
+          "rank": 35
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a222",
+        "title": "时间祭典",
+        "credits": [
+          "22 & LM"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "443",
+          "group": "动画组",
+          "number": "222",
+          "rank": 36
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a198",
+        "title": "Diamons On Me",
+        "credits": [
+          "A$AP Rocky"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "438",
+          "group": "动画组",
+          "number": "198",
+          "rank": 37
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a44",
+        "title": "深渊黎明",
+        "credits": [
+          "九妹大魔王"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "434",
+          "group": "动画组",
+          "number": "44",
+          "rank": 38
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a153",
+        "title": "不灭的朝代Dynasty",
+        "credits": [
+          "撒旦Satan_0418eg"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "434",
+          "group": "动画组",
+          "number": "153",
+          "rank": 38
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a85",
+        "title": "一人的英雄",
+        "credits": [
+          "兰林"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "423",
+          "group": "动画组",
+          "number": "85",
+          "rank": 40
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a183",
+        "title": "“活着”",
+        "credits": [
+          "白露饮尘霜o"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "422",
+          "group": "动画组",
+          "number": "183",
+          "rank": 41
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a159",
+        "title": "绝望轮回",
+        "credits": [
+          "夏天酱の"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "421",
+          "group": "动画组",
+          "number": "159",
+          "rank": 42
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a145",
+        "title": "花田冬日物语",
+        "credits": [
+          "雨猴光音"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "420",
+          "group": "动画组",
+          "number": "145",
+          "rank": 43
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a217",
+        "title": "psycho",
+        "credits": [
+          "MEP"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "420",
+          "group": "动画组",
+          "number": "217",
+          "rank": 43
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a188",
+        "title": "梦没利维坦",
+        "credits": [
+          "U在镜中"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "415",
+          "group": "动画组",
+          "number": "188",
+          "rank": 44
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a19",
+        "title": "面码的奇妙旅行",
+        "credits": [
+          "我知道花的名字"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "414",
+          "group": "动画组",
+          "number": "19",
+          "rank": 45
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a1",
+        "title": "是美少女呀",
+        "credits": [
+          "霖黍v"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "413",
+          "group": "动画组",
+          "number": "1",
+          "rank": 46
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a26",
+        "title": "wings",
+        "credits": [
+          "智障_zhua"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "411",
+          "group": "动画组",
+          "number": "26",
+          "rank": 47
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a92",
+        "title": "9.8",
+        "credits": [
+          "雪下残樱"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "411",
+          "group": "动画组",
+          "number": "92",
+          "rank": 47
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a240",
+        "title": "赝品",
+        "credits": [
+          "Urbanus"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "411",
+          "group": "动画组",
+          "number": "240",
+          "rank": 47
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a86",
+        "title": "全职猎人AMV",
+        "credits": [
+          "7"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "410",
+          "group": "动画组",
+          "number": "86",
+          "rank": 48
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a193",
+        "title": "祈愿",
+        "credits": [
+          "YECI"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "409",
+          "group": "动画组",
+          "number": "193",
+          "rank": 49
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a10",
+        "title": "你麻麻的木薯",
+        "credits": [
+          "Sibylのざいにん"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "407",
+          "group": "动画组",
+          "number": "10",
+          "rank": 50
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a25",
+        "title": "骤变",
+        "credits": [
+          "乔雨"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "405",
+          "group": "动画组",
+          "number": "25",
+          "rank": 51
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a101",
+        "title": "无面人",
+        "credits": [
+          "蝉腰娘"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "400",
+          "group": "动画组",
+          "number": "101",
+          "rank": 52
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a76",
+        "title": "声之形",
+        "credits": [
+          "CityBE"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "398",
+          "group": "动画组",
+          "number": "76",
+          "rank": 53
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a179",
+        "title": "Come back to my city",
+        "credits": [
+          "飞锅"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "398",
+          "group": "动画组",
+          "number": "179",
+          "rank": 53
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a50",
+        "title": "发生改变",
+        "credits": [
+          "三木千代"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "394",
+          "group": "动画组",
+          "number": "50",
+          "rank": 55
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a242",
+        "title": "校招败犬",
+        "credits": [
+          "依山观天澜a"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "389",
+          "group": "动画组",
+          "number": "242",
+          "rank": 56
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a121",
+        "title": "四叠半外的世界",
+        "credits": [
+          "Akuta Zehy"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "385",
+          "group": "动画组",
+          "number": "121",
+          "rank": 59
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a246",
+        "title": "彩虹小马",
+        "credits": [
+          "白鞋不会想睡觉了"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "384",
+          "group": "动画组",
+          "number": "246",
+          "rank": 60
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a12",
+        "title": "奏响下一曲",
+        "credits": [
+          "HUANG-HJ"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "381",
+          "group": "动画组",
+          "number": "12",
+          "rank": 61
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a16",
+        "title": "雨，下了一整个四月",
+        "credits": [
+          "风间玲奈"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "381",
+          "group": "动画组",
+          "number": "16",
+          "rank": 61
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a191",
+        "title": "恬静的生活",
+        "credits": [
+          "发条C"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "367",
+          "group": "动画组",
+          "number": "191",
+          "rank": 63
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a166",
+        "title": "最上启示",
+        "credits": [
+          "糖一天"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "359",
+          "group": "动画组",
+          "number": "166",
+          "rank": 64
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a36",
+        "title": "寻忆",
+        "credits": [
+          "凉城"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "353",
+          "group": "动画组",
+          "number": "36",
+          "rank": 65
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-a203",
+        "title": "打更人",
+        "credits": [
+          "果冻不冻_"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "336",
+          "group": "动画组",
+          "number": "203",
+          "rank": 66
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s3",
+        "title": "破晓",
+        "credits": [
+          "Skialys"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "512",
+          "group": "静止组",
+          "number": "3",
+          "rank": 11
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s36",
+        "title": "青春染羽",
+        "credits": [
+          "夜猫"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "510",
+          "group": "静止组",
+          "number": "36",
+          "rank": 12
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s60",
+        "title": "思春期心因性皮肤硬化症",
+        "credits": [
+          "好想恰汉堡包"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "508",
+          "group": "静止组",
+          "number": "60",
+          "rank": 13
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s40",
+        "title": "午夜恋爱映画",
+        "credits": [
+          "98k"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "502",
+          "group": "静止组",
+          "number": "40",
+          "rank": 14
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s6",
+        "title": "地狱之歌",
+        "credits": [
+          "糯米团子打不过肉团子"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "492",
+          "group": "静止组",
+          "number": "6",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s51",
+        "title": "好心情的颜色",
+        "credits": [
+          "不怕黑的荧光怪"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "491",
+          "group": "静止组",
+          "number": "51",
+          "rank": 16
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s1",
+        "title": "地狱乐",
+        "credits": [
+          "pillowox"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "488",
+          "group": "静止组",
+          "number": "1",
+          "rank": 17
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s26",
+        "title": "请问你今天要来点兔子吗",
+        "credits": [
+          "寒枝-"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "481",
+          "group": "静止组",
+          "number": "26",
+          "rank": 19
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s49",
+        "title": "玫瑰之王的葬礼",
+        "credits": [
+          "Takusan"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "478",
+          "group": "静止组",
+          "number": "49",
+          "rank": 20
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s14",
+        "title": "电锯人",
+        "credits": [
+          "Chtholly丶Ayla"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "469",
+          "group": "静止组",
+          "number": "14",
+          "rank": 21
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s5",
+        "title": "男孩与女孩与夜",
+        "credits": [
+          "kai"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "467",
+          "group": "静止组",
+          "number": "5",
+          "rank": 22
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s34",
+        "title": "27",
+        "credits": [
+          "红蓝8D"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "460",
+          "group": "静止组",
+          "number": "34",
+          "rank": 24
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s38",
+        "title": "在倒数计时中与你说再见",
+        "credits": [
+          "baibai"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "460",
+          "group": "静止组",
+          "number": "38",
+          "rank": 24
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s7",
+        "title": "靠近点",
+        "credits": [
+          "数字字母符号君"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "459",
+          "group": "静止组",
+          "number": "7",
+          "rank": 25
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s35",
+        "title": "三日间的幸福",
+        "credits": [
+          "季白"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "459",
+          "group": "静止组",
+          "number": "35",
+          "rank": 25
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s18",
+        "title": "欲望寄生",
+        "credits": [
+          "蓝尘星"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "454",
+          "group": "静止组",
+          "number": "18",
+          "rank": 26
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s20",
+        "title": "不适的情感",
+        "credits": [
+          "Demon魔卒"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "454",
+          "group": "静止组",
+          "number": "20",
+          "rank": 26
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s8",
+        "title": "三月的狮子",
+        "credits": [
+          "人丢没了"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "453",
+          "group": "静止组",
+          "number": "8",
+          "rank": 27
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s27",
+        "title": "少年的幸福结局",
+        "credits": [
+          "鹿十四"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "451",
+          "group": "静止组",
+          "number": "27",
+          "rank": 29
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s2",
+        "title": "追光者",
+        "credits": [
+          "冲仓丶"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "449",
+          "group": "静止组",
+          "number": "2",
+          "rank": 30
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s53",
+        "title": "Infected",
+        "credits": [
+          "cksy"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "449",
+          "group": "静止组",
+          "number": "53",
+          "rank": 30
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s16",
+        "title": "不滅の物語",
+        "credits": [
+          "游手好闲的青大人呀"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "448",
+          "group": "静止组",
+          "number": "16",
+          "rank": 31
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s31",
+        "title": "三日间的幸福",
+        "credits": [
+          "永友i"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "445",
+          "group": "静止组",
+          "number": "31",
+          "rank": 32
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s61",
+        "title": "枷锁",
+        "credits": [
+          "月落满城"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "444",
+          "group": "静止组",
+          "number": "61",
+          "rank": 33
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s65",
+        "title": "恋の歌",
+        "credits": [
+          "_秋光"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "441",
+          "group": "静止组",
+          "number": "65",
+          "rank": 34
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s69",
+        "title": "英雄论的是成败，而不是骨气",
+        "credits": [
+          "zE泽QvQ"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "441",
+          "group": "静止组",
+          "number": "69",
+          "rank": 34
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s21",
+        "title": "我们的旅途仍将继续",
+        "credits": [
+          "若芷似梦"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "439",
+          "group": "静止组",
+          "number": "21",
+          "rank": 35
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s24",
+        "title": "打雪仗",
+        "credits": [
+          "JO-HT"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "439",
+          "group": "静止组",
+          "number": "24",
+          "rank": 35
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s68",
+        "title": "丹宁执着",
+        "credits": [
+          "aqiu【mep】"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "439",
+          "group": "静止组",
+          "number": "68",
+          "rank": 35
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s30",
+        "title": "男友是个大笨蛋",
+        "credits": [
+          "打不死的追梦人"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "436",
+          "group": "静止组",
+          "number": "30",
+          "rank": 37
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s12",
+        "title": "narcissu礼赞",
+        "credits": [
+          "小风残月"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "433",
+          "group": "静止组",
+          "number": "12",
+          "rank": 38
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s50",
+        "title": "永恒の恋歌",
+        "credits": [
+          "火樱"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "433",
+          "group": "静止组",
+          "number": "50",
+          "rank": 38
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s13",
+        "title": "月·他与她",
+        "credits": [
+          "玖故子"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "432",
+          "group": "静止组",
+          "number": "13",
+          "rank": 39
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s44",
+        "title": "怪物",
+        "credits": [
+          "kuro"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "426",
+          "group": "静止组",
+          "number": "44",
+          "rank": 40
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s37",
+        "title": "mom amour",
+        "credits": [
+          "H2O2"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "424",
+          "group": "静止组",
+          "number": "37",
+          "rank": 41
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s72",
+        "title": "美好何处在、美好匿于浮世间",
+        "credits": [
+          "光楽坂sola"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "424",
+          "group": "静止组",
+          "number": "72",
+          "rank": 41
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s47",
+        "title": "光芒",
+        "credits": [
+          "Another_4"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "421",
+          "group": "静止组",
+          "number": "47",
+          "rank": 43
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s52",
+        "title": "Imaginary Love",
+        "credits": [
+          "-DTHN"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "421",
+          "group": "静止组",
+          "number": "52",
+          "rank": 43
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh21-s25",
+        "title": "我不能没有你",
+        "credits": [
+          "-我只是路过的-"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "395",
+          "group": "静止组",
+          "number": "25",
+          "rank": 48
+        },
+        "note": ""
+      }
+    ]
+  }
+}

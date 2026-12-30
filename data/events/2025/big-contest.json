@@ -1,0 +1,42 @@
+{
+  "AMVNews Big Contest 2025": {
+    "start": "2025-03-01",
+    "end": "2025-06-04",
+    "periodLabel": "赛期",
+    "slug": "big-contest",
+    "series": "AMVNews Big Contest",
+    "intro": "AMVNews 主办的国际 AMV 比赛，作品在网站分批公开，经多轮投票评出总榜及各单项。",
+    "subtitle": "Big Contest 2025",
+    "organizer": "AMVNews",
+    "description": "主办方公布了 39 部参赛作品，最终总榜列出 19 部。各单项按独立票数评选，观众选择奖另行公布。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "赛事档案",
+        "url": "https://amvnews.ru/index.php?go=Page&id=70"
+      },
+      {
+        "label": "决赛名单",
+        "url": "https://amvnews.ru/news/5620"
+      },
+      {
+        "label": "总榜与单项奖",
+        "url": "https://amvnews.ru/news/5622",
+        "date": "2025-06-04"
+      }
+    ],
+    "collections": [
+      {
+        "label": "完整展映表",
+        "url": "https://amvnews.ru/news/5603"
+      },
+      {
+        "label": "参赛作品",
+        "url": "https://amvnews.ru/files/cat/73"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

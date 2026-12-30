@@ -1,0 +1,33 @@
+{
+  "AMV France Level Up 2026": {
+    "start": "2026-03-29",
+    "end": "",
+    "periodLabel": "截稿",
+    "slug": "level-up-france",
+    "series": "AMV France Level Up",
+    "intro": "参赛者在资深作者指导下独立完成 AMV。主办方将指导者和实际剪辑者分开署名。",
+    "subtitle": "AMV France Level Up 2026",
+    "organizer": "AMV France",
+    "description": "",
+    "logo": "https://www.amv-france.com/images/contest/lvlup-2026.jpg",
+    "announcements": [
+      {
+        "label": "当届比赛页面",
+        "url": "https://www.amv-france.com/fr/contest/63"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://www.amv-france.com/fr/contest/63/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映作品",
+        "url": "https://www.amv-france.com/fr/contest/63/result"
+      }
+    ],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

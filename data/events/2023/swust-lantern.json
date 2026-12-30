@@ -1,0 +1,60 @@
+{
+  "SWUST K.ing 元宵祭 MAD 比赛 2023": {
+    "start": "2023-01-01",
+    "end": "",
+    "periodLabel": "征稿",
+    "slug": "swust-lantern",
+    "series": "SWUST K.ing 元宵祭 MAD 比赛",
+    "intro": "西南科技大学 K.ing 动漫社工作室在元宵节前后举办的 MAD 视频制作比赛。",
+    "subtitle": "",
+    "organizer": "SWUST K.ing 动漫社工作室",
+    "description": "",
+    "logo": "https://i2.hdslb.com/bfs/archive/160ab68ecdfa069066397f2ac6280c50a5049a39.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/744953522121867456",
+        "date": "2022-12-29"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/763878891810979928",
+        "date": "2023-02-18"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛合集",
+        "url": "https://www.bilibili.com/video/BV1bG4y1P7do/",
+        "date": "2023-02-17"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "record-07d3f80dabe7ac",
+        "title": "停在盛夏的我们",
+        "credits": [],
+        "result": {
+          "awards": [
+            "二等奖"
+          ]
+        },
+        "note": "结果公告给出合集中该稿的播放位置，无单独投稿与作者。"
+      },
+      {
+        "slot": "record-95f0482bcd446b",
+        "title": "枫红",
+        "credits": [],
+        "result": {
+          "awards": [
+            "三等奖"
+          ]
+        },
+        "note": "结果公告给出合集中该稿的播放位置，无单独投稿与作者。"
+      }
+    ]
+  }
+}

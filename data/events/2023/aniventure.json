@@ -1,0 +1,28 @@
+{
+  "Aniventure Comic Con AMV Contest 2023": {
+    "start": "2023-07-08",
+    "end": "2023-07-09",
+    "periodLabel": "漫展会期",
+    "slug": "aniventure",
+    "series": "Aniventure Comic Con AMV Contest",
+    "intro": "在索非亚举行的 Aniventure Comic Con 动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Aniventure Comic Con",
+    "description": "6 月 23 日截止投稿，设动作、剧情、喜剧、自由创作和预告片五类，再跨组评选前三名。前三名奖金依次为 250、150 和 100 欧元。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛规则与奖项",
+        "url": "https://aniventure.net/2023/en/contests/amv"
+      },
+      {
+        "label": "当届日程",
+        "url": "https://aniventure.net/2023/en/schedule"
+      }
+    ],
+    "collections": [],
+    "region": "保加利亚",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

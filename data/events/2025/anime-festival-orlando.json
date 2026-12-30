@@ -1,0 +1,83 @@
+{
+  "Anime Festival Orlando AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-festival-orlando",
+    "series": "Anime Festival Orlando AMV Contest",
+    "intro": "Anime Festival Orlando 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Festival Orlando",
+    "description": "主办方分别列出获奖作品及其余决赛作品。各组最佳与全场最佳、评委奖、观众奖等分别记录。",
+    "logo": "https://i.ytimg.com/vi/Uvq5V2yo2nA/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "2025 年作品与评选结果",
+        "url": "https://afo.amvawards.org/#h.v22pp5n57774"
+      }
+    ],
+    "collections": [
+      {
+        "label": "展映作品清单",
+        "url": "https://www.youtube.com/playlist?list=PLveiuHyl0eMk8A7IcUfgH47RSC6Mof7wh"
+      },
+      {
+        "label": "获奖集锦",
+        "url": "https://youtu.be/Uvq5V2yo2nA"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "afo25-62",
+        "title": "Sound of My Drum",
+        "credits": [
+          "Azazus"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action"
+        },
+        "note": ""
+      },
+      {
+        "slot": "afo25-65",
+        "title": "A Little Funk and Soul",
+        "credits": [
+          "SonsofKorhal9"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action"
+        },
+        "note": ""
+      },
+      {
+        "slot": "afo25-67",
+        "title": "Veggie Stories",
+        "credits": [
+          "Reinhart AMV"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Comedy"
+        },
+        "note": ""
+      },
+      {
+        "slot": "afo25-71",
+        "title": "Todd discovers Anime",
+        "credits": [
+          "Snuppa Doojers"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Comedy"
+        },
+        "note": ""
+      }
+    ]
+  }
+}

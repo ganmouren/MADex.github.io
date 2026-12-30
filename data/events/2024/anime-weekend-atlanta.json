@@ -1,0 +1,76 @@
+{
+  "Anime Weekend Atlanta AMV 2024": {
+    "start": "2024-12-12",
+    "end": "2024-12-15",
+    "periodLabel": "漫展会期",
+    "slug": "anime-weekend-atlanta",
+    "series": "Anime Weekend Atlanta AMV",
+    "intro": "美国亚特兰大 Anime Weekend Atlanta 举办的音乐视频竞赛，Expo 与 Accolades 分别公布获奖名单。",
+    "subtitle": "",
+    "organizer": "Anime Weekend Atlanta",
+    "description": "征稿截止日为 2024-10-25。",
+    "logo": "https://www.eventeny.com/event-pics/2468-cover-jx0pwmv4535w1698254405-1200.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/08/01/awa-2024-amv-wettbewerb/",
+        "date": "2024-08-01"
+      },
+      {
+        "label": "AMV Awards · 2024 赛果",
+        "url": "https://awa.amvawards.org/#h.radwarza88mv"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-497f1e459d485f9",
+        "title": "Here We Stand",
+        "credits": [
+          "NBXD AMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Expo",
+          "awards": [
+            "No Man's Land/Speedy's Director's Choice"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-f3c1b6bed0dc98e",
+        "title": "Fully Dressed",
+        "credits": [
+          "Rider4Z"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Accolades",
+          "awards": [
+            "Best Fun/Upbeat"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-ebacbdebb1f664b",
+        "title": "\"A Five Minute AMV? That's Too Short\" - Frieren Probably",
+        "credits": [
+          "MycathatesyouAMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Accolades",
+          "awards": [
+            "Best Sentimental"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

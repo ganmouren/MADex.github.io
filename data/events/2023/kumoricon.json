@@ -1,0 +1,62 @@
+{
+  "Kumoricon AMV Contest 2023": {
+    "start": "2023-11-17",
+    "end": "2023-11-19",
+    "periodLabel": "漫展会期",
+    "slug": "kumoricon",
+    "series": "Kumoricon AMV Contest",
+    "intro": "美国波特兰 Kumoricon 的 AMV 比赛设观众票选的类别奖及评委特别奖。",
+    "subtitle": "",
+    "organizer": "Kumoricon",
+    "description": "",
+    "logo": "https://www.kumoricon.org/sitehistory/2023/www.kumoricon.org/images/thumbnail-2023.png",
+    "announcements": [
+      {
+        "label": "主办方获奖名单",
+        "url": "https://www.kumoricon.org/sitehistory/2024/amv-contest-2023.html"
+      },
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://kumoricon.amvawards.org/#h.myyjrq2i1rhd"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.kumoricon.org/history"
+      },
+      {
+        "label": "当届 AMV 比赛与参赛规则",
+        "url": "https://www.kumoricon.org/sitehistory/2023/www.kumoricon.org/amv-contest.html"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-kumoricon-2023-0b3786135028",
+        "title": "Nefarious Depths",
+        "credits": [
+          "Bauzi"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "INTENSITY"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2023-8b0b2290b749",
+        "title": "You Can (not) Imagine Dragons",
+        "credits": [
+          "Synæsthesia Productions"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "RETRO"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

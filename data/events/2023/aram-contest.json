@@ -1,0 +1,33 @@
+{
+  "ARAM Contest 2023": {
+    "start": "2023-01-23",
+    "end": "2023-01-29",
+    "periodLabel": "限时制作与交稿",
+    "slug": "aram-contest",
+    "series": "ARAM Contest",
+    "intro": "参赛者票选队长并组队，再在限期内共同完成一部 MEP。",
+    "subtitle": "",
+    "organizer": "AMV France",
+    "description": "主办方公布 10 支队伍的成绩，署名仅列队名和队长。其余成员及分工待补。",
+    "logo": "https://www.amv-france.com/images/contest/BANN-ARAM-CONTEST-2023.jpg",
+    "announcements": [
+      {
+        "label": "赛制和赛期",
+        "url": "https://www.amv-france.com/en/contest/49"
+      },
+      {
+        "label": "主办方排名",
+        "url": "https://www.amv-france.com/en/contest/49/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映作品",
+        "url": "https://www.amv-france.com/fr/contest/49/result"
+      }
+    ],
+    "region": "法国",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

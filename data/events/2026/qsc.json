@@ -1,0 +1,81 @@
+{
+  "QG SOLO MAD CONTEST 2026": {
+    "start": "2026-07-10",
+    "end": "2026-10-10",
+    "periodLabel": "征稿",
+    "slug": "qsc",
+    "series": "QG SOLO MAD CONTEST",
+    "intro": "QG MAD CLUB 举办的个人对战赛，简称 QSC。入围者两两配对，由观众投票决定各场胜负，分赛道的名次另行评定。",
+    "subtitle": "第二届 · QSC S2",
+    "organizer": "QG MAD CLUB",
+    "description": "第二届设 AMV 和 ASMV 两条赛道。入围后，选手可以自行约战，也可以由主办方抽签配对。每日对阵由观众投票决定胜负，终审评委另评各赛道的前三名及单项奖。",
+    "logo": "https://i0.hdslb.com/bfs/new_dyn/9bf6dbf5489d10dda3725ea870c495013493086890035344.png",
+    "announcements": [
+      {
+        "label": "宣传片 · Day & Night",
+        "url": "https://www.bilibili.com/video/BV1YWE46jEuf/",
+        "date": "2026-06-07"
+      },
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/1211137054724849688",
+        "date": "2026-07-10"
+      },
+      {
+        "label": "麦德工坊规则",
+        "url": "https://madproducer.com/archives/2434"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://www.bilibili.com/read/cv53815921/",
+        "date": "2026-11-08"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "qsc26-amv-1",
+        "title": "玛奇玛的诅咒",
+        "credits": [
+          "-ADR-"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "AMV",
+          "listOrder": "1",
+          "rank": 1
+        },
+        "note": "主办结果公告，单投待核。"
+      },
+      {
+        "slot": "qsc26-amv-7",
+        "title": "Cyberpsychosis",
+        "credits": [
+          "风不会停息__"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "AMV",
+          "listOrder": "7"
+        },
+        "note": "主办结果公告，单投待核。"
+      },
+      {
+        "slot": "qsc26-amv-9",
+        "title": "回到过去",
+        "credits": [
+          "澄田"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "AMV",
+          "listOrder": "9"
+        },
+        "note": "同题投稿署名不同，暂不合并。"
+      }
+    ]
+  }
+}

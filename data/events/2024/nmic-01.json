@@ -1,0 +1,30 @@
+{
+  "NMIC 第 1 届 2024": {
+    "start": "2024-02-17",
+    "end": "",
+    "periodLabel": "录播发布",
+    "slug": "nmic-01",
+    "series": "NMIC 第 1 届",
+    "intro": "NM-MAD-STUDIO 举办的限时 MAD 比赛。",
+    "subtitle": "第一届",
+    "organizer": "NM-MAD-STUDIO",
+    "description": "首届参赛者包括南京高校 MAD 研与牛魔组的作者。主办方 2 月 17 日发布录播，4 月 3 日补发入围合集。同年五月的第二届另设榜单。",
+    "logo": "",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "比赛录播",
+        "url": "https://www.bilibili.com/video/BV1uH4y1E7do/",
+        "date": "2024-02-17"
+      },
+      {
+        "label": "入围作品合集",
+        "url": "https://www.bilibili.com/video/BV1KC411j71z/",
+        "date": "2024-04-03"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "按主办方录播、首届合集与参赛者本人投稿核对。"
+  }
+}

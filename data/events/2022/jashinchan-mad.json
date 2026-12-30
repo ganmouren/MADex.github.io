@@ -1,0 +1,34 @@
+{
+  "邪神ちゃんMAD&動画投稿祭 2022": {
+    "start": "2022-08-19",
+    "end": "2022-09-11",
+    "periodLabel": "征稿",
+    "slug": "jashinchan-mad",
+    "series": "邪神ちゃんMAD&動画投稿祭",
+    "intro": "《邪神与厨二病少女》动画官方与 Niconico 联合举办的二创比赛，作者可以用官方提供的片段和立绘制作 MAD，评委按组别选出获奖作品。",
+    "subtitle": "邪神ちゃんMAD動画部門",
+    "organizer": "邪神ちゃんドロップキックX製作委員会、ニコニコ",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方征稿及分组规则",
+        "url": "https://prtimes.com/main/html/rd/p/000000074.000096446.html",
+        "date": "2022-08-13"
+      },
+      {
+        "label": "Niconico 活动页",
+        "url": "https://blog.nicovideo.jp/niconews/174755.html"
+      },
+      {
+        "label": "颁奖直播",
+        "url": "https://www.youtube.com/watch?v=j08Y1AQRYPo",
+        "date": "2022-09-23"
+      }
+    ],
+    "collections": [],
+    "region": "日本",
+    "format": "分组评选",
+    "scope": "只统计 MAD 动画部门中可核实的动画剪辑作品。"
+  }
+}

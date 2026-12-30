@@ -1,0 +1,197 @@
+{
+  "AniPAFE 2025": {
+    "start": "2025-08-31",
+    "end": "2025-09-30",
+    "periodLabel": "投稿",
+    "slug": "anipafe",
+    "series": "AniPAFE",
+    "intro": "日本 Niconico 上的 AMV 和 MAD 投稿比赛。观众投票选出综合奖，并按选曲、结构、幽默、创意和主题分别评奖。",
+    "subtitle": "AMV/MAD FESTIVAL in JAPAN",
+    "organizer": "ゆきのふ、yuu",
+    "description": "本届共有 126 项正式投稿。主办方公布了综合奖 60 部作品的名次，并为主题、创意、幽默、结构和选曲五个单项各列出 15 部获奖作品。并列名次沿用主办方榜单。",
+    "logo": "https://cdn.user.blog.st-hatena.com/blog_custom_icon/158751274/1651723001767693",
+    "announcements": [
+      {
+        "label": "参赛规则与日程",
+        "url": "https://anipafe.hatenablog.com/entry/AniPAFE2025",
+        "date": "2025-05-11"
+      },
+      {
+        "label": "综合奖与五项单项奖",
+        "url": "https://anipafe.hatenablog.com/entry/2025/11/08/183733",
+        "date": "2025-11-08"
+      },
+      {
+        "label": "综合奖及其他作品点评",
+        "url": "https://anipafe.hatenablog.com/entry/2025/12/06/171526",
+        "date": "2025-12-06"
+      },
+      {
+        "label": "单项奖作品点评",
+        "url": "https://anipafe.hatenablog.com/entry/2025/12/06/171552",
+        "date": "2025-12-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "全部 126 项参赛名单与投稿链接",
+        "url": "https://anipafe.hatenablog.com/entry/2025/08/31/000000"
+      },
+      {
+        "label": "主办方 Niconico 播放列表",
+        "url": "https://www.nicovideo.jp/user/10504841/mylist/78783384"
+      }
+    ],
+    "region": "日本",
+    "format": "观众投票",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "anipafe-25-5",
+        "title": "【MAD】夢をかなえてタコピー",
+        "credits": [
+          "hbrk（へべれけ）"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 60,
+          "awards": [
+            "幽默奖第 11 名",
+            "选曲奖第 9 名"
+          ],
+          "number": "5"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-24",
+        "title": "【MAD】TODAY【AniPAFE2025提出作品】",
+        "credits": [
+          "Piano@VISITOR"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "24"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-44",
+        "title": "【MAD】YESTERDAY【AniPAFE2025提出作品】",
+        "credits": [
+          "Piano@VISITOR"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "44"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-45",
+        "title": "【FGOMAD】躍動【妖精円卓領域アヴァロン･ル･フェ】",
+        "credits": [
+          "あすみん"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 49,
+          "number": "45"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-56",
+        "title": "【静止画MAD】約束のネバーランド x 正しくなれない",
+        "credits": [
+          "むん"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "56"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-68",
+        "title": "【MAD】ウマ娘×ブリーチ！【change】",
+        "credits": [
+          "リュウ"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "68"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-72",
+        "title": "【MAD】白雨 / Chainsaw Man",
+        "credits": [
+          "ゆん。"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 34,
+          "awards": [
+            "主题奖第 15 名"
+          ],
+          "number": "72"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-74",
+        "title": "AMV｜ OVER KILL (FUJI TRILL & KNUX) & CORETEX - BODY BAG Feat. rirugiliyangugili & ₩",
+        "credits": [
+          "脆弱"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "74"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-88",
+        "title": "【MAD】ウマムスメダリスト（新時代の扉）",
+        "credits": [
+          "さんちぇ"
+        ],
+        "result": {
+          "status": "参赛",
+          "rank": 33,
+          "awards": [
+            "主题奖第 14 名"
+          ],
+          "number": "88"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-92",
+        "title": "【ウマ娘シングレ】×鉄血のオルフェンズ【偽OP集】",
+        "credits": [
+          "N2Athena"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "92"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      },
+      {
+        "slot": "anipafe-25-99",
+        "title": "【MAD】 貴方の側に。 「薫る花は凛と咲く」",
+        "credits": [
+          "ブレイン"
+        ],
+        "result": {
+          "status": "参赛",
+          "number": "99"
+        },
+        "note": "主办方名单中的 Niconico 投稿已删除或无法找到。"
+      }
+    ]
+  }
+}

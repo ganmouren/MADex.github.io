@@ -1,0 +1,29 @@
+{
+  "Anime Festival Kassel AMV Contest 2023": {
+    "start": "2023-10-27",
+    "end": "2023-10-29",
+    "periodLabel": "漫展会期",
+    "slug": "anime-festival-kassel",
+    "series": "Anime Festival Kassel AMV Contest",
+    "intro": "Anime Festival Kassel 在德国卡塞尔举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "Anime Festival Kassel",
+    "description": "交稿截止日期为 10 月 20 日。首映和公开两组各评选前三名。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/08/25/anime-festival-kassel-2023/",
+        "date": "2023-08-25"
+      },
+      {
+        "label": "主办方章程和赛果",
+        "url": "https://www.animefestival.de/programm/1/AMV-Wettbewerb-prasentiert-von-AnimeRadiode"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "AMVNews Anon Con 2022": {
+    "start": "2022-11-01",
+    "end": "2023-01-31",
+    "periodLabel": "比赛时间",
+    "slug": "anon-con",
+    "series": "AMVNews Anon Con",
+    "intro": "AMVNews 的匿名比赛。作品在展映和评选期间隐去创作者姓名，赛后揭晓署名。",
+    "subtitle": "",
+    "organizer": "AMVNews",
+    "description": "本届从 2022 年 11 月延续至次年 1 月，仍按主办方命名归为 2022 届。除总榜之外，还公布动作、剧情、音乐同步及原创性等单项结果。",
+    "logo": "https://amvnews.ru/images/contests/AnonCon2022/AnonCon2022-banner.jpg",
+    "announcements": [
+      {
+        "label": "当届比赛资料",
+        "url": "https://amvnews.ru/page/65"
+      },
+      {
+        "label": "年度排名与单项奖",
+        "url": "https://amvnews.ru/news/5373",
+        "date": "2023-01-27"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映目录",
+        "url": "https://amvnews.ru/files/cat/68"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "综合排名与单项奖",
+    "scope": ""
+  }
+}

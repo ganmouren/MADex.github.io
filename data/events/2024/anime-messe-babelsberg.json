@@ -1,0 +1,33 @@
+{
+  "Anime Messe Babelsberg AMV Contest 2024": {
+    "start": "2024-07-19",
+    "end": "2024-07-21",
+    "periodLabel": "漫展会期",
+    "slug": "anime-messe-babelsberg",
+    "series": "Anime Messe Babelsberg AMV Contest",
+    "intro": "Anime Messe Babelsberg 在德国波茨坦举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "Anime Messe Babelsberg",
+    "description": "征稿截止日为 2024-07-10。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/06/20/anime-messe-babelsberg-2024-amv-wettbewerb/",
+        "date": "2024-06-20"
+      },
+      {
+        "label": "主办方征稿章程",
+        "url": "https://www.animemesse.de/en/programm/211/AMV-Wettbewerb-2024"
+      },
+      {
+        "label": "主办方征稿通知",
+        "url": "https://www.animemesse.de/news/147/Wettbewerbs-Anmeldungen-fur-die-Anime-Messe-2024-jetzt-online"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "",
+    "scope": ""
+  }
+}

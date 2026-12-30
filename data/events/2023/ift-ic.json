@@ -1,0 +1,34 @@
+{
+  "IFT IC 2023": {
+    "start": "2023-07-20",
+    "end": "2023-07-26",
+    "periodLabel": "比赛",
+    "slug": "ift-ic",
+    "series": "IFT IC",
+    "intro": "InFinite Team 举办的限时 MAD 比赛，参赛者从公布的曲包选曲，在截止前交稿。",
+    "subtitle": "第三届",
+    "organizer": "InFinite Team",
+    "description": "第三届限时创作赛设有新人赛。主办方按分 P 展映十二部入围作品，未公布名次的作品保留展映顺序。",
+    "logo": "https://i0.hdslb.com/bfs/archive/07ba77ed26bd50f8e8719019b921eaf31872e1b2.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv24247721/"
+      },
+      {
+        "label": "宣传片",
+        "url": "https://www.bilibili.com/video/BV1du4y1Z714/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围合集",
+        "url": "https://www.bilibili.com/video/BV13P411t7JX/",
+        "date": "2023-08-04"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "mader must die 2024": {
+    "start": "2024-03-30",
+    "end": "2024-09-30",
+    "periodLabel": "征稿",
+    "slug": "mader-must-die",
+    "series": "mader must die",
+    "intro": "晓组主办的主题 MAD 比赛。第二届设置恋爱、运动、艺术创作和架空非日常四条赛道。",
+    "subtitle": "第二届",
+    "organizer": "晓组",
+    "description": "第二届的三条赛道共展映 13 部作品。无限月读以异世界为主题，运动员以体育为主题，恋爱组收录爱情题材。主办方另设的画家赛道没有收到投稿。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/04/1742036838-03ece402176f1c97662991c18f7ef1a5442640371-e1716436317870.webp",
+    "announcements": [
+      {
+        "label": "征稿原文",
+        "url": "https://www.bilibili.com/read/cv33526271/"
+      },
+      {
+        "label": "赛制与截稿时间",
+        "url": "https://madproducer.cn/archives/199",
+        "date": "2024-04-01"
+      },
+      {
+        "label": "排名与得分",
+        "url": "https://www.bilibili.com/read/cv41723875/",
+        "date": "2025-05-19"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第二届参赛作品合集",
+        "url": "https://www.bilibili.com/video/BV11Y9qYWEVC/",
+        "date": "2025-03-03"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "官方展映共 13 部，已核到前八名和前七名的分数。"
+  }
+}

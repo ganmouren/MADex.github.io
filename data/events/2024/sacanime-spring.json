@@ -1,0 +1,34 @@
+{
+  "SacAnime Spring AMV Contest 2024": {
+    "start": "2024-03-29",
+    "end": "2024-03-31",
+    "periodLabel": "漫展会期",
+    "slug": "sacanime-spring",
+    "series": "SacAnime Spring AMV Contest",
+    "intro": "SacAnime 在加利福尼亚州罗斯维尔举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "SacAnime",
+    "description": "征稿截止日为 2024-03-02。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "春季赛征稿",
+        "url": "https://www.reddit.com/r/AMVmakers/comments/19703u4",
+        "date": "2024-01-15"
+      },
+      {
+        "label": "场馆会期记录",
+        "url": "https://www.atthegrounds.com/event/sacanime-spring-2024/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方比赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL63HO9A7AEhTZ3O009qWw7UFpjLoZupi_"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公开比赛播放列表，可见条目不代表全部投稿或获奖名单。"
+  }
+}

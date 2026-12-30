@@ -1,0 +1,30 @@
+{
+  "AnimeCon AMV Competition 2026": {
+    "start": "2026-04-17",
+    "end": "2026-04-19",
+    "periodLabel": "漫展会期",
+    "slug": "animecon-nl",
+    "series": "AnimeCon AMV Competition",
+    "intro": "AnimeCon 在赖斯韦克举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "AnimeCon",
+    "description": "本届在赖斯韦克举办。参赛作品在会场首映，观众和创作者分别投票。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛规则",
+        "url": "https://animemusikvideos.de/2026/03/19/animecon-2026-amv-wettbewerb/",
+        "date": "2026-03-19"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLZ7n_JKe1ZfWiv23Dyc1ES9F1OENwTzIY"
+      }
+    ],
+    "region": "荷兰",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "Anime Weekend Atlanta AMV 2020": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "anime-weekend-atlanta",
+    "series": "Anime Weekend Atlanta AMV",
+    "intro": "美国亚特兰大 Anime Weekend Atlanta 举办的音乐视频竞赛，Expo 与 Accolades 分别公布获奖名单。",
+    "subtitle": "",
+    "organizer": "Anime Weekend Atlanta",
+    "description": "按主办方公布的单元和奖项归档。不同单元中若有同一部作品，合并展示其获奖记录。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届赛果",
+        "url": "https://awa.amvawards.org/#h.r93ezv1axb8i"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-anime-weekend-atlanta-2020-fcb58b4c7afa",
+        "title": "I Was a Rockstar",
+        "credits": [
+          "DopplerDo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "15 Mins of Fame"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-momocon-2020-c10f938f212a",
+        "title": "STEVEN'S THE BEST!",
+        "credits": [
+          "Silent Hero"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "A Gem of a Video"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-9bcef9026f91",
+        "title": "Warriors on the Walls",
+        "credits": [
+          "Speedy180"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Balls to the Wall"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-7a7f108d3e9b",
+        "title": "Turbo Killer",
+        "credits": [
+          "Khalid"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Best Artistic"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-6c2b014a16eb",
+        "title": "Vagabound",
+        "credits": [
+          "MinetChan"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Best Game Music Video"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-f75a1ebcae24",
+        "title": "Ignorance to Bliss",
+        "credits": [
+          "StarTrinity009"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Best Live Action"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-d3907eb47d53",
+        "title": "My Super Dad",
+        "credits": [
+          "Maboroshi Studio"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Best Parody"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-f485185c773d",
+        "title": "Go the FUCK to Sleep Baby Yoda",
+        "credits": [
+          "Maboroshi Studio"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Best Storytelling"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-11ed459995d6",
+        "title": "Everything I Wanted",
+        "credits": [
+          "DopplerDo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Character Profile"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-c6a5a0a88eb4",
+        "title": "Greatest Show on Earth",
+        "credits": [
+          "StandardQuip"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "David Attenborough"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-77050856ea14",
+        "title": "Depper; A Memoir",
+        "credits": [
+          "Maboroshi Studio"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Jump the Shark"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-0e411485a8d6",
+        "title": "I tooth the Opnertunity and brushed with it",
+        "credits": [
+          "TheLazyDaze"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Most Tasteful"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-aad4e5cce870",
+        "title": "Gravity",
+        "credits": [
+          "StandardQuip"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Music Video Exposition (Expo)",
+          "section": "Music Video Exposition (Expo)",
+          "awards": [
+            "Most Uplifting"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-219418f611e5",
+        "title": "Bad Guy",
+        "credits": [
+          "Rider4Z"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Peer Review Online (PRO)",
+          "section": "Peer Review Online (PRO)",
+          "awards": [
+            "Best Action"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-13c0aecc17d0",
+        "title": "Hurricane",
+        "credits": [
+          "Nekokikat"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Peer Review Online (PRO)",
+          "section": "Peer Review Online (PRO)",
+          "awards": [
+            "Best Storytelling"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-anime-weekend-atlanta-2020-a20f5fec069b",
+        "title": "Dysphoria",
+        "credits": [
+          "StandardQuip"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Peer Review Online (PRO)",
+          "section": "Peer Review Online (PRO)",
+          "awards": [
+            "Best Technical"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "Anime Festival Orlando AMV Contest 2026": {
+    "start": "2026-06-21",
+    "end": "2026-06-21",
+    "periodLabel": "展映",
+    "slug": "anime-festival-orlando",
+    "series": "Anime Festival Orlando AMV Contest",
+    "intro": "Anime Festival Orlando 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Festival Orlando",
+    "description": "主办方从 137 份投稿选出 31 部，于 6 月 21 日展映。按动作冒险、喜剧戏仿、剧情惊悚、恋爱抒情及欢快舞曲分组，另有评委、观众和全场最佳等奖项。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2026 年入围与获奖名单",
+        "url": "https://afo.amvawards.org/#h.q0z5cb6m5hzt"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLcUwb4cnQnZuBYoen_o8a6XGaJSQRvZHP"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-cbb0f08e85429bb9b",
+        "title": "Anime Boyfriends",
+        "credits": [
+          "BasicObservations"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Comedy / Parody",
+          "awards": [
+            "Judge's Award"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

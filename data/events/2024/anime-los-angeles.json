@@ -1,0 +1,25 @@
+{
+  "Animé Los Angeles AMV Contest 2024": {
+    "start": "2024-01-04",
+    "end": "2024-01-07",
+    "periodLabel": "漫展会期",
+    "slug": "anime-los-angeles",
+    "series": "Animé Los Angeles AMV Contest",
+    "intro": "Animé Los Angeles 在加利福尼亚州举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Animé Los Angeles",
+    "description": "征稿截止日为 2023-12-02。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/11/09/anime-los-angeles-2024-amv-wettbewerb/",
+        "date": "2023-11-09"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

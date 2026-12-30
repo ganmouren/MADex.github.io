@@ -1,0 +1,552 @@
+{
+  "黄金祭 2026": {
+    "start": "2026-06-08",
+    "end": "2026-06-18",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {
+            "url": "https://t.bilibili.com/vote/h5/index/#/result?vote_id=19913412&from=comment&rid=116708958275503&type=8",
+            "left": 303,
+            "right": 237
+          },
+          "x": {}
+        },
+        "eventDate": "2026-06-08",
+        "left": [
+          {
+            "title": "散布星尘",
+            "author": "鸢泽落林",
+            "workId": "BV1LiE56SEiR"
+          },
+          {
+            "title": "空鸣",
+            "author": "懒白灬",
+            "workId": "sm46406764"
+          }
+        ],
+        "right": [
+          {
+            "title": "LOVE BULLET",
+            "author": "NinjaristicNinja",
+            "workId": "sm46406736"
+          },
+          {
+            "title": "我们由奇迹构成",
+            "author": "头盖骨炸裂Z",
+            "workId": "BV1pxEj6NEt5"
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2026-06-09",
+        "left": [
+          {
+            "title": "BU2Z",
+            "author": "詩衣音",
+            "workId": "BV1ExE262ERP"
+          },
+          {
+            "title": "普通/特殊",
+            "author": "YTdragon",
+            "workId": "BV1kXEQ6YEog"
+          },
+          {
+            "title": "Black or White",
+            "author": "长风BREEZE丶",
+            "workId": "BV18LEX6mEaL"
+          }
+        ],
+        "right": [
+          {
+            "title": "这家伙到底在做什么MAD呢",
+            "author": "靶子II",
+            "workId": "sm46410492"
+          },
+          {
+            "title": "论爱对天体的摄动作用",
+            "author": "一之上调和",
+            "workId": "BV1gAk6zQEg5"
+          },
+          {
+            "title": "CHILD KILLERS",
+            "author": "前島鹿子",
+            "workId": "sm46410501"
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2026-06-10",
+        "left": [
+          {
+            "title": "The 8000's Momentum",
+            "author": "荆棘鸟_Official",
+            "workId": "BV19BEZ6TE1b"
+          },
+          {
+            "title": "未熟",
+            "author": "茶茶歪_北",
+            "workId": "sm46414200"
+          },
+          {
+            "title": "幸福论",
+            "author": "雨宫口",
+            "workId": "BV1anEe6aEZB"
+          }
+        ],
+        "right": [
+          {
+            "title": "碎片",
+            "author": "盯一把3.0之中西医分部",
+            "workId": "BV1AgEQ6AEtU"
+          },
+          {
+            "title": "在超市后门吸烟的二人",
+            "author": "冬生夏阳",
+            "workId": "sm46414291"
+          },
+          {
+            "title": "死孕长梦",
+            "author": "_表表表面_",
+            "workId": "BV1GJEe6AEUL"
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2026-06-11",
+        "left": [
+          {
+            "title": "(W)HERE 【チェンソーマン】",
+            "author": "Pravda",
+            "workId": "sm46420262"
+          },
+          {
+            "title": "アオイの部屋にまた春が来た【櫂】",
+            "author": "Ea",
+            "workId": "sm46420270"
+          },
+          {
+            "title": "法の悪魔",
+            "author": "春",
+            "workId": "sm46419878"
+          }
+        ],
+        "right": [
+          {
+            "title": "火影忍者疾风传",
+            "author": "靶子II",
+            "workId": "sm46421793"
+          },
+          {
+            "title": "G-A-N-T-Z",
+            "author": "靶子II",
+            "workId": "sm46420283"
+          },
+          {
+            "title": "死狂",
+            "author": "靶子II",
+            "workId": "sm46420331"
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2026-06-12",
+        "left": [
+          {
+            "title": "无法向星星许愿的恋情",
+            "author": "talaovo",
+            "workId": "sm46419901"
+          },
+          {
+            "title": "毕业",
+            "author": "栖",
+            "workId": "sm46419978"
+          },
+          {
+            "title": "天鹅座β",
+            "author": "堀白HoriShiro",
+            "workId": "BV1GUJp6qEhz"
+          }
+        ],
+        "right": [
+          {
+            "title": "烟花照耀下的我们",
+            "author": "记忆里的秋刀鱼",
+            "workId": "sm46425693"
+          },
+          {
+            "title": "♀ ♡ ♀",
+            "author": "Yuuki-Kiri",
+            "workId": "sm46419985"
+          },
+          {
+            "title": "『青梅竹马』的再度启程",
+            "author": "作死的MT",
+            "workId": "sm46419976"
+          }
+        ]
+      },
+      {
+        "day": "Day 6",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2026-06-13",
+        "left": [
+          {
+            "title": "朦胧之春",
+            "author": "gMr",
+            "workId": "BV1sgEM6VEAn"
+          },
+          {
+            "title": "献给此刻迈步向前的你",
+            "author": "鲜血与荣耀",
+            "workId": "BV1hYJc6METM"
+          },
+          {
+            "title": "由此开始的爱恋由此终结",
+            "author": "Pacificator_源",
+            "workId": "BV1gRJs63ELQ"
+          }
+        ],
+        "right": [
+          {
+            "title": "不能忘记的回忆",
+            "author": "果毬",
+            "workId": "sm46428733"
+          },
+          {
+            "title": "抵达那片苍蓝天空之下的我们",
+            "author": "一只路过的芙铃",
+            "workId": "sm46428744"
+          },
+          {
+            "title": "于航迹云的终点之后",
+            "author": "定值电阻R1",
+            "workId": "sm46428753"
+          }
+        ]
+      },
+      {
+        "day": "Day 7",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {}
+        },
+        "eventDate": "2026-06-14",
+        "left": [
+          {
+            "title": "唱响往日",
+            "author": "知己之缈",
+            "workId": "sm46431375"
+          },
+          {
+            "title": "即使我不再是15岁",
+            "author": "正切_tangent",
+            "workId": "sm46431327"
+          },
+          {
+            "title": "悲壮感",
+            "author": "予告くん",
+            "workId": "sm46431388"
+          }
+        ],
+        "right": [
+          {
+            "title": "虚无之花",
+            "author": "群青色的颜料",
+            "workId": "BV1mCJA6uE6M"
+          },
+          {
+            "title": "焚天烬灰",
+            "author": "冰空の凛雨",
+            "workId": "sm46431304"
+          },
+          {
+            "title": "朋友亦女友",
+            "author": "析星曲",
+            "workId": "sm46431318"
+          }
+        ]
+      },
+      {
+        "day": "Day 8",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {
+            "url": "https://x.com/Mirai_MAD_Team/status/2066521503047508400",
+            "left": 1,
+            "right": 0
+          }
+        },
+        "eventDate": "2026-06-15",
+        "left": [
+          {
+            "title": "中庭少女",
+            "author": "伊之助aya",
+            "workId": "sm46437463"
+          },
+          {
+            "title": "我推是反派大小姐",
+            "author": "日菜子",
+            "workId": "sm46435279"
+          },
+          {
+            "title": "誰かと一緒に座って",
+            "author": "タラサキ",
+            "workId": "sm46437467"
+          }
+        ],
+        "right": [
+          {
+            "title": "那份血的记忆",
+            "author": "悸动的Tab",
+            "workId": "sm46435250"
+          },
+          {
+            "title": "为什么？",
+            "author": "skshan",
+            "workId": "sm46435284"
+          },
+          {
+            "title": "虹之原",
+            "author": "菜煎饼好吃",
+            "workId": "sm46435270"
+          }
+        ]
+      },
+      {
+        "day": "Day 9",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {
+            "url": "https://x.com/Mirai_MAD_Team/status/2066927463159263685",
+            "left": 1,
+            "right": 3
+          }
+        },
+        "eventDate": "2026-06-16",
+        "left": [
+          {
+            "title": "干花",
+            "author": "骐shiroal",
+            "workId": "sm46439645"
+          },
+          {
+            "title": "自分との決別",
+            "author": "たかboon",
+            "workId": "sm46439608"
+          },
+          {
+            "title": "爱的对白",
+            "author": "一与孤",
+            "workId": "sm46439680"
+          }
+        ],
+        "right": [
+          {
+            "title": "致比任何地方都遥远的你",
+            "author": "记忆里的秋刀鱼",
+            "workId": "sm46439634"
+          },
+          {
+            "title": "想接近的目标",
+            "author": "KabaMoriai",
+            "workId": "sm46439625"
+          },
+          {
+            "title": "一瞬",
+            "author": "kfilsr",
+            "workId": "sm46439672"
+          }
+        ]
+      },
+      {
+        "day": "Day 10",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "voteSources": {
+          "bili": {},
+          "x": {
+            "url": "https://x.com/Mirai_MAD_Team/status/2067818542934921440",
+            "left": 9,
+            "right": 8
+          }
+        },
+        "eventDate": "2026-06-17",
+        "left": [
+          {
+            "title": "Salvation",
+            "author": "望春鸟",
+            "workId": "sm46444496"
+          },
+          {
+            "title": "どんな言葉で語るだろう？",
+            "author": "BIDDO",
+            "workId": "sm46444479"
+          },
+          {
+            "title": "迷幻洗刷",
+            "author": "しんわ",
+            "workId": "sm46444500"
+          }
+        ],
+        "right": [
+          {
+            "title": "君の存在証明",
+            "author": "れーぜろ",
+            "workId": "sm46444472"
+          },
+          {
+            "title": "深海的鱼儿，在浅滩无法生存",
+            "author": "青椒肉丝球",
+            "workId": "sm46444490"
+          },
+          {
+            "title": "逆时针",
+            "author": "_OXOX_",
+            "workId": "sm46445640"
+          }
+        ]
+      },
+      {
+        "day": "Day 11",
+        "leftLabel": "朝",
+        "rightLabel": "夕",
+        "winner": "left",
+        "voteSources": {
+          "bili": {
+            "url": "https://t.bilibili.com/vote/h5/index/#/result?vote_id=20037325&from=comment",
+            "left": 98,
+            "right": 40
+          },
+          "x": {
+            "url": "https://x.com/Mirai_MAD_Team/status/2067818643573072173",
+            "left": 8,
+            "right": 11
+          }
+        },
+        "eventDate": "2026-06-18",
+        "left": [
+          {
+            "title": "陆生鱼类",
+            "author": "北穆__",
+            "workId": "sm46447574"
+          },
+          {
+            "title": "橼",
+            "author": "Marunouchi",
+            "workId": "sm46447576"
+          }
+        ],
+        "right": [
+          {
+            "title": "戏剧「 月世界旅行记」",
+            "author": "pluvia",
+            "workId": "sm46447568"
+          },
+          {
+            "title": "Lemonade Stick",
+            "author": "朝奈",
+            "workId": "sm46447564"
+          }
+        ]
+      }
+    ],
+    "slug": "mmgc",
+    "series": "黄金祭",
+    "intro": "Mirai MAD Team 自 2013 年起举办的静止画 MAD 活动。历届有邀请展映、公开征稿和分组对战等不同安排，分组名称和投票规则随当届主题变化。",
+    "subtitle": "朝与夕",
+    "organizer": "Mirai MAD Team",
+    "description": "本届以「朝」和「夕」分组，6 月 8 日至 18 日连续展映十一天，共有 62 部静止画 MAD。每天的作品按所属队伍分列两侧，依组计票。作品卡保留个人投稿和主办方单独发布的版本。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/11/1764308826-e7f86bbc52d62cf96da215b32a3c87fa523239.png@1192w.avif",
+    "announcements": [
+      {
+        "label": "征稿公告（麦德工坊）",
+        "url": "https://madproducer.cn/archives/2303",
+        "date": "2025-11-28"
+      },
+      {
+        "label": "主办方公告（修订）",
+        "url": "https://www.bilibili.com/opus/1140159430259638277",
+        "date": "2025-12-01"
+      },
+      {
+        "label": "截稿与展映延期公告",
+        "url": "https://www.bilibili.com/opus/1198790657993343009",
+        "date": "2026-05-05"
+      },
+      {
+        "label": "活动规则",
+        "url": "https://global.mirai-mad.com/cn/activity/2026/about"
+      },
+      {
+        "label": "海外报名",
+        "url": "https://twipla.jp/events/706394"
+      }
+    ],
+    "collections": [
+      {
+        "label": "哔哩哔哩合集",
+        "url": "https://www.bilibili.com/video/BV1DXEt6LENK/",
+        "date": "2026-06-08"
+      },
+      {
+        "label": "Niconico 系列",
+        "url": "https://www.nicovideo.jp/user/96755145/series/565742"
+      },
+      {
+        "label": "YouTube 播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLCcfdAUUr3qPlCJ87Cg_WGIhNBGD5KlTy"
+      },
+      {
+        "label": "黄金祭官网作品展映",
+        "url": "https://global.mirai-mad.com/cn/activity/2026/main"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "分组展映",
+    "scope": ""
+  }
+}

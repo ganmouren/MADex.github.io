@@ -1,0 +1,297 @@
+{
+  "AniPAFE 2022": {
+    "start": "2022-08-31",
+    "end": "2022-09-30",
+    "periodLabel": "征稿",
+    "slug": "anipafe",
+    "series": "AniPAFE",
+    "intro": "日本 Niconico 上的 AMV 和 MAD 投稿比赛。观众投票选出综合奖，并按选曲、结构、幽默、创意和主题分别评奖。",
+    "subtitle": "AMV/MAD FESTIVAL in JAPAN",
+    "organizer": "AniPAFE 運営",
+    "description": "",
+    "logo": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AniPAFE/20220505/20220505105012.png",
+    "announcements": [
+      {
+        "label": "征稿规则",
+        "url": "https://anipafe.hatenablog.com/entry/2022/08/18/082607",
+        "date": "2022-08-18"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://anipafe.hatenablog.com/entry/2022/11/06/195157",
+        "date": "2022-11-06"
+      },
+      {
+        "label": "获奖作品短评",
+        "url": "https://anipafe.hatenablog.com/entry/2022/12/31/190029",
+        "date": "2022-12-31"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方参赛目录",
+        "url": "https://anipafe.hatenablog.com/entry/2022/05/08/205657",
+        "date": "2022-05-08"
+      }
+    ],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "sm40895849",
+        "title": "鬼滅の刃 異体同心",
+        "credits": [
+          "ムスビ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "1"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm40993483",
+        "title": "【MAD】『非情階段』(修正版）【AniPAFE2022参加作品①】",
+        "credits": [
+          "Piano@VISITOR"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "3"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm40993511",
+        "title": "【MAD】『ARTEMIS ACCORDS』(修正版）【AniPAFE2022参加作品②】",
+        "credits": [
+          "Piano@VISITOR"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "4"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41011121",
+        "title": "侵略！イカ娘 - まとめMAD -",
+        "credits": [
+          "カラナ エ ソラナ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "23",
+          "awards": [
+            "幽默奖第 11 名",
+            "选曲奖第 20 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41050437",
+        "title": "【MAD】Perfume of love【君の名は。】",
+        "credits": [
+          "SHO"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "45"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41054732",
+        "title": "けいおん！ - まとめMAD -",
+        "credits": [
+          "カラナ エ ソラナ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "47"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41067495",
+        "title": "憶",
+        "credits": [
+          "鼻炎"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "54",
+          "rank": 11,
+          "awards": [
+            "结构奖第 10 名",
+            "选曲奖第 4 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41088928",
+        "title": "着せ恋 × voke",
+        "credits": [
+          "こーら"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "60",
+          "rank": 26
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41094316",
+        "title": "【静止画MAD】君の膵臓をたべたい「僕は選んだ、君みたいな人間になることを。」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "63",
+          "rank": 20,
+          "awards": [
+            "结构奖第 4 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41102457",
+        "title": "[MAD/AMV] 境界線上のホライゾン Season1 part1 / TERMINATED",
+        "credits": [
+          "堕天使†黒猫AMV"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "64"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41103037",
+        "title": "【静止画MAD】ハイキュー!! / シアワセ",
+        "credits": [
+          "ぶるーべ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "65",
+          "rank": 10,
+          "awards": [
+            "主题奖第 5 名",
+            "结构奖第 11 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41105185",
+        "title": "【ED】『抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？』EDムービー",
+        "credits": [
+          "くらしな"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "70",
+          "rank": 56
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41125228",
+        "title": "遙かな空へ",
+        "credits": [
+          "スゲシロシタ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "82"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41127054",
+        "title": "リコリス・リコイル「僕らの合言葉」",
+        "credits": [
+          "霧浦 一志"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "83"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41131052",
+        "title": "【MAD】リコリス・リコイル 花の塔×ALIVE",
+        "credits": [
+          "ピクルス"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "87"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41133416",
+        "title": "【複合MAD】ハッピーウェディング前ソング",
+        "credits": [
+          "にーち。"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "91",
+          "rank": 46,
+          "awards": [
+            "幽默奖第 9 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41149245",
+        "title": "【MAD】サイバーパンク：エッジランナーズ「NO SLEEP TILL TOKYO」",
+        "credits": [
+          "MMF"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "105",
+          "rank": 44
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41153755",
+        "title": "【MAD】超人X :abnormalize:",
+        "credits": [
+          "--Kei"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "113",
+          "rank": 17
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm41137784",
+        "title": "プリマドール 運命歯車",
+        "credits": [
+          "ムスビ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "132"
+        },
+        "note": "原投稿无法访问"
+      }
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "IFT IC 2021": {
+    "start": "",
+    "end": "",
+    "periodLabel": "比赛",
+    "slug": "ift-ic",
+    "series": "IFT IC",
+    "intro": "InFinite Team 举办的限时 MAD 比赛，参赛者从公布的曲包选曲，在截止前交稿。",
+    "subtitle": "第一届",
+    "organizer": "InFinite Team",
+    "description": "首届按风格分组，并评选综合名次。《合奏》获 Drama 并列第一与综合第一。主办方公开 15 部作品。",
+    "logo": "https://i2.hdslb.com/bfs/archive/e344c5b0fd5b03d99e8bc0141a25d95a7d70fb01.png",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "主办方作品记录",
+        "url": "https://www.bilibili.com/video/BV1KL411b7nV/",
+        "date": "2021-08-17"
+      },
+      {
+        "label": "SFS 组员参赛合集",
+        "url": "https://www.bilibili.com/video/BV1xh411i7rx/",
+        "date": "2021-08-21"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1KL411b7nV-p1",
+        "title": "“合奏”",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "section": "Drama",
+          "listOrder": "1",
+          "rank": 1,
+          "awards": [
+            "Drama 并列第一"
+          ]
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p2",
+        "title": "KARMA 缘",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "listOrder": "2"
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p4",
+        "title": "真刑啊  日子越来越有判头了",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "section": "Dance",
+          "listOrder": "4",
+          "awards": [
+            "Dance 第一"
+          ]
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p5",
+        "title": "远方",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "listOrder": "5"
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p6",
+        "title": "阴间活",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "section": "Psyche",
+          "listOrder": "6",
+          "awards": [
+            "迷幻第一"
+          ]
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p8",
+        "title": "《。。》",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "listOrder": "8"
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p9",
+        "title": "《再骂？》",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "listOrder": "9"
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p11",
+        "title": "崩坏界限",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "listOrder": "11"
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p12",
+        "title": "撞曲不可怕谁拉谁尴尬-回忆",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "listOrder": "12"
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p13",
+        "title": "奉太郎的爱情故事",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "section": "Romance",
+          "listOrder": "13",
+          "awards": [
+            "浪漫第一"
+          ]
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p14",
+        "title": "一代哟",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "listOrder": "14"
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      },
+      {
+        "slot": "BV1KL411b7nV-p15",
+        "title": "c8老师永远滴神",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "eventDate": "2021-08-17",
+          "listOrder": "15"
+        },
+        "note": "主办方分 P 已公开，尚未核实作者。"
+      }
+    ]
+  }
+}

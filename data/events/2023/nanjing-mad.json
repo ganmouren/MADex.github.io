@@ -1,0 +1,65 @@
+{
+  "南京高校 MAD 大赛 2023": {
+    "start": "2023-05-21",
+    "end": "2023-09-11",
+    "periodLabel": "征稿",
+    "slug": "nanjing-mad",
+    "series": "南京高校 MAD 大赛",
+    "intro": "南京高校 MAD 研主办，面向各地作者征稿，以入围合集展映作品并公布排名和单项奖。",
+    "subtitle": "第九届",
+    "organizer": "南京高校MAD研",
+    "description": "本届以南京高校 MAD 研名义举办，主办方合集公开 36 部入围作品。9 月 12 至 16 日另有五场表演赛。前四场由鸢尾、柑橘两组对决，最后一日为两位作者的 48 小时表演赛。表演赛与主赛分别展示，不据此推断入围。",
+    "logo": "https://i0.hdslb.com/bfs/article/7365a0c7ce9f5e80e50280549fafcb98250006741.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/798013694176919575",
+        "date": "2023-05-21"
+      },
+      {
+        "label": "入围结果预告",
+        "url": "https://www.bilibili.com/opus/840167836124971009",
+        "date": "2023-09-12"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/860845960203337753",
+        "date": "2023-11-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围稿件合集",
+        "url": "https://www.bilibili.com/video/BV1ZK4y1c7pz/"
+      },
+      {
+        "label": "表演赛 · Day 1",
+        "url": "https://www.bilibili.com/video/BV1az4y157bQ/",
+        "date": "2023-09-12"
+      },
+      {
+        "label": "表演赛 · Day 2",
+        "url": "https://www.bilibili.com/video/BV1nh4y1Y7se/",
+        "date": "2023-09-13"
+      },
+      {
+        "label": "表演赛 · Day 3",
+        "url": "https://www.bilibili.com/video/BV1Cu4y167EA/",
+        "date": "2023-09-14"
+      },
+      {
+        "label": "表演赛 · Day 4",
+        "url": "https://www.bilibili.com/video/BV1w94y1s7St/",
+        "date": "2023-09-15"
+      },
+      {
+        "label": "表演赛 · Day 5",
+        "url": "https://www.bilibili.com/video/BV18h4y1A7cK/",
+        "date": "2023-09-16"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": ""
+  }
+}

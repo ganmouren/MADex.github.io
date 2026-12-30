@@ -1,0 +1,38 @@
+{
+  "AMVNews AI Summer 2025": {
+    "start": "2025-07-01",
+    "end": "2025-10-01",
+    "periodLabel": "原定赛期",
+    "slug": "ai-summer",
+    "series": "AMVNews AI Summer",
+    "intro": "AMVNews 举办的夏季自由主题比赛，另设 AI 运用单项。",
+    "subtitle": "",
+    "organizer": "AMVNews",
+    "description": "主赛未限制题材和类型，参赛者可自选是否申报 AI 运用奖。官方页面列出的原赛期结束后继续展映，11 月 27 日公布总榜。",
+    "logo": "https://amvnews.ru/images/contests/AISummer2025/AISummer_banner.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://amvnews.ru/news/5633"
+      },
+      {
+        "label": "当届比赛资料",
+        "url": "https://amvnews.ru/page/71"
+      },
+      {
+        "label": "年度排名与单项奖",
+        "url": "https://amvnews.ru/news/5655",
+        "date": "2025-11-27"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映目录",
+        "url": "https://amvnews.ru/files/cat/74"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "综合排名与单项奖",
+    "scope": ""
+  }
+}

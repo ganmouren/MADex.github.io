@@ -1,0 +1,29 @@
+{
+  "Anime Expo AMV Competition 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-expo",
+    "series": "Anime Expo AMV Competition",
+    "intro": "Anime Expo 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Expo",
+    "description": "分七组进行评选，单列全场最佳与评委选择奖。官方节目单所列的频道首页不作为作品播放地址。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2025 年作品与评选结果",
+        "url": "https://ax.amvawards.org/#h.3vtmonej60mf"
+      }
+    ],
+    "collections": [
+      {
+        "label": "决赛作品清单",
+        "url": "https://youtube.com/playlist?list=PLYTMDuynrywWEEBAtjPmfSovcsWhoBcTJ"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

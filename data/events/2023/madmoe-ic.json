@@ -1,0 +1,165 @@
+{
+  "追光祭 · MADMOE IC 2023": {
+    "start": "2023-02-24",
+    "end": "2023-03-12",
+    "periodLabel": "比赛",
+    "slug": "madmoe-ic",
+    "series": "追光祭 · MADMOE IC",
+    "intro": "麦萌举办的限时 MAD 创作比赛。",
+    "subtitle": "",
+    "organizer": "MADMOE",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/762817747099844616"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://www.bilibili.com/opus/779325960707112961"
+      }
+    ],
+    "collections": [
+      {
+        "label": "评委看稿直播回放 2",
+        "url": "https://www.bilibili.com/video/BV1L84y1w75e/",
+        "date": "2023-03-19"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "record-bbe7977089c820",
+        "title": "日在咲园",
+        "credits": [
+          "简州熊猫"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 1
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-af2e86088bce50",
+        "title": "噩梦",
+        "credits": [
+          "侑子_YouZ"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-ddb925c70f594c",
+        "title": "刹那间",
+        "credits": [
+          "yzi"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-98345ac1777009",
+        "title": "后来的我们",
+        "credits": [
+          "夏影"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-5cf572047b851e",
+        "title": "生命的意义是终结还是延续",
+        "credits": [
+          "雪狐不想起床"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 1
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-9c56271232e8c2",
+        "title": "重新来过",
+        "credits": [
+          "徒しち"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 2
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-f8451a18dbbe98",
+        "title": "送别",
+        "credits": [
+          "银河千川"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-bbfcf2d228a42e",
+        "title": "世界上的另一个我",
+        "credits": [
+          "Sticker"
+        ],
+        "result": {
+          "status": "入围"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-8ecae7dcb00239",
+        "title": "一条同学总是情不自禁",
+        "credits": [
+          "梦想是在睡眠中进步"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 1
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-a6e64c8ef5f137",
+        "title": "北冥之子",
+        "credits": [
+          "Yobi"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 2
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "record-c869b20013a7f5",
+        "title": "无法拒绝孤独的她",
+        "credits": [
+          "恋爱少女漫"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "HanamiCon AMV Contest 2025": {
+    "start": "2025-05-30",
+    "end": "2025-06-01",
+    "periodLabel": "漫展会期",
+    "slug": "hanamicon",
+    "series": "HanamiCon AMV Contest",
+    "intro": "HanamiCon 在奥地利格拉茨举办的 AMV 比赛。",
+    "subtitle": "",
+    "organizer": "HanamiCon",
+    "description": "当届主题为 Keep it Hot，允许投稿 2024 年 5 月 31 日以来已公开的作品。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2025/04/10/hanamicon-2025-amv-wettbewerb/",
+        "date": "2025-04-10"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "作品评选",
+    "scope": ""
+  }
+}

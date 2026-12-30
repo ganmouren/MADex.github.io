@@ -1,0 +1,24 @@
+{
+  "MomoCon AMV Contest 2021": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "momocon",
+    "series": "MomoCon AMV Contest",
+    "intro": "亚特兰大 MomoCon 的 AMV 比赛按题材设奖，另设评委、作者和主办方特别奖。",
+    "subtitle": "",
+    "organizer": "MomoCon",
+    "description": "收录主赛 AMV 的公开获奖及入围作品。分组列出的作品按官方名单排布，特别奖单独保留。",
+    "logo": "https://i.ytimg.com/vi/XS3mk26Obik/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "当届赛果",
+        "url": "https://momo.amvawards.org/#h.dtclikue4mmd"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

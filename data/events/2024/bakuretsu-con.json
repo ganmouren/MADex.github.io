@@ -1,0 +1,29 @@
+{
+  "Bakuretsu Con AMV Contest 2024": {
+    "start": "2024-10-25",
+    "end": "2024-10-27",
+    "periodLabel": "漫展会期",
+    "slug": "bakuretsu-con",
+    "series": "Bakuretsu Con AMV Contest",
+    "intro": "Bakuretsu Con 在佛蒙特州科尔切斯特举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Bakuretsu Con",
+    "description": "征稿截止日为 2024-09-13。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/08/29/bakuretsu-con-2024-amv-wettbewerb/",
+        "date": "2024-08-29"
+      },
+      {
+        "label": "AMV Awards · 2024 入围与赛果",
+        "url": "https://bakuretsu.amvawards.org/#h.dro370nt3lsx"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

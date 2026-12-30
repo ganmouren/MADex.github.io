@@ -1,0 +1,47 @@
+{
+  "Anime NYC AMV Contest 2023": {
+    "start": "2023-11-17",
+    "end": "2023-11-19",
+    "periodLabel": "漫展会期",
+    "slug": "anime-nyc",
+    "series": "Anime NYC AMV Contest",
+    "intro": "Anime NYC 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime NYC",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://anyc.amvawards.org/#h.fif1z07j7yqd"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.crunchyroll.com/news/latest/2023/11/16/anime-nyc-august-2024"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围展映播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLajji9ZWbPwfP8rUiCXYpjqJ84v7zOymY"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-e003ce2a4a86028",
+        "title": "Fire and Rain",
+        "credits": [
+          "PantsAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

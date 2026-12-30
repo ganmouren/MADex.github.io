@@ -1,0 +1,355 @@
+{
+  "AniPAFE 2023": {
+    "start": "2023-08-31",
+    "end": "2023-09-30",
+    "periodLabel": "征稿",
+    "slug": "anipafe",
+    "series": "AniPAFE",
+    "intro": "日本 Niconico 上的 AMV 和 MAD 投稿比赛。观众投票选出综合奖，并按选曲、结构、幽默、创意和主题分别评奖。",
+    "subtitle": "AMV/MAD FESTIVAL in JAPAN",
+    "organizer": "AniPAFE 運営",
+    "description": "8 月 31 日至 9 月 30 日在 Niconico 投稿，10 月 2 日至 15 日由观众投票。综合榜列出 70 部作品，主题奖列出 10 部。幽默、演出、结构和选曲四项各列 15 部，单项与综合榜分别计名次。",
+    "logo": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AniPAFE/20220505/20220505105012.png",
+    "announcements": [
+      {
+        "label": "征稿规则",
+        "url": "https://anipafe.hatenablog.com/entry/AniPAFE2023"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://anipafe.hatenablog.com/entry/2023/11/06/001830",
+        "date": "2023-11-06"
+      },
+      {
+        "label": "获奖作品短评",
+        "url": "https://anipafe.hatenablog.com/entry/2023/12/31/003143",
+        "date": "2023-12-31"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方参赛目录",
+        "url": "https://anipafe.hatenablog.com/entry/2023/06/03/175854",
+        "date": "2023-06-03"
+      }
+    ],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "按主办方公布的原投稿编号排列。第 87 号转为支援稿，保留后续原编号。失效投稿若能查到其他版本，仍归入同一项。",
+    "pending": [
+      {
+        "slot": "sm42694330",
+        "title": "【MAD】本気っくタイム【AniPAFE2023投稿動画】",
+        "credits": [
+          "Piano@VISITOR"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "8",
+          "rank": 63
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42698384",
+        "title": "【ＭＡＤ】無職転生Ⅱ ～燈～",
+        "credits": [
+          "ドノヴァン"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "15"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42582697",
+        "title": "【静止画MAD】塩対応の佐藤さんが俺にだけ甘い「恋とcafe terrace」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "18",
+          "rank": 58,
+          "awards": [
+            "演出奖第 7 名"
+          ]
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42711801",
+        "title": "光るエンドロール（彼女、お借りします MAD)",
+        "credits": [
+          "え～た（η)"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "33"
+        },
+        "note": "Niconico 未找到原投稿，尚不能确定删除原因。"
+      },
+      {
+        "slot": "sm42715097",
+        "title": "【MAD】サンジvsクイーン&ゾロvsキング【ピースサイン】【1080p60】",
+        "credits": [
+          "リュウ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "35"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42631777",
+        "title": "【AniPAFE2023】ファンファーレ【茄子 アンダルシアの夏】",
+        "credits": [
+          "k10(ケーテン)"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "38",
+          "rank": 21,
+          "awards": [
+            "结构奖第 8 名"
+          ]
+        },
+        "note": "Niconico 未找到原投稿，尚不能确定删除原因。"
+      },
+      {
+        "slot": "sm42716170",
+        "title": "【静止画MAD】アオのハコ「メロウ」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "40",
+          "rank": 5,
+          "awards": [
+            "主题奖第 3 名",
+            "演出奖第 13 名",
+            "结构奖第 3 名",
+            "选曲奖第 10 名"
+          ]
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42719134",
+        "title": "【複合MAD】サインはB",
+        "credits": [
+          "にーち。"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "41"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42722459",
+        "title": "[MAD] Colorful Palette [ぼっち・ざ・ろっく！]",
+        "credits": [
+          "ヤンヤンつけボー食べやんだ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "43",
+          "rank": 11,
+          "awards": [
+            "选曲奖第 7 名"
+          ]
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42722344",
+        "title": "【複合MAD】LEADER",
+        "credits": [
+          "Layra"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "48"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42744431",
+        "title": "[MAD]「描いた未来は」",
+        "credits": [
+          "井ノ上千束"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "59"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42759181",
+        "title": "【MAD】もしもアニメ『スキップとローファー』の放送時間がニチアサ特撮枠に変更されたら♪【偽OPEDほか】",
+        "credits": [
+          "tosutosu"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "67",
+          "rank": 41,
+          "awards": [
+            "幽默奖第 15 名"
+          ]
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42761047",
+        "title": "【#ぼっち・ざ・ろっく】君の青春は輝いているか【#メタルダー】",
+        "credits": [
+          "（‘-‘）"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "70",
+          "rank": 50,
+          "awards": [
+            "幽默奖第 12 名"
+          ]
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42761513",
+        "title": "【MAD】MAKE PEACE",
+        "credits": [
+          "ba-yashi"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "71"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42784175",
+        "title": "【MAD】Retrun to myself【AniPAFE2023投稿動画 2本目】",
+        "credits": [
+          "Piano@VISITOR"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "82"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42797598",
+        "title": "【手描きウマ娘】カノープスで進行形【未確認で進行形EDパロ】",
+        "credits": [
+          "薄緑"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "90",
+          "rank": 36
+        },
+        "note": "Niconico 原投稿已删除。主办方原单标为手绘，仅保留名单与名次。"
+      },
+      {
+        "slot": "sm42804626",
+        "title": "【静止画MAD】ハイキュー!! FINAL Vリーグ編【美しい日】",
+        "credits": [
+          "ハイネケン"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "99"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42818738",
+        "title": "Bou Dream",
+        "credits": [
+          "ｎｏｈｏ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "104",
+          "rank": 39,
+          "awards": [
+            "幽默奖第 3 名",
+            "选曲奖第 12 名"
+          ]
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42825505",
+        "title": "【ウマ娘3期放送記念MAD】To be continued …",
+        "credits": [
+          "高原マコト"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "111"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42829084",
+        "title": "【MAD】葬送のフリーレン【旅人の唄】",
+        "credits": [
+          "ハイネケン"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "127"
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42829337",
+        "title": "【複合MAD】煩悩遊戯",
+        "credits": [
+          "Layra"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "130",
+          "rank": 34
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42829209",
+        "title": "【まとめ】涼宮ハルヒの憂鬱 『晴』/『雪』【MAD】",
+        "credits": [
+          "カラナ エ ソラナ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "131",
+          "rank": 54
+        },
+        "note": "Niconico 原投稿已删除。"
+      },
+      {
+        "slot": "sm42829714",
+        "title": "【SPECIALZ】呪術廻戦【MAD/AMV】",
+        "credits": [
+          "MAY"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "139",
+          "rank": 37
+        },
+        "note": "Niconico 原投稿已删除。"
+      }
+    ]
+  }
+}

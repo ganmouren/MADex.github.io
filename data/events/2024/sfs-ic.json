@@ -1,0 +1,40 @@
+{
+  "SFS IC 2024": {
+    "start": "2024-10-01",
+    "end": "2024-10-05",
+    "periodLabel": "比赛",
+    "slug": "sfs-ic",
+    "series": "SFS IC",
+    "intro": "Still Fantasy Studio 举办的限时 AMV 比赛，参赛者从赛时公布的曲目中选曲创作。",
+    "subtitle": "第三届 · 怒火青春 La Haine",
+    "organizer": "Still Fantasy Studio",
+    "description": "主办方公开 65 份来稿，其中 2 份不计总排名。合集中有 15 个独立展映分 P，未公布作品名时沿用原分 P 标题。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/10/1742034071-1729261123-1726321313-bd4a8770ff51e41d636d717565b32ec31406248644-e1729261142799.webp",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv38704567/"
+      },
+      {
+        "label": "麦德工坊转载",
+        "url": "https://madproducer.cn/archives/764",
+        "date": "2024-09-14"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://madproducer.cn/archives/868",
+        "date": "2024-10-21"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十五名合集",
+        "url": "https://www.bilibili.com/video/BV1QDy8YxENb/",
+        "date": "2024-10-20"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "前十五名有独立展映分 P，合集之外另录个人投稿。"
+  }
+}

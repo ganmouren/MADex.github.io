@@ -1,0 +1,164 @@
+{
+  "MADMAX 2021": {
+    "start": "2021-12-23",
+    "end": "2021-12-28",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "winner": "left",
+        "eventDate": "2021-12-23",
+        "left": [
+          {
+            "title": "Spring Ephemeral",
+            "author": "SuireNn",
+            "workId": "sm39782102",
+            "votes": 73
+          }
+        ],
+        "right": [
+          {
+            "title": "DARK AND LIGHT",
+            "author": "Kobai",
+            "workId": "sm39784747",
+            "votes": 51
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "winner": "left",
+        "eventDate": "2021-12-24",
+        "left": [
+          {
+            "title": "海沙风云",
+            "author": "Chiba Awako",
+            "workId": "sm39782037",
+            "votes": 85
+          }
+        ],
+        "right": [
+          {
+            "title": "タコピーの原罪",
+            "author": "ギールベルト",
+            "workId": "sm39793708",
+            "votes": 7
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "winner": "right",
+        "eventDate": "2021-12-25",
+        "left": [
+          {
+            "title": "Rapport",
+            "author": "葉脈",
+            "workId": "sm39799228",
+            "votes": 43
+          }
+        ],
+        "right": [
+          {
+            "title": "どきどき~▲",
+            "author": "KLN",
+            "workId": "sm39782164",
+            "votes": 92
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "winner": "right",
+        "eventDate": "2021-12-26",
+        "left": [
+          {
+            "title": "無くて在るモノ",
+            "author": "sAlmOn",
+            "workId": "sm39799585",
+            "votes": 55
+          }
+        ],
+        "right": [
+          {
+            "title": "Dear, My, Friend.",
+            "author": "柳",
+            "workId": "sm39785162",
+            "votes": 79
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "winner": "right",
+        "eventDate": "2021-12-27",
+        "left": [
+          {
+            "title": "「夢」の約束",
+            "author": "高橋Datto",
+            "workId": "sm39782194",
+            "votes": 41
+          }
+        ],
+        "right": [
+          {
+            "title": "Illustrated Love",
+            "author": "新月",
+            "workId": "sm39807569",
+            "votes": 44
+          }
+        ]
+      },
+      {
+        "day": "Day 6",
+        "winner": "right",
+        "status": "真紅るり 未提出，tehe 不战而胜",
+        "eventDate": "2021-12-28",
+        "left": [
+          {
+            "title": "",
+            "author": "真紅るり"
+          }
+        ],
+        "right": [
+          {
+            "title": "瞬間、心豊かに",
+            "author": "tehe",
+            "workId": "sm39815155"
+          }
+        ]
+      }
+    ],
+    "slug": "madmax",
+    "series": "MADMAX",
+    "intro": "日本的静止画 MAD 对战赛。每组作品同时公开，由观众投票决定胜负。赛程按日编排，作者的连胜记录还关系到赛事称号。",
+    "subtitle": "静止画 MAD 对战",
+    "organizer": "ぐんま",
+    "description": "",
+    "logo": "https://twipla.jp/imgs/2108/600787445329229.png",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://twipla.jp/events/488087"
+      },
+      {
+        "label": "主办方历年对战及票数",
+        "url": "https://www7b.biglobe.ne.jp/~visitor/mad_max/mad_max_date.htm"
+      },
+      {
+        "label": "赛程资料",
+        "url": "https://babanba-n.mydns.jp/blog/2021/12/21/23%E6%97%A5%E3%82%88%E3%82%8A-mad-max-%E9%96%8B%E5%A7%8B",
+        "date": "2021-12-21"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方投稿",
+        "url": "https://www.nicovideo.jp/user/18317506/video"
+      }
+    ],
+    "region": "日本",
+    "format": "一对一对战",
+    "scope": ""
+  }
+}

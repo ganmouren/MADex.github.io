@@ -1,0 +1,115 @@
+{
+  "Kumoricon AMV Contest 2024": {
+    "start": "2024-11-08",
+    "end": "2024-11-10",
+    "periodLabel": "漫展会期",
+    "slug": "kumoricon",
+    "series": "Kumoricon AMV Contest",
+    "intro": "美国波特兰 Kumoricon 的 AMV 比赛设观众票选的类别奖及评委特别奖。",
+    "subtitle": "",
+    "organizer": "Kumoricon",
+    "description": "征稿截止日为 2024-08-31。",
+    "logo": "https://www.kumoricon.org/sitehistory/2024/images/thumbnail-2024.png",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/08/08/kumoricon-2024-amv-wettbewerb/",
+        "date": "2024-08-08"
+      },
+      {
+        "label": "AMV Awards · 2024 入围与赛果",
+        "url": "https://kumoricon.amvawards.org/#h.okaji9247s2l"
+      },
+      {
+        "label": "官方获奖名单",
+        "url": "https://www.kumoricon.org/sitehistory/2025/amv-contest-2024.html"
+      },
+      {
+        "label": "当届 AMV 比赛与参赛规则",
+        "url": "https://www.kumoricon.org/sitehistory/2024/amv-contest.html"
+      },
+      {
+        "label": "官方获奖名单与投稿链接",
+        "url": "https://www.kumoricon.org/amv-contest/2024"
+      }
+    ],
+    "collections": [
+      {
+        "label": "比赛展映",
+        "url": "https://www.youtube.com/watch?v=zIjB9nmsTtc"
+      },
+      {
+        "label": "获奖作品展映",
+        "url": "https://www.youtube.com/watch?v=0TACuqew-Pw"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-e4f5b10085e8cfd",
+        "title": "So Pretty in the Sky",
+        "credits": [
+          "Mysunsai"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "INTENSITY"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-797e494a12d7dfb",
+        "title": "White Night: Curses Wild",
+        "credits": [
+          "Ileia"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "UPBEAT/FUN"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-bdabe583d266c83",
+        "title": "Shadows Of Your Heart",
+        "credits": [
+          "KaleaAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "RETRO"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-d50b5643993612d",
+        "title": "Tears of the Koroks",
+        "credits": [
+          "Mysunsai"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "GUILTY PLEASURES"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-0a6b4c8e7bc1c90",
+        "title": "Bonfire",
+        "credits": [
+          "Obsidian Zero"
+        ],
+        "result": {
+          "status": "未入围",
+          "section": "BEST NON-FINALIST",
+          "awards": [
+            "Best Non-Finalist"
+          ]
+        },
+        "note": "官方获奖展映 40:25，仍待补单片。https://www.youtube.com/watch?v=0TACuqew-Pw&t=2425s"
+      }
+    ]
+  }
+}

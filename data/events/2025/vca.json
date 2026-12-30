@@ -1,0 +1,36 @@
+{
+  "Viewers' Choice Awards 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "vca",
+    "series": "Viewers' Choice Awards",
+    "intro": "由 AnimeMusicVideos.org 社区提名、投票，评选上一年度发布的 AMV。",
+    "subtitle": "VCA 2025",
+    "organizer": "AnimeMusicVideos.org",
+    "description": "本届评选 2024 年公开的作品。提名、决赛入围和最终获奖按单项分别记录。年度作者为 NinjaristicNinja。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "提名名单",
+        "url": "https://docs.google.com/spreadsheets/d/1fXd6V8elpk7UyTd7AaAzl_SvKqyBicYMPlbJ8-4D4y8/edit?usp=sharing"
+      },
+      {
+        "label": "决赛入围名单",
+        "url": "https://docs.google.com/spreadsheets/d/1bi94Tq7XlcQxT8QsvojcIiEbXJQ5xvO5yBwrnSYRdhY/edit?usp=sharing"
+      },
+      {
+        "label": "AMV Awards · 2025 年赛果",
+        "url": "https://www.amvawards.org/vcas/vca-winners#h.gci3zuj5mg2m"
+      },
+      {
+        "label": "社区公告",
+        "url": "https://www.animemusicvideos.org/forum/viewforum.php?f=164"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "观众投票",
+    "scope": ""
+  }
+}

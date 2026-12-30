@@ -1,0 +1,192 @@
+{
+  "IFT IC 2025": {
+    "start": "2025-07-03",
+    "end": "2025-07-07",
+    "periodLabel": "比赛",
+    "slug": "ift-ic",
+    "series": "IFT IC",
+    "intro": "InFinite Team 举办的限时 MAD 比赛，参赛者从公布的曲包选曲，在截止前交稿。",
+    "subtitle": "第五届 · 斩映祭 Slashvid",
+    "organizer": "InFinite Team、麦德工坊、麦德映画（北京）动画科技有限公司",
+    "description": "本届限时创作以「斩映祭」为主题。主办方发布了前十名合辑，结果页逐项列至第 18 名。AMV France 和 Soul’s Team 协办，归幌-Azuri、若亲if 分别负责中文和英文赛务。主办方在合辑简介中说明共收到 32 部，入围 17 部，与正式结果页列出的名次范围不同。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/05/1747290528-IFT-IC-_5.webp",
+    "announcements": [
+      {
+        "label": "主办方公告",
+        "url": "https://www.bilibili.com/opus/1080043404331581463",
+        "date": "2025-06-19"
+      },
+      {
+        "label": "比赛公告",
+        "url": "https://madproducer.cn/archives/1925",
+        "date": "2025-06-19"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://madproducer.cn/archives/2107",
+        "date": "2025-07-20"
+      },
+      {
+        "label": "宣传片 · 斩映祭",
+        "url": "https://www.bilibili.com/video/BV17xMUzuE7W/",
+        "date": "2025-06-15"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV1ABg8zKE9A/",
+        "date": "2025-07-20"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "ift-ic-25-1ca9f382a7a0",
+        "title": "MODERN APO/DRASIS",
+        "credits": [
+          "Indigo Team (Feat. Azexous & Ben)"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 1
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-74458452d2a2",
+        "title": "Search",
+        "credits": [
+          "ZeroWY"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 2
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-e5daba93b2f2",
+        "title": "AI & 爱",
+        "credits": [
+          "简州熊猫"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 3
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-afc6a7c3cdd9",
+        "title": "无敌SYY一拳打爆地球",
+        "credits": [
+          "阿柯"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 4
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-f1757545c8de",
+        "title": "灵魂记忆",
+        "credits": [
+          "丸摩魔"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 5
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-4bad952db75e",
+        "title": "Light Pollution",
+        "credits": [
+          "Akum"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 7
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-a05cac5dd66a",
+        "title": "万雌王",
+        "credits": [
+          "A神信徒"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 9
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-9266ea39932b",
+        "title": "如果你MAD做的很烂那就跳舞",
+        "credits": [
+          "时时的倾"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 12
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-69ba6bcadd8c",
+        "title": "俺马猴女王的考验",
+        "credits": [
+          "adranamiyumu"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 14
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-9c8152910e9f",
+        "title": "狂斗",
+        "credits": [
+          "KFC吮指原味鸡拿铁"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-90f566354ef3",
+        "title": "In the middle of summer",
+        "credits": [
+          "rav"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 17
+        },
+        "note": ""
+      },
+      {
+        "slot": "ift-ic-25-b7e3896113e6",
+        "title": "跨越昨日",
+        "credits": [
+          "lod"
+        ],
+        "result": {
+          "status": "入围",
+          "rank": 18
+        },
+        "note": ""
+      }
+    ]
+  }
+}

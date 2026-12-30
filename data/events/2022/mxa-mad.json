@@ -1,0 +1,51 @@
+{
+  "梦汐 MXA MAD Contest 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "征稿",
+    "slug": "mxa-mad",
+    "series": "梦汐 MXA MAD Contest",
+    "intro": "梦汐动漫社举办的 MAD 创作比赛，按届征稿并组织直播评审。",
+    "subtitle": "第四至六届",
+    "organizer": "梦汐动漫社",
+    "description": "第四届由主办方选出六部作品集中展映，合集简介附有各片的单独投稿。",
+    "logo": "https://i0.hdslb.com/bfs/article/8881f4e8c5f161117e1ec010ca56fc0072464ab7.jpg",
+    "announcements": [
+      {
+        "label": "第四届征稿",
+        "url": "https://www.bilibili.com/opus/625038872540488349",
+        "date": "2022-02-10"
+      },
+      {
+        "label": "第四届评委及直播",
+        "url": "https://www.bilibili.com/opus/634512651331829761",
+        "date": "2022-03-06"
+      },
+      {
+        "label": "第四届结果",
+        "url": "https://www.bilibili.com/opus/638892654688469010",
+        "date": "2022-03-18"
+      },
+      {
+        "label": "第五届征稿",
+        "url": "https://www.bilibili.com/opus/648488986109542440",
+        "date": "2022-04-13"
+      },
+      {
+        "label": "第六届新人王征稿",
+        "url": "https://www.bilibili.com/opus/711694016913080377",
+        "date": "2022-09-30"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第四届优秀稿件",
+        "url": "https://www.bilibili.com/video/BV1xZ4y127dH/",
+        "date": "2022-04-10"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

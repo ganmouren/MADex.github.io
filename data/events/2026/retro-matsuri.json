@@ -1,0 +1,69 @@
+{
+  "Retro Matsuri AMV Contest 2026": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "retro-matsuri",
+    "series": "Retro Matsuri AMV Contest",
+    "intro": "Retro Matsuri 举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Retro Matsuri",
+    "description": "主赛设动作、剧情、欢快、恋爱、其他和喜剧组，除各组优胜外，还颁发 Wild Card、Coordinator Pick 和 Throwback Beats 等特别奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2026 年入围与获奖名单",
+        "url": "https://retromatsuri.com/2026-amv-contest-finalists-winners/",
+        "date": "2026-07-27"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-4cd4529750658dfa8",
+        "title": "Fall Out (Magical) Girl",
+        "credits": [
+          "JMI Productions"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action",
+          "awards": [
+            "Wild Card Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-dca699d46dc311ec7",
+        "title": "Meet Me at Tropical Land",
+        "credits": [
+          "MarshmallowGoop"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance",
+          "awards": [
+            "Category Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-31f77bf9fd7161ebe",
+        "title": "Memories Reawakened",
+        "credits": [
+          "Violet Skies"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "AnimeCon AMV Competition 2025": {
+    "start": "2025-05-02",
+    "end": "2025-05-04",
+    "periodLabel": "漫展会期",
+    "slug": "animecon-nl",
+    "series": "AnimeCon AMV Competition",
+    "intro": "AnimeCon 在赖斯韦克举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "AnimeCon",
+    "description": "本届在赖斯韦克举办。参赛作品在会场首映，观众和创作者分别投票。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛规则",
+        "url": "https://animemusikvideos.de/2025/01/30/animecon-2025-amv-wettbewerb/",
+        "date": "2025-01-30"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLZ7n_JKe1ZfWLu2h71N9QyBgqzrTb7BOz"
+      }
+    ],
+    "region": "荷兰",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

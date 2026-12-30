@@ -1,0 +1,25 @@
+{
+  "REIC 2020": {
+    "start": "",
+    "end": "",
+    "periodLabel": "比赛",
+    "slug": "reic",
+    "series": "REIC",
+    "intro": "Rewind Studio 举办的限时 AMV 剪辑比赛。",
+    "subtitle": "第四届",
+    "organizer": "Rewind Studio",
+    "description": "第四届收到 93 份有效稿件，前十名在主办方账号分 P 公开。",
+    "logo": "https://i1.hdslb.com/bfs/archive/3f0a8e3b4693f5f81172d3992dfdf2bd1310459b.jpg",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV155411b7na/",
+        "date": "2020-08-31"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

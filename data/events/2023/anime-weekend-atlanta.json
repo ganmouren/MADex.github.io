@@ -1,0 +1,64 @@
+{
+  "Anime Weekend Atlanta AMV 2023": {
+    "start": "2023-10-26",
+    "end": "2023-10-29",
+    "periodLabel": "漫展会期",
+    "slug": "anime-weekend-atlanta",
+    "series": "Anime Weekend Atlanta AMV",
+    "intro": "美国亚特兰大 Anime Weekend Atlanta 举办的音乐视频竞赛，Expo 与 Accolades 分别公布获奖名单。",
+    "subtitle": "",
+    "organizer": "Anime Weekend Atlanta",
+    "description": "本届设 Expo、Accolades 和 Masters 三项。Accolades 由参赛者互评，Masters 仅接受有获奖经历的作者。",
+    "logo": "https://www.eventeny.com/event-pics/11623-cover-705br66j1lr61666638199-1200.jpg",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://awa.amvawards.org/#h.q0z5cb6m5hzt"
+      },
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/04/20/awa-2023-amv-wettbewerb/",
+        "date": "2023-04-20"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-anime-weekend-atlanta-2023-15786e2fa0b9",
+        "title": "Yours, Shimerella",
+        "credits": [
+          "Crows"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Expo",
+          "awards": [
+            "Most Fashion Forward"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-eb8784c5ab19378",
+        "title": "Marionettes, Eyes, and Poltergeists",
+        "credits": [
+          "vivafringe",
+          "Violet Skies",
+          "Standard Quip",
+          "Tyken"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Accolades",
+          "awards": [
+            "Best Spoopy"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "MAD Revue 2024": {
+    "start": "2024-08-05",
+    "end": "2024-12-01",
+    "periodLabel": "征稿",
+    "slug": "mad-revue",
+    "series": "MAD Revue",
+    "intro": "SWT_MAD_CLUB 举办的 MAD 比赛，分动画和静止两个赛道，设入围排名和单项奖。",
+    "subtitle": "第一届",
+    "organizer": "SWT_MAD_CLUB",
+    "description": "按主办方标明的 2024 届收录。比赛分动画和静止两个赛道，2025 年 3 月 2 日公布结果。动画赛道入围 34 部，静止赛道入围 15 部。最佳再创作由《Final 2》和《某个冬日，死去的救世主》并列获得。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/08/1742035180-1722835417-2ac5818b87f27f559cb5222cf2d32188583653546-scaled.webp",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/read/cv36711420/"
+      },
+      {
+        "label": "征稿规则",
+        "url": "https://madproducer.cn/archives/620",
+        "date": "2024-08-05"
+      },
+      {
+        "label": "最终结果",
+        "url": "https://www.bilibili.com/opus/1039703963380744194",
+        "date": "2025-03-02"
+      },
+      {
+        "label": "作品名单及原投稿",
+        "url": "https://madproducer.cn/archives/1399",
+        "date": "2025-03-02"
+      }
+    ],
+    "collections": [
+      {
+        "label": "决赛阶段第一日",
+        "url": "https://www.bilibili.com/video/BV13UN2esEZG/",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "排名赛",
+    "scope": "分动画和静止两个赛道收录正式入围名单，另列可核实的参赛投稿。",
+    "pending": [
+      {
+        "slot": "cn24-madrevue-still-gold",
+        "title": "地球大爆炸",
+        "credits": [
+          "MoDon某冻"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "静止赛道",
+          "rank": 1,
+          "awards": [
+            "金奖",
+            "最佳趣味"
+          ]
+        },
+        "note": "主办结果页注明静止赛道金奖、最佳趣味。原投稿为 PV 合作，仅保留比赛成绩。https://www.bilibili.com/video/BV1E1FQePEAf/"
+      }
+    ]
+  }
+}

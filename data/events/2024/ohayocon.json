@@ -1,0 +1,86 @@
+{
+  "Ohayocon AMV Contest 2024": {
+    "start": "2024-01-19",
+    "end": "2024-01-21",
+    "periodLabel": "漫展会期",
+    "slug": "ohayocon",
+    "series": "Ohayocon AMV Contest",
+    "intro": "Ohayocon 在俄亥俄州哥伦布举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Ohayocon",
+    "description": "主办方列出动作、喜剧、剧情、短片和综合组获奖者，未提供独立作品名。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方获奖名单",
+        "url": "https://ohayocon.org/events/amvs/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "官方公布五组获奖署名及配乐，未公布完整节目单。",
+    "pending": [
+      {
+        "slot": "ohayo24-action",
+        "title": "",
+        "credits": [
+          "Jackson Rucker"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action",
+          "awards": [
+            "Action Winner"
+          ]
+        },
+        "note": "官网只列署名与素材，未列片名。Attack on Titan / Throne – Bring Me The Horizon"
+      },
+      {
+        "slot": "ohayo24-drama",
+        "title": "",
+        "credits": [
+          "Ella Riedinger"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama",
+          "awards": [
+            "Drama Winner"
+          ]
+        },
+        "note": "官网只列署名与素材，未列片名。Hunter x Hunter / Spotlight Down – David Archuleta"
+      },
+      {
+        "slot": "ohayo24-short",
+        "title": "",
+        "credits": [
+          "Aaron Teitelbaum"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Short",
+          "awards": [
+            "Short Winner"
+          ]
+        },
+        "note": "官网只列署名与素材，未列片名。Blue Lock / Jump Around – House of Pain"
+      },
+      {
+        "slot": "ohayo24-thekitchensink",
+        "title": "",
+        "credits": [
+          "Ruby / MLPRubyHearts?"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "The Kitchen Sink",
+          "awards": [
+            "The Kitchen Sink Winner"
+          ]
+        },
+        "note": "官网只列署名与素材，未列片名。Shoujo Kageki Revue Starlight / The Killing Kind – Mariana’s Trench"
+      }
+    ]
+  }
+}

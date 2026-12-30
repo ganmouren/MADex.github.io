@@ -1,0 +1,184 @@
+{
+  "Animefest AMV Contest 2023": {
+    "start": "2023-05-05",
+    "end": "2023-05-07",
+    "periodLabel": "漫展会期",
+    "slug": "animefest-cz",
+    "series": "Animefest AMV Contest",
+    "intro": "Animefest 在布尔诺举办的动画音乐视频比赛。",
+    "subtitle": "第 18 届",
+    "organizer": "Animefest",
+    "description": "第 18 届布尔诺 Animefest。主办方公布三部获奖作品，作品列表按当届赛果记录。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方回顾",
+        "url": "https://www.animefest.cz/en/Rocnik/Index/2023"
+      },
+      {
+        "label": "活动章程及获奖作品",
+        "url": "https://souteze.animefest.cz/contests/amv-soutez-2023/details"
+      },
+      {
+        "label": "网络轮成绩（历史页）",
+        "url": "https://amv.natsucon.cz/charts/round/43"
+      }
+    ],
+    "collections": [],
+    "region": "捷克",
+    "format": "评奖",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu-bd66e69aafbe18389",
+        "title": "V tenatech Bílého slona / In the tusks of the White Elephant",
+        "credits": [
+          "Lygast"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "41.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 5
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-896625389b640a5ee",
+        "title": "The end of who he is",
+        "credits": [
+          "Explicitní Stigma"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "38.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 6
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-b83d4bf10449eb2c7",
+        "title": "Warriors",
+        "credits": [
+          "Strawberry"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "37.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 7
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-02aebed7c7c8f79e4",
+        "title": "Youkai wonderlanD",
+        "credits": [
+          "Ricu"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "25.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 8
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-286612f0fc8af9ea7",
+        "title": "Demon Slayer - Dyutaro vs Uzui",
+        "credits": [
+          "michal_289"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "17.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 15
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-4829afcb578a0313b",
+        "title": "Embrace your heart",
+        "credits": [
+          "Ehret"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "12.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 21
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-e97e7b0ed55b6136b",
+        "title": "I AM MACHINE",
+        "credits": [
+          "Kiesan"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "8.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 22
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-58763e5b52112dfce",
+        "title": "Hide and Seek",
+        "credits": [
+          "Kenthar"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "5.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 23
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-2540a0093c5b81355",
+        "title": "Démoni / Demons",
+        "credits": [
+          "Zvelous"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "4.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 24
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-5ee1b2adc91bb4c21",
+        "title": "One For All vs All For One",
+        "credits": [
+          "Marty"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "2.00",
+          "section": "网络轮",
+          "rankBasis": "网络轮排名",
+          "rank": 25
+        },
+        "note": ""
+      }
+    ]
+  }
+}

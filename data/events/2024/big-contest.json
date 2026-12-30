@@ -1,0 +1,39 @@
+{
+  "AMVNews Big Contest 2024": {
+    "start": "2024-02-01",
+    "end": "2024-05-10",
+    "periodLabel": "征稿",
+    "slug": "big-contest",
+    "series": "AMVNews Big Contest",
+    "intro": "AMVNews 主办的国际 AMV 比赛，作品在网站分批公开，经多轮投票评出总榜及各单项。",
+    "subtitle": "",
+    "organizer": "AMVNews",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://amvnews.ru/news/5504",
+        "date": "2024-02-01"
+      },
+      {
+        "label": "延期与展映表",
+        "url": "https://amvnews.ru/news/5511"
+      },
+      {
+        "label": "总榜与单项奖",
+        "url": "https://amvnews.ru/news/5534",
+        "date": "2024-06-02"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛目录",
+        "url": "https://amvnews.ru/files/cat/71"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

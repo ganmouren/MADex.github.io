@@ -1,0 +1,24 @@
+{
+  "GGS IC 2022": {
+    "start": "2022-08-14",
+    "end": "2022-08-21",
+    "periodLabel": "比赛",
+    "slug": "ggs-ic",
+    "series": "GGS IC",
+    "intro": "Grey Glow Studio 举办的限时 MAD 创作比赛。",
+    "subtitle": "第一届",
+    "organizer": "Grey Glow Studio",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/685204964854726692"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "Youmacon Fan Art Theater 2024": {
+    "start": "2024-10-31",
+    "end": "2024-11-03",
+    "periodLabel": "漫展会期",
+    "slug": "youmacon",
+    "series": "Youmacon Fan Art Theater",
+    "intro": "美国底特律 Youmacon 的 Fan Art Theater 视频竞赛，主办方为作品颁发主题奖与全场大奖。",
+    "subtitle": "",
+    "organizer": "Youmacon",
+    "description": "征稿截止日为 2024-09-27。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/07/25/youmacon-2024-amv-wettbewerb/",
+        "date": "2024-07-25"
+      },
+      {
+        "label": "AMV Awards · 2024 赛果",
+        "url": "https://youma.amvawards.org/#h.zd81uj17cc6n"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-55525a0ec4689e6",
+        "title": "Blood+Lust",
+        "credits": [
+          "ResyAMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Better love Story than Twilight Award"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

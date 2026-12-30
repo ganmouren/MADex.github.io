@@ -1,0 +1,24 @@
+{
+  "Anime Banzai AMV Contest 2023": {
+    "start": "2023-10-20",
+    "end": "2023-10-22",
+    "periodLabel": "漫展会期",
+    "slug": "anime-banzai",
+    "series": "Anime Banzai AMV Contest",
+    "intro": "Anime Banzai 在犹他州莱顿举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Banzai",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方当届活动与会期说明",
+        "url": "https://beta.animebanzai.org/wp-content/uploads/2023/02/Anime-Banzai-Sponsorships-2023-1.pdf#page=3"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Project Org Editor 2024": {
+    "start": "2024-09-06",
+    "end": "2024-11-23",
+    "periodLabel": "首轮至公布结果",
+    "slug": "project-org-editor",
+    "series": "Project Org Editor",
+    "intro": "线上 AMV 主题挑战赛。作者按题目限时剪辑，经多轮预赛后进入决赛。",
+    "subtitle": "多轮主题赛",
+    "organizer": "AnimeMusicVideos.org",
+    "description": "作者至少参加三轮预赛，取最高三轮成绩之和排位。总分前五位进入决赛。",
+    "logo": "https://i.ytimg.com/vi/c1p8rd-q68Y/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "主办方赛程与赛果",
+        "url": "https://www.animemusicvideos.org/forum/viewforum.php?f=163"
+      }
+    ],
+    "collections": [
+      {
+        "label": "赛果直播回放",
+        "url": "https://www.youtube.com/watch?v=c1p8rd-q68Y"
+      }
+    ],
+    "region": "美国",
+    "format": "多轮主题赛",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

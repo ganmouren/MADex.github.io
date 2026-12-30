@@ -1,0 +1,48 @@
+{
+  "Anime NYC AMV Contest 2026": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "anime-nyc",
+    "series": "Anime NYC AMV Contest",
+    "intro": "Anime NYC 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime NYC",
+    "description": "现场观众投票选出各组冠亚军和全场最佳。Hidden AMV Hits 表彰未进决赛的作品，与决赛名次分开。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2026 年入围与获奖名单",
+        "url": "https://anyc.amvawards.org/#h.n79xlv8dafgk"
+      },
+      {
+        "label": "主办方获奖公告",
+        "url": "https://animenyc.com/2026-amv-contest-results/",
+        "date": "2026-08-31"
+      }
+    ],
+    "collections": [
+      {
+        "label": "2026 年官方展映播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLCToAT7p44qo"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-563105a2d00bd1c63",
+        "title": "Sticks and Strings Smash and Slash",
+        "credits": [
+          "Xophilarus"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

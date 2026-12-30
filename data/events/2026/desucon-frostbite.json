@@ -1,0 +1,33 @@
+{
+  "Desucon Frostbite AMV Contest 2026": {
+    "start": "2026-01-23",
+    "end": "2026-01-25",
+    "periodLabel": "漫展会期",
+    "slug": "desucon-frostbite",
+    "series": "Desucon Frostbite AMV Contest",
+    "intro": "Desucon Frostbite 在芬兰举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Desucon Frostbite",
+    "description": "收录本届主办方公布的单项奖、荣誉提名和观众选择奖，以及官方展映列表中的决赛作品。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "本届活动",
+        "url": "https://desucon.fi/frostbite2026/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://desucon.fi/frostbite2026/tulokset/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLUyVgJ5Rh5K0Z7D7GirL7YiwzXaVAdsGb"
+      }
+    ],
+    "region": "芬兰",
+    "format": "评奖",
+    "scope": ""
+  }
+}

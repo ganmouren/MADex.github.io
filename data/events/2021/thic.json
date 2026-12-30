@@ -1,0 +1,25 @@
+{
+  "THIC 2021": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "thic",
+    "series": "THIC",
+    "intro": "以指定主题征集限时制作的剪辑作品。",
+    "subtitle": "第一届",
+    "organizer": "木记-洛城",
+    "description": "第一届由木记-洛城发布入围合集，共十部，分为 Action、Drama 与 Psyche 等类型。作品按分 P 顺序列出。",
+    "logo": "https://i0.hdslb.com/bfs/archive/6d967002bf90d6fe2dd3ccf050dd8fffdbcc41cf.jpg",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "首届入围作品",
+        "url": "https://www.bilibili.com/video/BV1iL4y167FH/",
+        "date": "2021-10-16"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

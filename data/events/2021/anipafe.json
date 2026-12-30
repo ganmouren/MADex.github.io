@@ -1,0 +1,242 @@
+{
+  "AniPAFE 2021": {
+    "start": "2021-08-31",
+    "end": "2021-09-30",
+    "periodLabel": "征稿",
+    "slug": "anipafe",
+    "series": "AniPAFE",
+    "intro": "日本 Niconico 上的 AMV 和 MAD 投稿比赛。观众投票选出综合奖，并按选曲、结构、幽默、创意和主题分别评奖。",
+    "subtitle": "AMV/MAD FESTIVAL in JAPAN",
+    "organizer": "AniPAFE 運営",
+    "description": "",
+    "logo": "https://cdn-ak.f.st-hatena.com/images/fotolife/A/AniPAFE/20220505/20220505105012.png",
+    "announcements": [
+      {
+        "label": "征稿规则",
+        "url": "https://i-ha.hatenablog.com/entry/ar2018850"
+      },
+      {
+        "label": "投票公告",
+        "url": "https://amv-japan.org/contest/post-37353"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://anipafe.hatenablog.com/entry/2022/05/09/214323",
+        "date": "2022-05-09"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方参赛目录",
+        "url": "https://i-ha.hatenablog.com/entry/ar2019290"
+      },
+      {
+        "label": "官方播放列表",
+        "url": "https://www.nicovideo.jp/user/1536989/mylist/71001360"
+      }
+    ],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "sm39259877",
+        "title": "【MAD】ONE STEP CLOSER【HELLSING×デビルマン】",
+        "credits": [
+          "Ben Vector"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "5"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39264401",
+        "title": "【マギレコMAD】ツキアカリのミチシルベ【流星の双子】",
+        "credits": [
+          "さばとん"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "9",
+          "awards": [
+            "选曲奖第 17 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39264557",
+        "title": "Where you are 君の膵臓をたべたいMAD",
+        "credits": [
+          "ムスビ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "13"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39266038",
+        "title": "マギアレコード 魔法少女まどか☆マギカ外伝 つなぐもの～まどかと灯花・ねむ 差し迫る相対すべき時～＋「その縁は始まりに」予告",
+        "credits": [
+          "岩﨑健"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "21"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39287492",
+        "title": "No K-ON,No LIFE",
+        "credits": [
+          "ba-yashi"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "34",
+          "rank": 39,
+          "awards": [
+            "主题奖第 9 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39296793",
+        "title": "【MAD】それでも、この道をゆく【魔道祖師 羨雲編】",
+        "credits": [
+          "刹那"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "37"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39317935",
+        "title": "【86 × 鉄血のオルフェンズ】鉄棺のジャガーノート【AniPAFE2021】",
+        "credits": [
+          "紅狸"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "42",
+          "rank": 58
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39348163",
+        "title": "【MAD】KIVANOTE -キバノオト-",
+        "credits": [
+          "山ウニ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "52"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39354205",
+        "title": "あの日見た花の名前を僕たちはまだ知らない 十周年記念",
+        "credits": [
+          "テトログ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "58"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39354939",
+        "title": "やくそく【東京リベンジャーズ】",
+        "credits": [
+          "無駄無駄とあかぎ"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "59"
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39360553",
+        "title": "意",
+        "credits": [
+          "鼻炎"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "66",
+          "awards": [
+            "选曲奖第 14 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39376838",
+        "title": "【静止画MAD】ホリミヤ「きっかけと出逢い」",
+        "credits": [
+          "CANO"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "78",
+          "rank": 22,
+          "awards": [
+            "结构奖第 17 名"
+          ]
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39394242",
+        "title": "MAD 【P.S. RED I】 スパイダーバース",
+        "credits": [
+          "月火"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "89",
+          "rank": 18
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39407787",
+        "title": "【静止画MAD】IDOL【その淑女は偶像となる】",
+        "credits": [
+          "しもつき"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "104",
+          "rank": 13
+        },
+        "note": "原投稿无法访问"
+      },
+      {
+        "slot": "sm39408739",
+        "title": "【静止画MAD】宿敵が強さをくれる【ウマ娘シンデレラグレイ】",
+        "credits": [
+          "ぼっくり"
+        ],
+        "result": {
+          "dateZone": "Asia/Tokyo",
+          "number": "105",
+          "rank": 43
+        },
+        "note": "原投稿无法访问"
+      }
+    ]
+  }
+}

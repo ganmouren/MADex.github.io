@@ -1,0 +1,45 @@
+{
+  "Connichi AMV Contest 2022": {
+    "start": "2022-10-07",
+    "end": "2022-10-09",
+    "periodLabel": "漫展会期",
+    "slug": "connichi",
+    "series": "Connichi AMV Contest",
+    "intro": "德国 Connichi 的 AMV 正赛结合评委、观众与参赛作者的评分，AMV Expo 另列榜单。",
+    "subtitle": "",
+    "organizer": "Connichi",
+    "description": "正赛展映 20 部作品，另有 6 部进入 AMV Expo。正赛总分来自评委、现场观众和参赛作者三方评分。两组分别排名。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV 正赛与 Expo 成绩",
+        "url": "https://animemusikvideos.de/inhalt/events/connichi-amv-contest/connichi-amv-wettbewerb-2022/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLYtK8bkENr1R4QUT8bQBqGVJi_wrLSPA7"
+      }
+    ],
+    "region": "德国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu-483a9c96e1e862e48",
+        "title": "The Rising Of Some Certain Ability Users",
+        "credits": [
+          "Aiko"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "5.486",
+          "section": "AMV 正赛",
+          "rank": 16
+        },
+        "note": ""
+      }
+    ]
+  }
+}

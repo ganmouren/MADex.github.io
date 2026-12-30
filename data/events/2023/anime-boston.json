@@ -1,0 +1,90 @@
+{
+  "Anime Boston AMV Contest 2023": {
+    "start": "2023-04-07",
+    "end": "2023-04-09",
+    "periodLabel": "漫展会期",
+    "slug": "anime-boston",
+    "series": "Anime Boston AMV Contest",
+    "intro": "Anime Boston 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Boston",
+    "description": "",
+    "logo": "https://www.eventeny.com/event-pics/176947-cover-gwhhtfp09byz1672711836-1200.jpg",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://ab.amvawards.org/#h.rum8nquwf6vj"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.eventeny.com/events/animeboston2023-4483/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-ee385f424f5e1d0",
+        "title": "Last Dance",
+        "credits": [
+          "Tünde Takács"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "DRAMA"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-b9c47b961a381d4",
+        "title": "Koncept Art",
+        "credits": [
+          "Special K"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "OTHER"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-fb1d922f32d46e1",
+        "title": "Beautiful Starlight Tomorrow",
+        "credits": [
+          "GloryQuestor"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "OTHER"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-9a239310fa3834f",
+        "title": "I Don't Want to Bath Around With You",
+        "credits": [
+          "enokidokie"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "OTHER"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-25a6ee1463e6cb5",
+        "title": "Schoolhouse Rock the Circulation",
+        "credits": [
+          "KoalatyDM"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "FUN/COMEDY"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

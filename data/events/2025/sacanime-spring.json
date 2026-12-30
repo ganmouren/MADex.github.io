@@ -1,0 +1,29 @@
+{
+  "SacAnime Spring AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "sacanime-spring",
+    "series": "SacAnime Spring AMV Contest",
+    "intro": "SacAnime 在加利福尼亚州罗斯维尔举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "SacAnime",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "分组名次与评委奖公告",
+        "url": "https://www.reddit.com/r/amv/comments/1k4089m"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方比赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL63HO9A7AEhSKS46JukbfpJSdbg_D4Bez"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公开比赛播放列表，可见条目不代表全部投稿或获奖名单。"
+  }
+}

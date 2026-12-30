@@ -1,0 +1,184 @@
+{
+  "Tampere Kuplii AMVplus 2023": {
+    "start": "2023-03-25",
+    "end": "2023-03-25",
+    "periodLabel": "决赛",
+    "slug": "tampere-kuplii",
+    "series": "Tampere Kuplii AMVplus",
+    "intro": "坦佩雷漫画节的 AMV 竞赛与展映。",
+    "subtitle": "",
+    "organizer": "Tampere Kuplii",
+    "description": "54 部作品获预选评分，21 部入围。三位评委分别给出满分 30 分的评分，正式前三名由评委商定，另设漫画剪辑、观众选择与创作者选择等奖项。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛规则与获奖名单",
+        "url": "https://2023.tamperekuplii.fi/amv.html"
+      },
+      {
+        "label": "评委分数及最终名次",
+        "url": "https://2023.tamperekuplii.fi/images/ohjelma/2023-amvtulos.pdf"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "排名制",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "tku23-final-1",
+        "title": "GAMBLE",
+        "credits": [
+          "xappalose"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 82/90",
+          "eventDate": "2023-03-25",
+          "rank": 1,
+          "awards": [
+            "最佳 MMV"
+          ]
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-7",
+        "title": "Masterplan",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 72/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-8",
+        "title": "Nowhere Man",
+        "credits": [
+          "Vosku"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 72/90",
+          "eventDate": "2023-03-25",
+          "awards": [
+            "特别提名 · Simppeliä Melankoliaa"
+          ]
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-9",
+        "title": "Oi oi",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 71/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-11",
+        "title": "Control It",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 68/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-12",
+        "title": "Bones",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 68/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-13",
+        "title": "You Better Run",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 66/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-14",
+        "title": "Overt Maven",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 66/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-16",
+        "title": "Pohjaton Ansa",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 64/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-17",
+        "title": "Floor Gang Rise Up",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 64/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-18",
+        "title": "Sydän mustangin",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 63/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-20",
+        "title": "Purjeissa",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 63/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      },
+      {
+        "slot": "tku23-final-21",
+        "title": "Fake",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "评委评分 62/90",
+          "eventDate": "2023-03-25"
+        },
+        "note": "已核决赛评分及作品名，独立投稿待核。"
+      }
+    ]
+  }
+}

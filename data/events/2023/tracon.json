@@ -1,0 +1,107 @@
+{
+  "Tracon AMV Contest 2023": {
+    "start": "2023-04-30",
+    "end": "2023-08-05",
+    "periodLabel": "征稿",
+    "slug": "tracon",
+    "series": "Tracon AMV Contest",
+    "intro": "芬兰坦佩雷 Tracon 的 AMV 赛事，包括正赛和独立评选的特别组。",
+    "subtitle": "",
+    "organizer": "Tracon",
+    "description": "9 月 9 日举行正赛决赛，8 部作品分获 9 项奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方章程与赛期",
+        "url": "https://2023.tracon.fi/ohjelma/amv-kilpailu"
+      },
+      {
+        "label": "获奖名单",
+        "url": "https://2023.tracon.fi/blog/2023/09/09/amv-ja-cosplaykilpailuvoittajat",
+        "date": "2023-09-09"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "评奖",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "intl23-d606fcfb1af88a37",
+        "title": "Homecoming",
+        "credits": [
+          "bibatzu"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2023-09-09",
+          "awards": [
+            "最佳叙事"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-f11971a657931b40",
+        "title": "Valssi rautalinnuille",
+        "credits": [
+          "Duo Cool-Samme"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2023-09-09",
+          "awards": [
+            "最佳情感"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-f1a631997921e71e",
+        "title": "Muumikärpänen",
+        "credits": [
+          "Dubbaava Tohtori"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2023-09-09",
+          "awards": [
+            "最佳喜剧",
+            "观众奖"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-c5540c5cd2374e40",
+        "title": "Raise Your Banner",
+        "credits": [
+          "SabiChii"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2023-09-09",
+          "awards": [
+            "最佳动作"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "intl23-245fe8f28bacbe7b",
+        "title": "ANTI-HERO",
+        "credits": [
+          "waywardnick"
+        ],
+        "result": {
+          "status": "入围",
+          "eventDate": "2023-09-09",
+          "awards": [
+            "最佳作品"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "Katsucon AMV Contest 2024": {
+    "start": "2024-02-16",
+    "end": "2024-02-18",
+    "periodLabel": "漫展会期",
+    "slug": "katsucon",
+    "series": "Katsucon AMV Contest",
+    "intro": "Katsucon 在马里兰州国家港举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Katsucon",
+    "description": "征稿截止日为 2023-12-01。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/10/05/katsucon-2024-amv-wettbewerb/",
+        "date": "2023-10-05"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

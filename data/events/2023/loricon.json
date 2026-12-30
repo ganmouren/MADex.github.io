@@ -1,0 +1,25 @@
+{
+  "LoriCon AMV Contest 2023": {
+    "start": "2023-07-08",
+    "end": "2023-07-09",
+    "periodLabel": "漫展会期",
+    "slug": "loricon",
+    "series": "LoriCon AMV Contest",
+    "intro": "LoriCon 在蒂罗尔州塞费尔德举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "LoriCon",
+    "description": "交稿截止日期为 6 月 25 日。每人限投两部未参加其他比赛且未公开的作品，允许合作。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2023/03/30/loricon-2023-amv-wettbewerb/",
+        "date": "2023-03-30"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "评奖",
+    "scope": ""
+  }
+}

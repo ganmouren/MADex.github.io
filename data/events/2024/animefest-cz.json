@@ -1,0 +1,37 @@
+{
+  "Animefest AMV Contest 2024": {
+    "start": "2024-05-24",
+    "end": "2024-05-26",
+    "periodLabel": "漫展会期",
+    "slug": "animefest-cz",
+    "series": "Animefest AMV Contest",
+    "intro": "Animefest 在布尔诺举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Animefest",
+    "description": "第十九届 Animefest。参赛者可来自捷克、斯洛伐克、波兰、匈牙利和奥地利。 报名时间为 2023-12-01 至 2024-04-28。网络轮名次和总决赛奖项分别记录。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "漫展回顾",
+        "url": "https://www.animefest.cz/en/Rocnik/Index/2024"
+      },
+      {
+        "label": "章程与获奖名单",
+        "url": "https://souteze.animefest.cz/contests/amv-soutez-2024/details"
+      },
+      {
+        "label": "网络轮榜单（历史页）",
+        "url": "https://amv.natsucon.cz/charts/round/47"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方网络轮展映",
+        "url": "https://www.youtube.com/playlist?list=PLA5sq4PkTRs1XHNvxkheinTtOMTrmjOoF"
+      }
+    ],
+    "region": "捷克",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "Anime Central AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-central",
+    "series": "Anime Central AMV Contest",
+    "intro": "Anime Central 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Central",
+    "description": "按主办方在本届投票页提供的两个公开播放列表，区分决赛作品与未入围投稿。",
+    "logo": "https://i.ytimg.com/vi/DDw_ovWzjWY/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "2025 年投票与展映入口",
+        "url": "https://acen.amvawards.org/#h.m45kgv4jlgzn"
+      },
+      {
+        "label": "赛事介绍",
+        "url": "https://www.acen.org/video-programming/amv-contests/"
+      }
+    ],
+    "collections": [
+      {
+        "label": "决赛作品清单",
+        "url": "https://youtube.com/playlist?list=PLhzOOIjEGIRGlXFdcQeYNhKKazRCqcl3T"
+      },
+      {
+        "label": "未入围作品清单",
+        "url": "https://www.youtube.com/playlist?list=PLhzOOIjEGIRG9sL6vKsL9Q4YVhwVTtZ2f"
+      }
+    ],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

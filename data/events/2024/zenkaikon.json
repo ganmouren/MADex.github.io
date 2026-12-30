@@ -1,0 +1,25 @@
+{
+  "Zenkaikon AMV Contest 2024": {
+    "start": "2024-03-22",
+    "end": "2024-03-24",
+    "periodLabel": "漫展会期",
+    "slug": "zenkaikon",
+    "series": "Zenkaikon AMV Contest",
+    "intro": "Zenkaikon 在兰开斯特举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Zenkaikon",
+    "description": "征稿截止日为 2024-03-03。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/01/25/zenkaikon-2024-amv-wettbewerb/",
+        "date": "2024-01-25"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
+  }
+}

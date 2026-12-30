@@ -1,0 +1,24 @@
+{
+  "SacAnime Spring AMV Contest 2026": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "sacanime-spring",
+    "series": "SacAnime Spring AMV Contest",
+    "intro": "SacAnime 在加利福尼亚州罗斯维尔举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "SacAnime",
+    "description": "",
+    "logo": "",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "官方比赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL63HO9A7AEhSSPZCq1Ytnscfxvr66rGW5"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公开比赛播放列表，可见条目不代表全部投稿或获奖名单。"
+  }
+}

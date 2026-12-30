@@ -1,0 +1,24 @@
+{
+  "WIE AMV IC 2022": {
+    "start": "2022-09-10",
+    "end": "2022-09-12",
+    "periodLabel": "比赛",
+    "slug": "wie-amv-ic",
+    "series": "WIE AMV IC",
+    "intro": "WIE TEAM 面向 AMV 作者举办的限时剪辑比赛。",
+    "subtitle": "第四届",
+    "organizer": "WIE TEAM",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/700898852783259657"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

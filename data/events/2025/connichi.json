@@ -1,0 +1,64 @@
+{
+  "Connichi AMV Contest 2025": {
+    "start": "2025-09-05",
+    "end": "2025-09-07",
+    "periodLabel": "漫展会期",
+    "slug": "connichi",
+    "series": "Connichi AMV Contest",
+    "intro": "德国 Connichi 的 AMV 正赛结合评委、观众与参赛作者的评分，AMV Expo 另列榜单。",
+    "subtitle": "",
+    "organizer": "Connichi",
+    "description": "正赛展映 20 部作品，另有 9 部进入 AMV Expo。正赛总分来自评委、现场观众和参赛作者三方评分。两组分别排名。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV 正赛与 Expo 成绩",
+        "url": "https://animemusikvideos.de/inhalt/events/connichi-amv-contest/connichi-amv-wettbewerb-2025/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://animemusikvideos.de/2025/09/08/connichi-2025-amv-wettbewerb-ergebnisse/",
+        "date": "2025-09-08"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLYtK8bkENr1Rsk0jGTARjbB8j9QzSQT-n"
+      }
+    ],
+    "region": "德国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu-6c5f13b80415f1156",
+        "title": "Wolf and the Scent of Blood",
+        "credits": [
+          "espressoyourself"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "6.340",
+          "section": "AMV 正赛",
+          "rank": 10
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-79e843db494cfb5c6",
+        "title": "Strikers",
+        "credits": [
+          "The_McLaughlin"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "5.773",
+          "section": "AMV 正赛",
+          "rank": 17
+        },
+        "note": ""
+      }
+    ]
+  }
+}

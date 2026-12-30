@@ -1,0 +1,45 @@
+{
+  "Viewers' Choice Awards 2024": {
+    "start": "",
+    "end": "",
+    "periodLabel": "投票",
+    "slug": "vca",
+    "series": "Viewers' Choice Awards",
+    "intro": "由 AnimeMusicVideos.org 社区提名、投票，评选上一年度发布的 AMV。",
+    "subtitle": "VCA 2024",
+    "organizer": "AnimeMusicVideos.org",
+    "description": "2024 年投票评选 2023 年发布的作品。BecauseImBored1 获年度作者。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方赛果",
+        "url": "https://www.animemusicvideos.org/forum/viewtopic.php?f=160&t=133747"
+      },
+      {
+        "label": "颁奖记录",
+        "url": "https://amv-japan.org/contest/viewers-choice-awards-2024-results",
+        "date": "2024-04-07"
+      },
+      {
+        "label": "提名名单",
+        "url": "https://docs.google.com/spreadsheets/d/1XyP2qA1kX2b7WE7Dzag9cApFsm3AtZc015Cwu2diJ-U/edit?usp=sharing"
+      },
+      {
+        "label": "决赛入围名单",
+        "url": "https://docs.google.com/spreadsheets/d/1yCcmGt2S8W_PBibc-yl_ftpKGI6HtNgOWAxr3CBJF0M/edit?usp=sharing"
+      },
+      {
+        "label": "AMV Awards · 2024 年赛果",
+        "url": "https://www.amvawards.org/vcas/vca-winners#h.3a18yvyi0ciw"
+      },
+      {
+        "label": "社区公告",
+        "url": "https://www.animemusicvideos.org/forum/viewforum.php?f=160"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "观众投票",
+    "scope": ""
+  }
+}

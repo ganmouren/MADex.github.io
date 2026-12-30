@@ -1,0 +1,34 @@
+{
+  "SacAnime Winter AMV Contest 2024": {
+    "start": "2024-01-05",
+    "end": "2024-01-07",
+    "periodLabel": "漫展会期",
+    "slug": "sacanime-winter",
+    "series": "SacAnime Winter AMV Contest",
+    "intro": "SacAnime 在萨克拉门托举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "SacAnime",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方频道 · SacAnime Winter 2024 AMV Contest",
+        "url": "https://www.youtube.com/channel/UC2fu6NPpTIw4lS1wJk-BNsw"
+      },
+      {
+        "label": "当届会期记录",
+        "url": "https://officialpowermorphicon.com/2024/01/01/sacanime-winter-2024-saturday-and-sunday-january-5th-7th-2024/",
+        "date": "2024-01-01"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方比赛播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL63HO9A7AEhSU1_Q-YcWRyLqyCvYmMRVc"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公开比赛播放列表，可见条目不代表全部投稿或获奖名单。"
+  }
+}

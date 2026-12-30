@@ -1,0 +1,24 @@
+{
+  "Kawaii Kon AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "kawaii-kon",
+    "series": "Kawaii Kon AMV Contest",
+    "intro": "Kawaii Kon 在檀香山举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Kawaii Kon",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方获奖名单",
+        "url": "https://kawaiikon.com/vast/vast-winners/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公布的获奖作品，未包含完整参赛名单。"
+  }
+}

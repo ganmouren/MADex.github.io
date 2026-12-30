@@ -1,0 +1,25 @@
+{
+  "SWUST K.ing 元宵祭 MAD 比赛 2020": {
+    "start": "2019-12-10",
+    "end": "2020-02-08",
+    "periodLabel": "比赛",
+    "slug": "swust-lantern",
+    "series": "SWUST K.ing 元宵祭 MAD 比赛",
+    "intro": "西南科技大学 K.ing 动漫社工作室在元宵节前后举办的 MAD 视频制作比赛。",
+    "subtitle": "第一届",
+    "organizer": "SWUST K.ing 动漫社工作室",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/read/cv4124681/",
+        "date": "2019-12-09"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

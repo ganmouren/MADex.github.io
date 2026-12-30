@@ -1,0 +1,28 @@
+{
+  "Sakura-Con AMV Contest 2023": {
+    "start": "2023-04-07",
+    "end": "2023-04-09",
+    "periodLabel": "漫展会期",
+    "slug": "sakura-con",
+    "series": "Sakura-Con AMV Contest",
+    "intro": "Sakura-Con 在西雅图举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Sakura-Con",
+    "description": "2 月 17 日截止征稿。常规 AMV 稿长 75 秒至 6 分钟。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方征稿与评选章程",
+        "url": "https://sakuracon.org/wp-content/uploads/2022/12/SakuraCon-2023-AMV-Contest-Rules-1.pdf#page=1"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://thetacomaledger.com/2023/04/03/sakura-con-is-back-again-in-seattle-next-week/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

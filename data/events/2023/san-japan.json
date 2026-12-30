@@ -1,0 +1,28 @@
+{
+  "San Japan AMV Contest 2023": {
+    "start": "2023-09-01",
+    "end": "2023-09-03",
+    "periodLabel": "漫展会期",
+    "slug": "san-japan",
+    "series": "San Japan AMV Contest",
+    "intro": "San Japan 在圣安东尼奥举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "San Japan",
+    "description": "第 14 届 San Japan 的周六日程有比赛，周日日程有颁奖。",
+    "logo": "https://www.eventeny.com/event-pics/5420-cover-mpm9ljm491tm1677963159-1200.jpg",
+    "announcements": [
+      {
+        "label": "正式日程 · 颁奖典礼",
+        "url": "https://1822995574.rsc.cdn77.org/wp-content/uploads/2023/08/San-Japan-14-2023-Final-Schedule-3.0.pdf#page=4"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.san-japan.org/about-san-japan/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

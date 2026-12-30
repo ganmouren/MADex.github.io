@@ -1,0 +1,77 @@
+{
+  "Anime Boston AMV Contest 2026": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "anime-boston",
+    "series": "Anime Boston AMV Contest",
+    "intro": "Anime Boston 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Boston",
+    "description": "短片、剧情、动作、抒情、欢快、其他与喜剧七组进行展映。部分作品还获得评委、主办方和技术单项奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2026 年入围与获奖名单",
+        "url": "https://ab.amvawards.org/#h.bwy24li7bq2m"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-59f76b3d7fda2826d",
+        "title": "Happy",
+        "credits": [
+          "AegithZ"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "DRAMA",
+          "awards": [
+            "Judges' Choice"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-e9444c4e0e2338dfa",
+        "title": "Zero Pass",
+        "credits": [
+          "Riot Sio Zon"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "ACTION"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-ec95e92aeb0db18e7",
+        "title": "Firsts (After School)",
+        "credits": [
+          "Zandersen AMV"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "SENTIMENTAL"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-525b43a544338c3f1",
+        "title": "First Love",
+        "credits": [
+          "Ms. Shattuck"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "UPBEAT"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

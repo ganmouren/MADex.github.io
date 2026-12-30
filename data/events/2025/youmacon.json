@@ -1,0 +1,40 @@
+{
+  "Youmacon Fan Art Theater 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "youmacon",
+    "series": "Youmacon Fan Art Theater",
+    "intro": "美国底特律 Youmacon 的 Fan Art Theater 视频竞赛，主办方为作品颁发主题奖与全场大奖。",
+    "subtitle": "",
+    "organizer": "Youmacon",
+    "description": "Fan Art Theater 公布年度获奖作及创作者，并为多部作品颁发以片中内容为题的特别奖。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2025 年获奖名单",
+        "url": "https://youma.amvawards.org/#h.o0joah55estr"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-ec55ab542211e4b3a",
+        "title": "Fuck Da Paw Paw",
+        "credits": [
+          "SpuddStaaa"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Best Adult Award"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

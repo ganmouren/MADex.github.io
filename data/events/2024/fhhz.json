@@ -1,0 +1,111 @@
+{
+  "风华回战 2024": {
+    "start": "2024-07-06",
+    "end": "2024-09-17",
+    "periodLabel": "征稿",
+    "slug": "fhhz",
+    "series": "风华回战",
+    "intro": "由 Initial MAD Team 发起的年度 MAD 比赛，近年与哔哩哔哩动画区联办。入围作品按日展映，评审另设单项奖。",
+    "subtitle": "第五届",
+    "organizer": "Initial MAD Team、哔哩哔哩动画区",
+    "description": "",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/04/1742036785-7590fc85c529257568c561f689bff9bd2607918-e1716436270340.webp",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://madproducer.cn/archives/207",
+        "date": "2024-04-20"
+      },
+      {
+        "label": "赛事主办调整公告",
+        "url": "https://www.bilibili.com/opus/979974849666482216",
+        "date": "2024-09-22"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://madproducer.cn/archives/800",
+        "date": "2024-10-06"
+      },
+      {
+        "label": "获奖作品发表",
+        "url": "https://www.bilibili.com/video/BV1vE1vY2EdM/",
+        "date": "2024-10-06"
+      },
+      {
+        "label": "联办方赛果专栏",
+        "url": "https://www.bilibili.com/read/cv39298516/",
+        "date": "2024-10-06"
+      },
+      {
+        "label": "联办投稿规则",
+        "url": "https://www.bilibili.com/read/cv33939730/",
+        "date": "2024-04-20"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Day 1",
+        "url": "https://www.bilibili.com/video/BV17vsmeQEpa/",
+        "date": "2024-09-25",
+        "daily": true
+      },
+      {
+        "label": "Day 2",
+        "url": "https://www.bilibili.com/video/BV1ZesmeHEzi/",
+        "date": "2024-09-26",
+        "daily": true
+      },
+      {
+        "label": "Day 3",
+        "url": "https://www.bilibili.com/video/BV1AssmebEE8/",
+        "date": "2024-09-27",
+        "daily": true
+      },
+      {
+        "label": "Day 4",
+        "url": "https://www.bilibili.com/video/BV1FbsmedEzp/",
+        "date": "2024-09-28",
+        "daily": true
+      },
+      {
+        "label": "Day 5",
+        "url": "https://www.bilibili.com/video/BV17ds2eEEBq/",
+        "date": "2024-09-29",
+        "daily": true
+      },
+      {
+        "label": "Day 6",
+        "url": "https://www.bilibili.com/video/BV1E9s2eSEEL/",
+        "date": "2024-09-30",
+        "daily": true
+      },
+      {
+        "label": "Day 7",
+        "url": "https://www.bilibili.com/video/BV1DMsmegEkX/",
+        "date": "2024-10-01",
+        "daily": true
+      },
+      {
+        "label": "Day 8",
+        "url": "https://www.bilibili.com/video/BV19msSenEas/",
+        "date": "2024-10-02",
+        "daily": true
+      },
+      {
+        "label": "Day 9",
+        "url": "https://www.bilibili.com/video/BV1R1sSeQE3k/",
+        "date": "2024-10-03",
+        "daily": true
+      },
+      {
+        "label": "Day 10",
+        "url": "https://www.bilibili.com/video/BV1XUsSeSEYZ/",
+        "date": "2024-10-04",
+        "daily": true
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "总榜 145 名均已关联独立投稿或主办方展映位置。"
+  }
+}

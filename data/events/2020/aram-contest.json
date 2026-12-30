@@ -1,0 +1,33 @@
+{
+  "ARAM Contest 2020": {
+    "start": "2020-08-24",
+    "end": "2020-08-30",
+    "periodLabel": "制作",
+    "slug": "aram-contest",
+    "series": "ARAM Contest",
+    "intro": "参赛者票选队长并组队，再在限期内共同完成一部 MEP。",
+    "subtitle": "ARAM Contest 2020",
+    "organizer": "AMV France",
+    "description": "官方榜单以参赛队名和队长署名。下列作者为公布的队长，其他参与者见各片完整片尾。",
+    "logo": "https://www.amv-france.com/images/contest/ARAM_BANN.png",
+    "announcements": [
+      {
+        "label": "当届比赛页面",
+        "url": "https://www.amv-france.com/fr/contest/40"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://www.amv-france.com/fr/contest/40/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映作品",
+        "url": "https://www.amv-france.com/fr/contest/40/result"
+      }
+    ],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

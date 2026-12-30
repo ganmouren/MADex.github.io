@@ -1,0 +1,169 @@
+{
+  "登月漫想 2026": {
+    "start": "2025-11-09",
+    "end": "2026-03-21",
+    "periodLabel": "征稿",
+    "slug": "moon-dream",
+    "series": "登月漫想",
+    "intro": "登月漫想是一项面向个人和合作组的 MAD 比赛，分动画、静止与 PV 两条赛道。除常规投稿外，选手也可以选择参加「飞花令」合作玩法。",
+    "subtitle": "",
+    "organizer": "MAD 九课、登月计划 Mad-Project",
+    "description": "本届与 2025 华语 MAD 文化祭联办，每份作品只能参加一个赛道。登月漫想收到动画稿 161 份、静止与 PV 稿 39 份，分别评出金、银、铜奖，另设最佳合作、最佳新人等单项奖。华语祭单独公布入围名单。",
+    "logo": "https://i0.hdslb.com/bfs/archive/0a6d3dec0e00b8349c27017ba04ae51a0638c068.jpg",
+    "announcements": [
+      {
+        "label": "征稿与联动规则",
+        "url": "https://www.bilibili.com/opus/1132312619499126789",
+        "date": "2025-11-06"
+      },
+      {
+        "label": "华语祭征稿说明",
+        "url": "https://www.bilibili.com/opus/1132536498963349536",
+        "date": "2025-11-08"
+      },
+      {
+        "label": "赛事宣传片",
+        "url": "https://www.bilibili.com/video/BV1rp1QBtEoP/",
+        "date": "2025-11-09"
+      },
+      {
+        "label": "飞花令玩法",
+        "url": "https://www.bilibili.com/video/BV1882QB2EdC/",
+        "date": "2025-12-09"
+      },
+      {
+        "label": "获奖名单与单项奖",
+        "url": "https://www.bilibili.com/opus/1201512935001686017",
+        "date": "2026-05-12"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "分区评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "moon26-55",
+        "title": "哥哥的那由多",
+        "credits": [
+          "释意_"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "动画赛道",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "公告所列投稿已不可访问。"
+      },
+      {
+        "slot": "moon26-80",
+        "title": "【紫雲清夏】カクシタワタシ【登月漫想2025】",
+        "credits": [
+          "tisrge"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "静止与 PV 赛道",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "仅保留比赛成绩。个人投稿标注为 PV。"
+      },
+      {
+        "slot": "moon26-81",
+        "title": "リフヴェイン【登月漫想2025】",
+        "credits": [
+          "見失い",
+          "Motivate_激活"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "静止与 PV 赛道",
+          "awards": [
+            "入围奖",
+            "最佳新人（見失い）"
+          ]
+        },
+        "note": "仅保留比赛成绩。投稿标签标有手书。"
+      },
+      {
+        "slot": "moon26-82",
+        "title": "「登月漫想2025/文字PV」IMAWANOKIWA",
+        "credits": [
+          "Lalluvia_Rain"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "静止与 PV 赛道",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "仅保留比赛成绩。个人投稿标注为 PV。"
+      },
+      {
+        "slot": "moon26-84",
+        "title": "PV「孤独呐喊」【孤独摇滚/登月漫想X华语祭】",
+        "credits": [
+          "羽零音"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "静止与 PV 赛道",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "仅保留比赛成绩。个人投稿标注为 PV。"
+      },
+      {
+        "slot": "moon26-86",
+        "title": "【PV】极具自我色彩的答复",
+        "credits": [
+          "Ve_Gd"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "静止与 PV 赛道",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": "仅保留比赛成绩。个人投稿标注为 PV。"
+      },
+      {
+        "slot": "moon26-ano",
+        "title": "false romance",
+        "credits": [
+          "纯白色の梦"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "动画赛道",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "moon26-sno",
+        "title": "86",
+        "credits": [
+          "冬序"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "静止与 PV 赛道",
+          "awards": [
+            "入围奖"
+          ]
+        },
+        "note": ""
+      }
+    ]
+  }
+}

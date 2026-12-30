@@ -1,0 +1,25 @@
+{
+  "DoKomi AMV Contest 2026": {
+    "start": "2026-05-29",
+    "end": "2026-05-31",
+    "periodLabel": "漫展会期",
+    "slug": "dokomi",
+    "series": "DoKomi AMV Contest",
+    "intro": "DoKomi 在杜塞尔多夫举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "DoKomi",
+    "description": "德国杜塞尔多夫 DoKomi 举办的 AMV 赛事。参赛者在个人投稿中注明了比赛归属，名次和荣誉提名取自作品发布页。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "赛事公告",
+        "url": "https://animemusikvideos.de/2026/04/30/dokomi-2026-amv-wettbewerb/",
+        "date": "2026-04-30"
+      }
+    ],
+    "collections": [],
+    "region": "德国",
+    "format": "排名制",
+    "scope": ""
+  }
+}

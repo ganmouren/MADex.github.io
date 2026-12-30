@@ -1,0 +1,55 @@
+{
+  "Soul's Team Iron Chef 2026": {
+    "start": "2026-03-04",
+    "end": "2026-03-08",
+    "periodLabel": "制作",
+    "slug": "souls-team-ic",
+    "series": "Soul's Team Iron Chef",
+    "intro": "法国 Soul’s Team 举办的限时 AMV 比赛。参赛者从主办方给出的曲目中选曲，组队方式与评选规则按当届安排。",
+    "subtitle": "Battle Arena 第二季 · Eldritch",
+    "organizer": "Soul’s Team",
+    "description": "本届由两人组队，每人各剪一部 AMV，晋级的 16 队以胜场数排名。同一队的两部作品共用团队名次。",
+    "logo": "https://api.souls.team/uploads/results/f4514c5ff2747943.webp",
+    "announcements": [
+      {
+        "label": "第二季比赛规则",
+        "url": "https://souls.team/rules/"
+      },
+      {
+        "label": "第二季官方战绩榜",
+        "url": "https://souls.team/results/battle-arena-2/"
+      },
+      {
+        "label": "主办方赛事视频",
+        "url": "https://www.youtube.com/watch?v=GatGF74rHGY"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第二季官方展映播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLcl7Qxpv-bszT0u7MlThfJPwBUDKK0-E2"
+      }
+    ],
+    "region": "法国",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-stic26-2484977474b6",
+        "title": "Drifting",
+        "credits": [
+          "2714"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "0 胜",
+          "group": "团队榜",
+          "section": "Beboo & 2714 · 团队第 9 名",
+          "team": "Beboo & 2714",
+          "rank": 9
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

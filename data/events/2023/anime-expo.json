@@ -1,0 +1,81 @@
+{
+  "Anime Expo AMV Competition 2023": {
+    "start": "2023-07-01",
+    "end": "2023-07-04",
+    "periodLabel": "漫展会期",
+    "slug": "anime-expo",
+    "series": "Anime Expo AMV Competition",
+    "intro": "Anime Expo 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Expo",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2023 年赛果",
+        "url": "https://ax.amvawards.org/home#h.827yylc13k3k"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://www.anime-expo.org/wp-content/uploads/2023/08/AX-24-EMOB-infographic-Lo-Res.pdf#page=1"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-16d5ba98d422479",
+        "title": "(Rise and Fight)^4",
+        "credits": [
+          "Vanessa Olmos"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "ACTION"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-3adaf1aa4269998",
+        "title": "Slay the Slayers",
+        "credits": [
+          "David Szita"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "ACTION"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-cb7d37503ea0729",
+        "title": "[AMV] Own Little World [K Project & Noblesse Awakening]",
+        "credits": [
+          "Akimigakido (安芸磨輝道)"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "ACTION"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-8af5de7efb21698",
+        "title": "Pikachooseu",
+        "credits": [
+          "Bocchi Of A Down"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "RHYTHM & BEAT",
+          "awards": [
+            "RHYTHM & BEAT Winner"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "Nan Desu Kan AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "nan-desu-kan",
+    "series": "Nan Desu Kan AMV Contest",
+    "intro": "Nan Desu Kan 在丹佛举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Nan Desu Kan",
+    "description": "主赛有题材奖与全场最佳。AMV Overload 的特别提名按主办方公布的顺序展示。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2025 年获奖名单",
+        "url": "https://ndk.amvawards.org/#h.q0z5cb6m5hzt"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-e4c6b86fb4a127db7",
+        "title": "Inspirational Inception",
+        "credits": [
+          "Chibiahiru"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Best Local"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-093f38084367182ee",
+        "title": "Duck Lover",
+        "credits": [
+          "SpuddStaaa"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "AMV Overload",
+          "awards": [
+            "SEELE of Approval · Honorable Mention"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "NUMP IC 2026": {
+    "start": "2026-05-01",
+    "end": "2026-05-05",
+    "periodLabel": "比赛",
+    "slug": "nump-ic",
+    "series": "NUMP IC",
+    "intro": "由南京高校 MAD 研发起，鼓励新人参赛，向各地创作者开放的限时比赛。",
+    "subtitle": "第一届",
+    "organizer": "南京高校 MAD 研",
+    "description": "首届限时创作赛于五一期间举行。主办方公布了 32 部作品的排名，并选出前十名集中展映。",
+    "logo": "https://i0.hdslb.com/bfs/archive/ecfaef39a0957eeac56ea70c6f6966c275f51766.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/1188584426291855360",
+        "date": "2026-04-08"
+      },
+      {
+        "label": "比赛结果",
+        "url": "https://www.bilibili.com/opus/1200831512655691781",
+        "date": "2026-05-11"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前十名合集",
+        "url": "https://www.bilibili.com/video/BV1Gi5Q66Ej2/",
+        "date": "2026-05-14"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "nump-ic-2026-r12",
+        "title": "再 会",
+        "credits": [
+          "天地正气浩存"
+        ],
+        "result": {
+          "rank": 12
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r13",
+        "title": "neon",
+        "credits": [
+          "蝶声花音"
+        ],
+        "result": {
+          "rank": 13
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r15",
+        "title": "Find you",
+        "credits": [
+          "铃铛"
+        ],
+        "result": {
+          "rank": 15
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r17",
+        "title": "超凌晨歌姬",
+        "credits": [
+          "海希安的猫"
+        ],
+        "result": {
+          "rank": 17
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r18",
+        "title": "melting",
+        "credits": [
+          "恪"
+        ],
+        "result": {
+          "rank": 18
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r19",
+        "title": "鸣潮牛逼",
+        "credits": [
+          "菲比"
+        ],
+        "result": {
+          "rank": 19
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r20",
+        "title": "Ain't it fun",
+        "credits": [
+          "吃陈皮不吐橘子皮"
+        ],
+        "result": {
+          "rank": 20
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r21",
+        "title": "H.E.R.",
+        "credits": [
+          "努力のYanle"
+        ],
+        "result": {
+          "rank": 21
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r23",
+        "title": "Pain Killer",
+        "credits": [
+          "mjm"
+        ],
+        "result": {
+          "rank": 23
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r25",
+        "title": "死灭回游",
+        "credits": [
+          "mxxok"
+        ],
+        "result": {
+          "rank": 25
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r27",
+        "title": "HYW",
+        "credits": [
+          "弘稗"
+        ],
+        "result": {
+          "rank": 27
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r28",
+        "title": "不再孤独",
+        "credits": [
+          "直率的小白"
+        ],
+        "result": {
+          "rank": 28
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r29",
+        "title": "金毛跌的粉碎了吗",
+        "credits": [
+          "自暴器"
+        ],
+        "result": {
+          "rank": 29
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r30",
+        "title": "I live the night",
+        "credits": [
+          "项脊轩"
+        ],
+        "result": {
+          "rank": 30
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r31",
+        "title": "9を眺めた魚達",
+        "credits": [
+          "957_1"
+        ],
+        "result": {
+          "rank": 31
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "nump-ic-2026-r32",
+        "title": "没看过天气之子的天气之子",
+        "credits": [
+          "csg"
+        ],
+        "result": {
+          "rank": 32
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

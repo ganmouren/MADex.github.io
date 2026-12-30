@@ -1,0 +1,50 @@
+{
+  "EXC 2025": {
+    "start": "2024-10-18",
+    "end": "2025-04-01",
+    "periodLabel": "征稿",
+    "slug": "exc",
+    "series": "EXC",
+    "intro": "面向影像与平面创作者的比赛，评委从创意、叙事和情感表达等方面评选作品。",
+    "subtitle": "第三届 · 去爱去哭去疑惑",
+    "organizer": "该去拯救世界啦、霁hdoxbwi4jdoxbek",
+    "description": "第三届以爱为主题。视频组采用匿名评审，超过半数评委赞成即入围，不设积分排名。本届分剪辑、静止、设计和平面四类。设计类评审在第一天进行，第二天评剪辑与静止作品，最后一天为平面作品。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2024/10/1742034390-1729259245-c82e06d20f54a65495697929c27c087e37894740-scaled.webp",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://madproducer.cn/archives/853",
+        "date": "2024-10-18"
+      },
+      {
+        "label": "结果发布",
+        "url": "https://madproducer.cn/archives/1953",
+        "date": "2025-05-18"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方结果视频",
+        "url": "https://www.bilibili.com/video/BV1GEJgzSEE4/"
+      },
+      {
+        "label": "Day 1 · 设计赛道评审录屏",
+        "url": "https://www.bilibili.com/video/BV1YFJ3zDEuG/",
+        "date": "2025-05-18"
+      },
+      {
+        "label": "Day 2 · 剪辑与静止赛道评审录屏",
+        "url": "https://www.bilibili.com/video/BV1QwJ3zJEc6/",
+        "date": "2025-05-18"
+      },
+      {
+        "label": "Day 3 · 平面赛道评审录屏",
+        "url": "https://www.bilibili.com/video/BV1aFJ3zDEtH/",
+        "date": "2025-05-18"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "Desucon Frostbite AMV Contest 2025": {
+    "start": "2025-01-24",
+    "end": "2025-01-26",
+    "periodLabel": "漫展会期",
+    "slug": "desucon-frostbite",
+    "series": "Desucon Frostbite AMV Contest",
+    "intro": "Desucon Frostbite 在芬兰举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Desucon Frostbite",
+    "description": "65 部投稿中有 25 部入围。评委按技术、故事与构思、气氛、音频四项打分，满分 200。评委单项奖和现场观众奖另列。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "本届活动",
+        "url": "https://desucon.fi/frostbite2025/"
+      },
+      {
+        "label": "获奖公告",
+        "url": "https://desucon.fi/frostbite2025/uutiset/2025/01/amv-tulokset/"
+      },
+      {
+        "label": "评委评分表",
+        "url": "https://desucon.fi/media/uploads/amv_pisteet_frostbite25.png"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL_N-pzUqkYlNNGUTYZW9TTQhiWSuk769b"
+      }
+    ],
+    "region": "芬兰",
+    "format": "评奖",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu-9eebc6b1e2538f899",
+        "title": "A new world is waiting",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "158",
+          "rankBasis": "评委总分",
+          "rank": 13
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-133ae70b44d409d67",
+        "title": "Paniikkihäiriötä Turpaan",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "152",
+          "rankBasis": "评委总分",
+          "rank": 17
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-30d7210cd3be448f6",
+        "title": "Phoenix",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "151",
+          "rankBasis": "评委总分",
+          "rank": 19
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-980c90817d6fc08b7",
+        "title": "exorcism",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "147",
+          "rankBasis": "评委总分",
+          "rank": 23
+        },
+        "note": ""
+      },
+      {
+        "slot": "eu-bc6924c4b5f5d405c",
+        "title": "Summer Memories",
+        "credits": [],
+        "result": {
+          "status": "入围",
+          "score": "143",
+          "rankBasis": "评委总分",
+          "rank": 24
+        },
+        "note": ""
+      }
+    ]
+  }
+}

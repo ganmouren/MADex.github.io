@@ -1,0 +1,134 @@
+{
+  "Anime Expo AMV Competition 2022": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-expo",
+    "series": "Anime Expo AMV Competition",
+    "intro": "Anime Expo 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Expo",
+    "description": "七组各自评选优胜作品。官方名单中《Best Day Of My Life》和《One Step At A Time》指向同一网址，后者依作者原稿订正。",
+    "logo": "https://www.anime-expo.org/wp-content/uploads/2022/01/3670.jpg",
+    "announcements": [
+      {
+        "label": "主办方的决赛名单与奖项",
+        "url": "https://ax.amvawards.org/#h.v3pqfhafgttl"
+      },
+      {
+        "label": "当届活动日程",
+        "url": "https://www.anime-expo.org/ax/ax-schedule-2022/"
+      },
+      {
+        "label": "AMV 大赛开放投稿",
+        "url": "https://www.anime-expo.org/2022/01/08/2022-amv-competition-submissions-open/",
+        "date": "2022-01-08"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "ax22-238",
+        "title": "86",
+        "credits": [
+          "Mino Svay"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ax22-240",
+        "title": "Here We Stand",
+        "credits": [
+          "Amber Sampsell"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama",
+          "awards": [
+            "Drama Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ax22-246",
+        "title": "Enemy",
+        "credits": [
+          "Erik Heckert"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ax22-251",
+        "title": "Moments",
+        "credits": [
+          "Joe Martinez"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Sentiments"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ax22-252",
+        "title": "Our Song is Rock: Ranmaru x Haruka",
+        "credits": [
+          "Megan Corbridge"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Sentiments"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ax22-253",
+        "title": "Fireworks",
+        "credits": [
+          "Kaita Mpambara"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Sentiments"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ax22-265",
+        "title": "Anime Mix AMV: Willow Tree",
+        "credits": [
+          "Breonna Williams"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Rhythm & Beat"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "ax22-276",
+        "title": "Kingsman: The Golden Spyce",
+        "credits": [
+          "Gary Camba"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Commercial & Movie Trailer Parodies"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

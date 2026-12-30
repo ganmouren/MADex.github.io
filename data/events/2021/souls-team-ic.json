@@ -1,0 +1,371 @@
+{
+  "Soul's Team Iron Chef 2021": {
+    "start": "2021-02-25",
+    "end": "",
+    "periodLabel": "开赛",
+    "slug": "souls-team-ic",
+    "series": "Soul's Team Iron Chef",
+    "intro": "法国 Soul’s Team 举办的限时 AMV 比赛。参赛者从主办方给出的曲目中选曲，组队方式与评选规则按当届安排。",
+    "subtitle": "第 17 届 · Audacity",
+    "organizer": "Soul's Team",
+    "description": "团队前三名为 No Rescue、Bon 和 LA RACHACHA 2。个人名次取官方总榜，分类成绩以各组榜单为准。",
+    "logo": "https://souls.team/images/past-editions/iron-chef-17-banner.jpg",
+    "announcements": [
+      {
+        "label": "赛事预告",
+        "url": "https://amvnews.ru/news/4963",
+        "date": "2021-02-11"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://souls.team/results/ic17/"
+      },
+      {
+        "label": "主办方赛事视频",
+        "url": "https://www.youtube.com/watch?v=297Rh48qSik"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-stic21-bb5b446b96c4",
+        "title": "Seraph",
+        "credits": [
+          "Alv"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 2 名",
+          "teamRank": "1",
+          "team": "No Rescue",
+          "rank": 5
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-8a53f4b4fd23",
+        "title": "INFINITE RAGNAROK",
+        "credits": [
+          "Sagiki"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 4 名",
+          "teamRank": "4",
+          "team": "DarkTriad",
+          "rank": 7
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-9bc482d4ff0b",
+        "title": "hyperfuze NRGY",
+        "credits": [
+          "NΛO"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 5 名",
+          "teamRank": "8",
+          "team": "AkatsukiTeam"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-77b6f9ca9956",
+        "title": "Highlights",
+        "credits": [
+          "Zuuki"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 7 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-3a95a25287d6",
+        "title": "EntomoKiller",
+        "credits": [
+          "NoVaX"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 8 名",
+          "teamRank": "10",
+          "team": "LesChevaliersDeTaToplane"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-ee55dc8a8a07",
+        "title": "Ignition",
+        "credits": [
+          "Letal"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-c0ca1d846b67",
+        "title": "Live it Up",
+        "credits": [
+          "DamnKazu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 7 名",
+          "teamRank": "7",
+          "team": "ProjectVICTORIOUS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-3d38dbf76dc3",
+        "title": "Dazzling",
+        "credits": [
+          "IKROS"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-21566c4ec33a",
+        "title": "Headlights",
+        "credits": [
+          "Bizipersona"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 6 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-b0cb3c66c773",
+        "title": "Grow",
+        "credits": [
+          "Kroner"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-efc9487b9769",
+        "title": "Silence Suffering",
+        "credits": [
+          "Onleye"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 9 名",
+          "teamRank": "10",
+          "team": "LesChevaliersDeTaToplane"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-11d5f9a090d0",
+        "title": "Project Sakura",
+        "credits": [
+          "Eion"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 10 名",
+          "teamRank": "8",
+          "team": "AkatsukiTeam"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-39bc4d003156",
+        "title": "The Nonexistent Lover",
+        "credits": [
+          "ZeroWY"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 2 名",
+          "teamRank": "7",
+          "team": "ProjectVICTORIOUS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-ef2c022f1fc3",
+        "title": "Nightmare II",
+        "credits": [
+          "Airone"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 3 名",
+          "teamRank": "3",
+          "team": "LA RACHACHA 2"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-6a729cf9d89b",
+        "title": "Silent Hill",
+        "credits": [
+          "DaRyu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 4 名",
+          "teamRank": "9",
+          "team": "SemperFidelis"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-dc82e746f493",
+        "title": "Cosmic Rift",
+        "credits": [
+          "LordAMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-67b5290bae84",
+        "title": "SUBJECT 002",
+        "credits": [
+          "Ivo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 4 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-d9aa4a4ffdfe",
+        "title": "Asphyxia",
+        "credits": [
+          "Murakumo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-97f3c93d91b2",
+        "title": "Parasite",
+        "credits": [
+          "Kyûgo Sebastian"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-48768f9fb1ac",
+        "title": "Match Point",
+        "credits": [
+          "Sempai"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 4 名",
+          "teamRank": "8",
+          "team": "AkatsukiTeam"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-a415bcf5b4e9",
+        "title": "DELIGIRL",
+        "credits": [
+          "NeKu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 7 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-059d4786ceb1",
+        "title": "IDONTGIVEAFUCK",
+        "credits": [
+          "DaWaitNiggi"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-6f3acb8d50c5",
+        "title": "No Context Humans",
+        "credits": [
+          "Sakuta作田"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-2243656a2204",
+        "title": "Batter Batter Swing!",
+        "credits": [
+          "MrAuditore96"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 10 名"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

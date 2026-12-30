@@ -1,0 +1,24 @@
+{
+  "Iberanime Lisboa AMV Contest 2024": {
+    "start": "2024-05-11",
+    "end": "2024-05-12",
+    "periodLabel": "漫展会期",
+    "slug": "iberanime-lisboa",
+    "series": "Iberanime Lisboa AMV Contest",
+    "intro": "Iberanime Lisboa 在里斯本举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Iberanime Lisboa",
+    "description": "征稿截止日为 2024-04-26。",
+    "logo": "https://www.iberanime.com/wp-content/uploads/2026/03/img-cartaz-novosite-lx2024.jpg",
+    "announcements": [
+      {
+        "label": "官方比赛章程",
+        "url": "https://www.iberanime.com/wp-content/uploads/2024/03/regulamento_AMV_Lx24.pdf"
+      }
+    ],
+    "collections": [],
+    "region": "葡萄牙",
+    "format": "",
+    "scope": "已收录本届赛事资料，参赛名单待补。"
+  }
+}

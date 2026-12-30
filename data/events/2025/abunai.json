@@ -1,0 +1,43 @@
+{
+  "Abunai! AMV Competitions 2025": {
+    "start": "2025-08-08",
+    "end": "2025-08-10",
+    "periodLabel": "漫展会期",
+    "slug": "abunai",
+    "series": "Abunai! AMV Competitions",
+    "intro": "荷兰费尔德霍芬举办的 AMV 比赛，本地比赛和国际比赛各有展映与评选。",
+    "subtitle": "",
+    "organizer": "Abunai!",
+    "description": "国际组收到 177 部投稿，现场观众选出五项分类奖和全场最佳。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "会期公告",
+        "url": "https://abunaicon.nl/2024/12/17/abunai-2025-date-revealed/",
+        "date": "2024-12-17"
+      },
+      {
+        "label": "参赛规则",
+        "url": "https://animemusikvideos.de/2025/05/29/abunai-2025-amv-wettbewerb/",
+        "date": "2025-05-29"
+      },
+      {
+        "label": "国际组获奖公告",
+        "url": "https://www.youtube.com/watch?v=FsqDSVfX50E"
+      }
+    ],
+    "collections": [
+      {
+        "label": "本地组播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLZ7n_JKe1ZfXW48Aq9wtSmAJfmtra09gt"
+      },
+      {
+        "label": "国际组播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLZ7n_JKe1ZfUH1nrkrHv_1982Qiy51dT8"
+      }
+    ],
+    "region": "荷兰",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

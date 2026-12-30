@@ -1,0 +1,29 @@
+{
+  "ARAM Contest 2024": {
+    "start": "2024-08-19",
+    "end": "2024-08-27",
+    "periodLabel": "制作与交稿",
+    "slug": "aram-contest",
+    "series": "ARAM Contest",
+    "intro": "参赛者票选队长并组队，再在限期内共同完成一部 MEP。",
+    "subtitle": "",
+    "organizer": "AMV France",
+    "description": "",
+    "logo": "https://www.amv-france.com/images/contest/aram2024.png",
+    "announcements": [
+      {
+        "label": "赛事说明",
+        "url": "https://www.amv-france.com/en/contest/54"
+      },
+      {
+        "label": "正式排名",
+        "url": "https://www.amv-france.com/en/contest/54/result",
+        "date": "2024-09-02"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

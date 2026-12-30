@@ -1,0 +1,247 @@
+{
+  "あなたが選ぶ静止画M@D大賞 2020": {
+    "start": "2021-01-16",
+    "end": "2021-01-30",
+    "periodLabel": "投票",
+    "slug": "mvm",
+    "series": "あなたが選ぶ静止画M@D大賞",
+    "intro": "日本静止画 MAD 年度票选。观众从前一年公开的作品中选出年度佳作，主办方另设作者榜。",
+    "subtitle": "年度静止画 MAD 票选",
+    "organizer": "baban",
+    "description": "观众从 2020 年公开的静止画 MAD 中选出喜爱的作品，2021 年投票。本页列年度作品榜，名次与票数按主办方的逐项结果保留。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "票选规则",
+        "url": "https://babanba-n.mydns.jp/mvm/2020/"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://babanba-n.mydns.jp/mvm/2020/result.html"
+      }
+    ],
+    "collections": [
+      {
+        "label": "年度作品榜",
+        "url": "https://babanba-n.mydns.jp/mvm/2020/result_2020_works.html"
+      },
+      {
+        "label": "年度作者榜",
+        "url": "https://babanba-n.mydns.jp/mvm/2020/result_2020_creater.html"
+      }
+    ],
+    "region": "日本",
+    "format": "年度票选",
+    "scope": "保留原榜并列名次。",
+    "pending": [
+      {
+        "slot": "sm37532676",
+        "title": "【MAD】死神代行 BLEACH",
+        "credits": [
+          "Yuukiザ"
+        ],
+        "result": {
+          "score": "8 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 14
+        },
+        "note": "非收录类型，仅保留年度榜记录"
+      },
+      {
+        "slot": "mvm-2020-016",
+        "title": "【SILHOUETTE】 Fate/帝都聖杯奇譚【MAD】",
+        "credits": [
+          "しょー"
+        ],
+        "result": {
+          "score": "8 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 14
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "mvm-2020-018",
+        "title": "【青く心象】ブルーピリオド【MAD】",
+        "credits": [
+          "しょー"
+        ],
+        "result": {
+          "score": "7 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 17
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm36870513",
+        "title": "爪爪爪 - チェンソーマン 【MAD】",
+        "credits": [
+          "宇治"
+        ],
+        "result": {
+          "score": "4 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 28
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm37581128",
+        "title": "GO ON STRAIGHT - 俺だけレベルアップな件　【MAD】",
+        "credits": [
+          "宇治"
+        ],
+        "result": {
+          "score": "3 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 37
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm37956848",
+        "title": "【静止画MAD】聲の形「自問自答」",
+        "credits": [
+          "カノ"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 52
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "mvm-2020-063",
+        "title": "【煌々として】Helck【MAD】",
+        "credits": [
+          "しょー"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 52
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm37239372",
+        "title": "煉獄vs猗窩座 ‐ 鬼滅の刃 【MAD】",
+        "credits": [
+          "宇治"
+        ],
+        "result": {
+          "score": "2 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 52
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm36737593",
+        "title": "【静止画MAD】 元カノの弟が可愛いって話",
+        "credits": [
+          "kyui full"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm38018468",
+        "title": "【静止画MAD】聲の形「扉の向こう。」",
+        "credits": [
+          "kyui full"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm37884040",
+        "title": "MAD チェンソーマン [救いようのない物語]",
+        "credits": [
+          "kyui full"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm36595014",
+        "title": "【MAD】Discommunication Sisters【レキヨミ】",
+        "credits": [
+          "maeus"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "mvm-2020-115",
+        "title": "【MAD】Virtual to LIVE -The CONTRAILs of THE IDOLM@STER-",
+        "credits": [
+          "ごまP"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm37384059",
+        "title": "【ハイキュー!!】憧れの舞台へ【MAD】",
+        "credits": [
+          "みと"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm36165249",
+        "title": "心を燃やせ - 鬼滅の刃【MAD】",
+        "credits": [
+          "宇治"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      },
+      {
+        "slot": "sm37178065",
+        "title": "クズの本懐 - Chapter000",
+        "credits": [
+          "nakanoichi"
+        ],
+        "result": {
+          "score": "1 票",
+          "dateZone": "Asia/Tokyo",
+          "rank": 73
+        },
+        "note": "待补独立投稿"
+      }
+    ]
+  }
+}

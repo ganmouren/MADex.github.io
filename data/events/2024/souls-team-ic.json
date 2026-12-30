@@ -1,0 +1,802 @@
+{
+  "Soul's Team Iron Chef 2024": {
+    "start": "2024-02-28",
+    "end": "",
+    "periodLabel": "开赛",
+    "slug": "souls-team-ic",
+    "series": "Soul's Team Iron Chef",
+    "intro": "法国 Soul’s Team 举办的限时 AMV 比赛。参赛者从主办方给出的曲目中选曲，组队方式与评选规则按当届安排。",
+    "subtitle": "第 20 届 · Void Edition",
+    "organizer": "Soul's Team",
+    "description": "团体前三名为 WAKE. KILL. REPEAT.（45.39 分）、WAYFINDERS（40.49 分）和 TRUTHWATCHER（39.58 分）。个人总榜与分类榜分开计名次。",
+    "logo": "https://souls.team/images/past-editions/iron-chef-20-banner.jpg",
+    "announcements": [
+      {
+        "label": "赛事预告",
+        "url": "https://amvnews.ru/news/5509",
+        "date": "2024-02-13"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://souls.team/results/ic20/"
+      },
+      {
+        "label": "各组第一名展映",
+        "url": "https://amv-japan.org/contest/souls-team-ic-20-void-results",
+        "date": "2024-03-31"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-stic24-0279a97435372f6e",
+        "title": "Guilty Pleasure",
+        "credits": [
+          "Zonny"
+        ],
+        "result": {
+          "status": "参赛",
+          "score": "14.16",
+          "group": "Psyche",
+          "result": "团队积分 24.46",
+          "section": "Psyche 组第 2 名",
+          "teamRank": "26",
+          "team": "THE BIG 3",
+          "rank": 10
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-637280ede58a7da0",
+        "title": "Yamaoka",
+        "credits": [
+          "Tate"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 22.52",
+          "section": "Action 组第 4 名",
+          "teamRank": "31",
+          "team": "LITERALLY ME",
+          "awards": [
+            "Nyala 评委推荐"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-c5ba8cc968bc87ed",
+        "title": "2.7.0.",
+        "credits": [
+          "ALKOLAY"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 22.5",
+          "section": "Action 组第 7 名",
+          "teamRank": "32",
+          "team": "M.IC DROP"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-965348e28c19702c",
+        "title": "Kathrina0",
+        "credits": [
+          "Gemini"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 11.86",
+          "section": "Action 组第 9 名",
+          "teamRank": "44",
+          "team": "PROWLER"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-95533a70d3858aaf",
+        "title": "Ready for my show",
+        "credits": [
+          "Haruame"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "result": "团队积分 30.63",
+          "section": "Dance 组第 9 名",
+          "teamRank": "10",
+          "team": "MADE IN HEAVEN",
+          "awards": [
+            "Sagiki 评委推荐"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-078b0ab5c97baf05",
+        "title": "Sunset",
+        "credits": [
+          "Fabiel Park"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 26.76",
+          "section": "Drama 组第 8 名",
+          "teamRank": "21",
+          "team": "IMPACT FRAME"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-510956bf24461081",
+        "title": "Unfolding Pages",
+        "credits": [
+          "Sakura006"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 37.31",
+          "section": "Drama 组第 9 名",
+          "teamRank": "6",
+          "team": "DANSHALUXIAO",
+          "awards": [
+            "Sakki 评委推荐"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-988e1dfe9e5cfd76",
+        "title": "Gravity",
+        "credits": [
+          "BXP"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Romance",
+          "result": "团队积分 24.86",
+          "section": "Romance 组第 6 名",
+          "teamRank": "24",
+          "team": "RETIRED"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-ffcef54d3cdce1c9",
+        "title": "NEMMO",
+        "credits": [
+          "SAKUTA"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Romance",
+          "result": "团队积分 20.08",
+          "section": "Romance 组第 9 名",
+          "teamRank": "38",
+          "team": "LA TRIFRAUDE"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-16561292d18c566a",
+        "title": "Dandy The Unlucky",
+        "credits": [
+          "SOHAIB"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Romance",
+          "result": "团队积分 8.39",
+          "section": "Romance 组第 10 名",
+          "teamRank": "53",
+          "team": "AIRPORT STAFF"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-fdd16b6672807c03",
+        "title": "THE END",
+        "credits": [
+          "HotWater"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 32.36",
+          "section": "Psyche 组第 4 名",
+          "teamRank": "9",
+          "team": "BA MASTER"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-0d36d42103960992",
+        "title": "Madness II",
+        "credits": [
+          "Raitojuro"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "result": "团队积分 25.37",
+          "section": "Horror 组第 2 名",
+          "teamRank": "22",
+          "team": "EMPERORS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-9e7cfa324858a31c",
+        "title": "Crisis City",
+        "credits": [
+          "BabyKam"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "result": "团队积分 10.83",
+          "section": "Horror 组第 3 名",
+          "teamRank": "46",
+          "team": "MALVEILLANCE MAX"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-f63bc01e08a84d04",
+        "title": "Calvaire Morbide",
+        "credits": [
+          "Kyutana"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "result": "团队积分 15.71",
+          "section": "Horror 组第 4 名",
+          "teamRank": "40",
+          "team": "AR3NA"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-ed130386bd74ffc3",
+        "title": "Not wanting to work",
+        "credits": [
+          "Diary"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "result": "团队积分 21.28",
+          "section": "Fun 组第 4 名",
+          "teamRank": "36",
+          "team": "THREE PIGEONS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-94255bb2dade8d37",
+        "title": "Rolling Rock",
+        "credits": [
+          "Maqiche"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "result": "团队积分 20.97",
+          "section": "Fun 组第 6 名",
+          "teamRank": "37",
+          "team": "LOST SOULS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-103257e3d908ce46",
+        "title": "Dancing on the Ceiling",
+        "credits": [
+          "JoshyYoshi"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "result": "团队积分 22.52",
+          "section": "Fun 组第 7 名",
+          "teamRank": "30",
+          "team": "REBEL DIAMONDS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic24-11fa54f260105a45",
+        "title": "END",
+        "credits": [
+          "Spike"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 11.5",
+          "section": "Psyche 组第 13 名",
+          "teamRank": "45",
+          "team": "EDGERUNNERS",
+          "awards": [
+            "Sagiki 评委推荐"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-11-0",
+        "title": "Just Evil",
+        "credits": [
+          "Nekota"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 21.56",
+          "section": "Action 组第 11 名",
+          "teamRank": "35",
+          "team": "TEAM ITO NO TORA"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-14-0",
+        "title": "L.E.",
+        "credits": [
+          "BAKA"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 32.36",
+          "section": "Action 组第 14 名",
+          "teamRank": "9",
+          "team": "BA MASTER"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-16-0",
+        "title": "Through Infinity",
+        "credits": [
+          "Republic"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 10.58",
+          "section": "Action 组第 16 名",
+          "teamRank": "48",
+          "team": "ENKIDU FROM FATE"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-17-0",
+        "title": "Fratricide",
+        "credits": [
+          "Agony"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 10.47",
+          "section": "Action 组第 17 名",
+          "teamRank": "49",
+          "team": "LAODENG"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-18-0",
+        "title": "NOTHINGLESS",
+        "credits": [
+          "RABBIT"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 28.72",
+          "section": "Action 组第 18 名",
+          "teamRank": "14",
+          "team": "BOCCHI THE ROCK"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-24-0",
+        "title": "宿命",
+        "credits": [
+          "JLuo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 16.86",
+          "section": "Action 组第 24 名",
+          "teamRank": "39",
+          "team": "NAVY"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-25-0",
+        "title": "Endless",
+        "credits": [
+          "Pedrolito"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 9.42",
+          "section": "Action 组第 25 名",
+          "teamRank": "50",
+          "team": "I CHOOSE YOU"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-26-0",
+        "title": "Black Flash",
+        "credits": [
+          "Mapleleaf"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 21.28",
+          "section": "Action 组第 26 名",
+          "teamRank": "36",
+          "team": "THREE PIGEONS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-27-0",
+        "title": "HSEMPIRE(RC)",
+        "credits": [
+          "RedAssaut"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 37.66",
+          "section": "Action 组第 27 名",
+          "teamRank": "5",
+          "team": "JUMP THE OPPS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-28-0",
+        "title": "The Red Waltz",
+        "credits": [
+          "SC"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 30.63",
+          "section": "Action 组第 28 名",
+          "teamRank": "10",
+          "team": "MADE IN HEAVEN"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-29-0",
+        "title": "Survive",
+        "credits": [
+          "Trunks"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 8.22",
+          "section": "Action 组第 29 名",
+          "teamRank": "54",
+          "team": "TEAM BLUE EYES"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-30-0",
+        "title": "Glory",
+        "credits": [
+          "LEIRSA"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 25.37",
+          "section": "Action 组第 30 名",
+          "teamRank": "22",
+          "team": "EMPERORS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-31-0",
+        "title": "Remisery",
+        "credits": [
+          "Vangj"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 28",
+          "section": "Action 组第 31 名",
+          "teamRank": "16",
+          "team": "SONGTOU"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-actionRanking-32-0",
+        "title": "MISERY",
+        "credits": [
+          "WildWolffury"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "result": "团队积分 22.52",
+          "section": "Action 组第 32 名",
+          "teamRank": "30",
+          "team": "REBEL DIAMONDS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-danceRanking-15-0",
+        "title": "Blue Archive",
+        "credits": [
+          "HUIZHI"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "result": "团队积分 32.36",
+          "section": "Dance 组第 15 名",
+          "teamRank": "9",
+          "team": "BA MASTER"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-danceRanking-16-0",
+        "title": "ASTRAL",
+        "credits": [
+          "SIX BAI"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "result": "团队积分 28.72",
+          "section": "Dance 组第 16 名",
+          "teamRank": "14",
+          "team": "BOCCHI THE ROCK"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-dramaRanking-13-0",
+        "title": "What Was I Made For",
+        "credits": [
+          "LND"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 24.59",
+          "section": "Drama 组第 13 名",
+          "teamRank": "25",
+          "team": "PRAGMATA"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-dramaRanking-14-0",
+        "title": "MOTN",
+        "credits": [
+          "Stormey"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 35.36",
+          "section": "Drama 组第 14 名",
+          "teamRank": "8",
+          "team": "YOUNG MILLIONAIRES"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-dramaRanking-15-0",
+        "title": "Un rêve",
+        "credits": [
+          "Tsuaz"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 21.56",
+          "section": "Drama 组第 15 名",
+          "teamRank": "35",
+          "team": "TEAM ITO NO TORA"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-dramaRanking-17-0",
+        "title": "88",
+        "credits": [
+          "77M"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 30.63",
+          "section": "Drama 组第 17 名",
+          "teamRank": "10",
+          "team": "MADE IN HEAVEN"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-dramaRanking-19-0",
+        "title": "No Longer Wandering",
+        "credits": [
+          "Jodio"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 28",
+          "section": "Drama 组第 19 名",
+          "teamRank": "16",
+          "team": "SONGTOU"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-dramaRanking-20-0",
+        "title": "Last Resort",
+        "credits": [
+          "Megason"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 22.52",
+          "section": "Drama 组第 20 名",
+          "teamRank": "30",
+          "team": "REBEL DIAMONDS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-dramaRanking-22-0",
+        "title": "Resort and Redemption",
+        "credits": [
+          "Kuiyiman"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama",
+          "result": "团队积分 28.38",
+          "section": "Drama 组第 22 名",
+          "teamRank": "15",
+          "team": "WE ARE PALS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-romanceRanking-11-0",
+        "title": "Without My Life",
+        "credits": [
+          "Hadez"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Romance",
+          "result": "团队积分 15.71",
+          "section": "Romance 组第 11 名",
+          "teamRank": "40",
+          "team": "AR3NA"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-psycheRanking-11-0",
+        "title": "DARKNESS",
+        "credits": [
+          "ERWAN"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 39.31",
+          "section": "Psyche 组第 11 名",
+          "teamRank": "4",
+          "team": "CARABISTOUILLE"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-psycheRanking-14-0",
+        "title": "AV-Redemption",
+        "credits": [
+          "FEater"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 28",
+          "section": "Psyche 组第 14 名",
+          "teamRank": "16",
+          "team": "SONGTOU"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-psycheRanking-15-0",
+        "title": "Galaxy",
+        "credits": [
+          "Alarm"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 22",
+          "section": "Psyche 组第 15 名",
+          "teamRank": "34",
+          "team": "WARWOLF III"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-psycheRanking-19-0",
+        "title": "BJBP",
+        "credits": [
+          "YNHDice"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 8.55",
+          "section": "Psyche 组第 19 名",
+          "teamRank": "52",
+          "team": "DEADL FROGS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "stic24-20-psycheRanking-21-0",
+        "title": "Chaos psyche",
+        "credits": [
+          "Z3phyrs"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "result": "团队积分 25.37",
+          "section": "Psyche 组第 21 名",
+          "teamRank": "22",
+          "team": "EMPERORS"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

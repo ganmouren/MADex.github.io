@@ -1,0 +1,24 @@
+{
+  "TOS 2020": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "tos",
+    "series": "TOS",
+    "intro": "TOS 同人创作大赛。比赛按创作类别划分赛区，动画区包含 MAD 作品。",
+    "subtitle": "TOS 同人创作大赛",
+    "organizer": "",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "开幕公告",
+        "url": "https://www.bilibili.com/read/mobile?id=6365470"
+      }
+    ],
+    "collections": [],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

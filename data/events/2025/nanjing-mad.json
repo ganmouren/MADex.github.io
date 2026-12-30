@@ -1,0 +1,85 @@
+{
+  "南京高校 MAD 大赛 2025": {
+    "start": "2025-06-03",
+    "end": "2025-10-08",
+    "periodLabel": "征稿",
+    "slug": "nanjing-mad",
+    "series": "南京高校 MAD 大赛",
+    "intro": "南京高校 MAD 研主办，面向各地作者征稿，以入围合集展映作品并公布排名和单项奖。",
+    "subtitle": "第十一届",
+    "organizer": "南京高校MAD研",
+    "description": "第十一届入围合集共 49 部。第 7 至 15 名按主办方颁奖公告的列出顺序标注。主赛展映前，10 月 9 至 16 日另有八天表演赛。南京高校 MAD 研成员和评委自愿参赛，由观众投票。「鸢尾」与「柑橘」分组对决，第四天《约定》和第六天《碎片》为三方对决。表演赛不设奖惩。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2025/06/1748831614-564fdeabbb3c959dcabbe6be51709558250006741.png@1192w.avif",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/1073375038108860418",
+        "date": "2025-06-01"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/1134729255811285029",
+        "date": "2025-11-13"
+      },
+      {
+        "label": "宣传片 · No Dazzle No Break",
+        "url": "https://www.bilibili.com/video/BV1aChKzKEDz/",
+        "date": "2025-08-03"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围合集",
+        "url": "https://www.bilibili.com/video/BV1Kj4izaEsF/",
+        "date": "2025-10-17"
+      },
+      {
+        "label": "主办方参赛投稿收藏夹",
+        "url": "https://space.bilibili.com/250006741/favlist?fid=3625888341"
+      },
+      {
+        "label": "表演赛 · Day 1 · 飞翔",
+        "url": "https://www.bilibili.com/video/BV1kVxvzDEb5/",
+        "date": "2025-10-09"
+      },
+      {
+        "label": "表演赛 · Day 2 · 梦境",
+        "url": "https://www.bilibili.com/video/BV1dxxvzkE1s/",
+        "date": "2025-10-10"
+      },
+      {
+        "label": "表演赛 · Day 3 · 旅途",
+        "url": "https://www.bilibili.com/video/BV1my4EzJEAz/",
+        "date": "2025-10-11"
+      },
+      {
+        "label": "表演赛 · Day 4 · 约定",
+        "url": "https://www.bilibili.com/video/BV1jQ4czDEQM/",
+        "date": "2025-10-12"
+      },
+      {
+        "label": "表演赛 · Day 5 · 起舞",
+        "url": "https://www.bilibili.com/video/BV1Fp43zHEUj/",
+        "date": "2025-10-13"
+      },
+      {
+        "label": "表演赛 · Day 6 · 碎片",
+        "url": "https://www.bilibili.com/video/BV1y543zdEiH/",
+        "date": "2025-10-14"
+      },
+      {
+        "label": "表演赛 · Day 7 · 战争",
+        "url": "https://www.bilibili.com/video/BV1A743zREpq/",
+        "date": "2025-10-15"
+      },
+      {
+        "label": "表演赛 · Day 8 · 微光",
+        "url": "https://www.bilibili.com/video/BV1Wj43zxEiW/",
+        "date": "2025-10-16"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": ""
+  }
+}

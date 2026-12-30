@@ -1,0 +1,38 @@
+{
+  "AMVNews Big Contest 2022": {
+    "start": "2022-03-01",
+    "end": "2022-05-31",
+    "periodLabel": "赛期",
+    "slug": "big-contest",
+    "series": "AMVNews Big Contest",
+    "intro": "AMVNews 主办的国际 AMV 比赛，作品在网站分批公开，经多轮投票评出总榜及各单项。",
+    "subtitle": "Big Contest 2022",
+    "organizer": "AMVNews",
+    "description": "本届公开展映 34 部作品，决赛总榜列出 23 部。单项奖及观众选择奖分别评选。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届赛事档案",
+        "url": "https://amvnews.ru/page/64"
+      },
+      {
+        "label": "决赛名单",
+        "url": "https://amvnews.ru/news/5268"
+      },
+      {
+        "label": "总榜与单项奖",
+        "url": "https://amvnews.ru/news/5271",
+        "date": "2022-05-31"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品",
+        "url": "https://amvnews.ru/files/cat/67"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

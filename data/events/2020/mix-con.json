@@ -1,0 +1,61 @@
+{
+  "AMVNews Mix Con 2020": {
+    "start": "2020-08-20",
+    "end": "2020-11-10",
+    "periodLabel": "比赛时间",
+    "slug": "mix-con",
+    "series": "AMVNews Mix Con",
+    "intro": "AMVNews 按音乐同步、喜剧、戏仿及舞曲等类型评选的主题赛。",
+    "subtitle": "",
+    "organizer": "AMVNews",
+    "description": "本届分别公布四组的名次和全场总榜。各组名次与总排名按赛果原文分别记录。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "宣传片",
+        "url": "https://amvnews.ru/news/4852",
+        "date": "2020-09-19"
+      },
+      {
+        "label": "当届比赛资料",
+        "url": "https://amvnews.ru/page/62"
+      },
+      {
+        "label": "入围名单",
+        "url": "https://amvnews.ru/news/4882",
+        "date": "2020-11-11"
+      },
+      {
+        "label": "年度排名与单项奖",
+        "url": "https://amvnews.ru/news/4887",
+        "date": "2020-11-16"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映目录",
+        "url": "https://amvnews.ru/files/cat/65"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "综合排名与单项奖",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "mix2020-11231",
+        "title": "Было у парня пять девок",
+        "credits": [
+          "Shena Lemington"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "5 分",
+          "group": "Comedy",
+          "section": "Comedy 组第 4 名",
+          "rank": 8
+        },
+        "note": "主办方公布名次，现有作品目录未列出本片"
+      }
+    ]
+  }
+}

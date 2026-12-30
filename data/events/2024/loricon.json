@@ -1,0 +1,25 @@
+{
+  "LoriCon AMV Contest 2024": {
+    "start": "2024-06-08",
+    "end": "2024-06-09",
+    "periodLabel": "漫展会期",
+    "slug": "loricon",
+    "series": "LoriCon AMV Contest",
+    "intro": "LoriCon 在蒂罗尔州塞费尔德举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "LoriCon",
+    "description": "征稿截止日为 2024-05-26。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/05/09/loricon-2024-amv-wettbewerb/",
+        "date": "2024-05-09"
+      }
+    ],
+    "collections": [],
+    "region": "奥地利",
+    "format": "",
+    "scope": "已收录本届赛事资料，参赛名单待补。"
+  }
+}

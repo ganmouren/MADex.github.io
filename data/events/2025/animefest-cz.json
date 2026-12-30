@@ -1,0 +1,37 @@
+{
+  "Animefest AMV Contest 2025": {
+    "start": "2025-05-23",
+    "end": "2025-05-25",
+    "periodLabel": "漫展会期",
+    "slug": "animefest-cz",
+    "series": "Animefest AMV Contest",
+    "intro": "Animefest 在布尔诺举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Animefest",
+    "description": "第 20 届布尔诺 Animefest。评委轮公布 25 部作品的分数和名次，现场观众另行评选。榜单名次为评委轮结果。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "活动回顾",
+        "url": "https://www.animefest.cz/cs/Rocnik/Index/2025"
+      },
+      {
+        "label": "比赛规则和获奖名单",
+        "url": "https://souteze.animefest.cz/contests/amv-soutez-2025/details"
+      },
+      {
+        "label": "评委评分（历史页）",
+        "url": "https://amv.natsucon.cz/charts/round/50"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方网络轮展映",
+        "url": "https://www.youtube.com/playlist?list=PLA5sq4PkTRs33DH__TucQs5oGdg3bxhN5"
+      }
+    ],
+    "region": "捷克",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

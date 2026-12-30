@@ -1,0 +1,41 @@
+{
+  "MIDSUMMER MAD FESTIVAL 2024": {
+    "start": "2024-04-01",
+    "end": "2024-08-08",
+    "periodLabel": "征稿",
+    "slug": "mdsm",
+    "series": "MIDSUMMER MAD FESTIVAL",
+    "intro": "HAKONIWA CREATORSRING 举办的夏季影像展。作者可在不同平台投稿，主办方通过直播集中放映。",
+    "subtitle": "RAIN BLAST (雨ヨ、上ガレ)",
+    "organizer": "HAKONIWA CREATORSRING",
+    "description": "本届于 8 月 12 日分两场直播展映，由 HAKONIWA 成员评选各奖项，不设总排名。悠音获最有价值剪辑师奖，另三项分别由 Musaishoku、2ephYR 和あいえすおー获得。仅附活动话题的作品按预报名列出。",
+    "logo": "https://i.ytimg.com/vi/ZJT2PjPMHJ8/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "主办方公告",
+        "url": "https://www.youtube.com/watch?v=ZJT2PjPMHJ8",
+        "date": "2024-05-11"
+      },
+      {
+        "label": "AMV JAPAN 获奖记录",
+        "url": "https://amv-japan.org/contest/midsummer-mad-festival-2024-results",
+        "date": "2024-08-18"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第一场展映",
+        "url": "https://www.youtube.com/live/Ew0toGmnTD0",
+        "date": "2024-08-12"
+      },
+      {
+        "label": "第二场展映与颁奖",
+        "url": "https://www.youtube.com/live/4pQ7wn7mJWA",
+        "date": "2024-08-12"
+      }
+    ],
+    "region": "日本",
+    "format": "",
+    "scope": "按主办方规则，附 #ミドサマ2024 仅为预报名，正式确认还需向主办方提交链接。仅能核实话题投稿的作品标作「标签报名」。"
+  }
+}

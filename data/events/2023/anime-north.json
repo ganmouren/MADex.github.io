@@ -1,0 +1,24 @@
+{
+  "Anime North Music Video Competition 2023": {
+    "start": "2023-05-26",
+    "end": "2023-05-28",
+    "periodLabel": "漫展会期",
+    "slug": "anime-north",
+    "series": "Anime North Music Video Competition",
+    "intro": "Anime North 在多伦多举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime North",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届活动手册 · 比赛重映记录",
+        "url": "https://www.scribd.com/document/659601568/Anime-North-2023-Pocket-Guide"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": ""
+  }
+}

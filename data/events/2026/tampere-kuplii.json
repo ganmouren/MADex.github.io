@@ -1,0 +1,28 @@
+{
+  "Tampere Kuplii AMVplus 2026": {
+    "start": "2026-03-28",
+    "end": "2026-03-29",
+    "periodLabel": "决赛",
+    "slug": "tampere-kuplii",
+    "series": "Tampere Kuplii AMVplus",
+    "intro": "坦佩雷漫画节的 AMV 竞赛与展映。",
+    "subtitle": "",
+    "organizer": "Tampere Kuplii",
+    "description": "3 月 28 日举行常规组决赛。3 月 29 日首次开设怀旧短片赛 Jonnet ei muista，要求素材已有至少 15 年历史，作品时长为 45 至 90 秒。两组独立评选。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "正赛公告",
+        "url": "https://2026.tamperekuplii.fi/amvkilpailu.html"
+      },
+      {
+        "label": "怀旧短片赛公告",
+        "url": "https://2026.tamperekuplii.fi/amvjonnet.html"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

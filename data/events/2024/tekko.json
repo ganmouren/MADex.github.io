@@ -1,0 +1,488 @@
+{
+  "Tekko AMV Contest 2024": {
+    "start": "2024-07-18",
+    "end": "2024-07-21",
+    "periodLabel": "漫展会期",
+    "slug": "tekko",
+    "series": "Tekko AMV Contest",
+    "intro": "Tekko 在匹兹堡举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Tekko",
+    "description": "征稿截止日为 2024-06-22。 常规组与 Extreme 组使用各自的入围名单。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/04/18/tekko-2024-amv-wettbewerb/",
+        "date": "2024-04-18"
+      },
+      {
+        "label": "官方历届获奖名单",
+        "url": "https://www.tekko.us/amv"
+      },
+      {
+        "label": "全体参赛名单与入围标记",
+        "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRpfTKFZrhUU7f0Al9TlwE-TIOmbvocGvHr5toFBoTDZH3IxXQz55-w3TtwBWQNWf4NCYrb8LF-47da/pubhtml"
+      }
+    ],
+    "collections": [
+      {
+        "label": "公开作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLZJdLZnz2-sEUTnBp8GvalJbrKWGa_m35"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-13f244bfd135256",
+        "title": "Kickstart My Heart",
+        "credits": [
+          "Alessandro Borrelli"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-4228dc6fd1b90c4",
+        "title": "Pegasus dream",
+        "credits": [
+          "Alessandro Cubicciotti"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-e82c13227a79e8a",
+        "title": "Make it Out Alive",
+        "credits": [
+          "Antagonish"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-481cf30181d2365",
+        "title": "Team Dai-Gurren Won't Get Fooled Again",
+        "credits": [
+          "Cosplay Joe"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-83105dc9faa218a",
+        "title": "Humanoid Discrepancy",
+        "credits": [
+          "Dateye"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-94a4b7fbe6a69b2",
+        "title": "Distant Thoughts",
+        "credits": [
+          "cheezopath"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-3090601b813e1ac",
+        "title": "Villain / Hero",
+        "credits": [
+          "Complicated Muse"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-b4ddab9925b786b",
+        "title": "[AMV] I Look in People's Windows - Taylor Swift",
+        "credits": [
+          "KnightFlier80"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-603c8597f9ca545",
+        "title": "Save Me",
+        "credits": [
+          "Lelani"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-5ac3a031a3cda8a",
+        "title": "Revolutionary Girl Utena AMV - Turning (Les Misérables)",
+        "credits": [
+          "Mabi the Bard"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-67438e6e4b74881",
+        "title": "BLOOD",
+        "credits": [
+          "MentalFate"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-9c0311260862e4c",
+        "title": "SWISH",
+        "credits": [
+          "Prostrate Constantly"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-b13601d7940bb86",
+        "title": "The Relapse",
+        "credits": [
+          "Sayoria"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-a94037eef707f4b",
+        "title": "Un ragazzo una ragazza",
+        "credits": [
+          "Alessandro Cubicciotti"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Upbeat & Fun"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-fd77758e58d56b5",
+        "title": "[AMV] Nails, Hair, Hips, Heels - Todrick Hall",
+        "credits": [
+          "KnightFlier80"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Upbeat & Fun"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-99622af4220c52f",
+        "title": "Summer vibes",
+        "credits": [
+          "Synæsthesia Productions"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Upbeat & Fun"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-814735adaa74a77",
+        "title": "Pokémon Sun and Moon AMV",
+        "credits": [
+          "Zekrom Lighting Studios"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Upbeat & Fun"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-706f7c4c842834d",
+        "title": "Run Away",
+        "credits": [
+          "Lord Rae"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance / Sentimental",
+          "awards": [
+            "Best Romance/Sentimental AMV"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-86e2b6ede6a0018",
+        "title": "Heartbeats",
+        "credits": [
+          "Alessandro Cubicciotti"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Romance / Sentimental"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-8c0fdd8db051901",
+        "title": "Disappear",
+        "credits": [
+          "Complicated Muse"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Romance / Sentimental"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-692783dd5dd4cf0",
+        "title": "The Ballad Of 4 Anime Couples",
+        "credits": [
+          "Cosplay Joe"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Romance / Sentimental"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-313fce66bf475ca",
+        "title": "[AMV] I Really Like You - Carly Rae Jepsen",
+        "credits": [
+          "KnightFlier80"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Romance / Sentimental"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-3da0011db88cbbb",
+        "title": "Heartattack & Lunch",
+        "credits": [
+          "Prostrate Constantly"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Romance / Sentimental"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-bde88d2a3413b11",
+        "title": "Horimiya - A Simple Love Story",
+        "credits": [
+          "Rakumaroo"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Romance / Sentimental"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-dac6553719294f4",
+        "title": "The Mysterious Men",
+        "credits": [
+          "Cosplay Joe"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Comedy & Offbeat"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-60ef6ec48982a64",
+        "title": "Visions",
+        "credits": [
+          "SweetAlyssum"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-8762821f8d5d83b",
+        "title": "Mizu's Bloody Path of Vengence",
+        "credits": [
+          "Synæsthesia Productions"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-723c6e13a695d96",
+        "title": "Vitreous Floaters",
+        "credits": [
+          "Prostrate Constantly"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-38ed19c7e3969dd",
+        "title": "Lycanroc AMV When Wolves Howl",
+        "credits": [
+          "Zekrom Lighting Studios"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-920cbe9fc112a69",
+        "title": "There Will Be A Reckoning",
+        "credits": [
+          "ResyAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-55525a0ec4689e6",
+        "title": "Blood+Lust",
+        "credits": [
+          "ResyAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-b83c03355974e0d",
+        "title": "Gravedigger",
+        "credits": [
+          "KrispyKorean",
+          "ResyAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-d6f3c0e8b83e2fd",
+        "title": "Angel City",
+        "credits": [
+          "AlphaSigma"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-2789d09dfc6d429",
+        "title": "Aproximacion",
+        "credits": [
+          "TritioAFB"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-b9bef936165daf9",
+        "title": "Good Girls",
+        "credits": [
+          "TritioAFB"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-5c7356dc24602ef",
+        "title": "Welcome To HMV Mania",
+        "credits": [
+          "AlphaSigma"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-7cae26164eef2e4",
+        "title": "Undead Unluck AMV Citizen Soldier x Icon For Hire Victim Or Survivor",
+        "credits": [
+          "beeswitch"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Extreme"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

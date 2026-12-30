@@ -1,0 +1,42 @@
+{
+  "Otakuthon AMV Contest 2026": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "otakuthon",
+    "series": "Otakuthon AMV Contest",
+    "intro": "加拿大蒙特利尔 Otakuthon 举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Otakuthon",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2026 年观众投票与评审奖结果",
+        "url": "https://www.otakuthon.com/2026/en/amv-winners"
+      }
+    ],
+    "collections": [],
+    "region": "加拿大",
+    "format": "",
+    "scope": "官方公开的观众投票及评审奖获奖、亚军名单，未含全体入围作品。",
+    "pending": [
+      {
+        "slot": "na26-1a2bafbba6c829fb",
+        "title": "David on the Street",
+        "credits": [
+          "GodlyNova"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Originality",
+          "listOrder": "31",
+          "awards": [
+            "Public Ballot · Originality · Runner-up"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

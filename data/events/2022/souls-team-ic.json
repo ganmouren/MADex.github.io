@@ -1,0 +1,444 @@
+{
+  "Soul's Team Iron Chef 2022": {
+    "start": "2022-03-03",
+    "end": "",
+    "periodLabel": "开赛",
+    "slug": "souls-team-ic",
+    "series": "Soul's Team Iron Chef",
+    "intro": "法国 Soul’s Team 举办的限时 AMV 比赛。参赛者从主办方给出的曲目中选曲，组队方式与评选规则按当届安排。",
+    "subtitle": "第 18 届 · Otodayo Sheitan",
+    "organizer": "Soul's Team",
+    "description": "团队前三名为 LSD、TeamMania 和 Gurlz 3.0。个人名次取官方总榜，分类成绩以各组榜单为准。",
+    "logo": "https://souls.team/images/past-editions/iron-chef-18-banner.jpg",
+    "announcements": [
+      {
+        "label": "赛事预告",
+        "url": "https://amvnews.ru/news/5239",
+        "date": "2022-02-17"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://souls.team/results/ic18/"
+      },
+      {
+        "label": "主办方赛事视频",
+        "url": "https://www.youtube.com/watch?v=6DxBxhyb8a8"
+      }
+    ],
+    "collections": [],
+    "region": "法国",
+    "format": "限时赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-stic22-7cc5255ea90a",
+        "title": "CREΛTION",
+        "credits": [
+          "Lord"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 2 名",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-f769f6856070",
+        "title": "Winged Grace",
+        "credits": [
+          "Syeroz"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 3 名",
+          "rank": 7
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-32f66839cd12",
+        "title": "Katas",
+        "credits": [
+          "Squardz"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 3 名",
+          "teamRank": "3",
+          "team": "Gurlz 3.0"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-65d1efbe2546",
+        "title": "RUN IT",
+        "credits": [
+          "NeKu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 4 名",
+          "teamRank": "6",
+          "team": "TOSHIKU"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-d22ebef9a685",
+        "title": "Rising",
+        "credits": [
+          "JojishiAMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 5 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-1157592ec593",
+        "title": "Beast",
+        "credits": [
+          "MapleLeaf"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 6 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-90341629f381",
+        "title": "Absolute Will",
+        "credits": [
+          "KXS"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Action",
+          "section": "Action 组第 7 名",
+          "teamRank": "7",
+          "team": "ChronoPhantasma"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-1c82fd0eb0e0",
+        "title": "Good on You",
+        "credits": [
+          "DamnKazu"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 3 名",
+          "teamRank": "3",
+          "team": "Gurlz 3.0"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-31cd04ff9fac",
+        "title": "Lolololol",
+        "credits": [
+          "Somebody"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 6 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-99701542237d",
+        "title": "Meta Ethernal",
+        "credits": [
+          "Sakuta作田"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 8 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-e86c217aae4b",
+        "title": "Endless",
+        "credits": [
+          "BAKA"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-9d858fc4bd9b",
+        "title": "Rebirth",
+        "credits": [
+          "Glacier"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Dance",
+          "section": "Dance 组第 10 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-9568ae6b0ae2",
+        "title": "SONGS ABOUT YOU",
+        "credits": [
+          "YouZ"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 5 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-139ac3b2a971",
+        "title": "MI VIDA",
+        "credits": [
+          "Crows_Corvus"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 6 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-fedae30072b7",
+        "title": "Summer Time",
+        "credits": [
+          "ZeRo"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 7 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-976bda72f46c",
+        "title": "Dream memories",
+        "credits": [
+          "EX"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Drama/Romance",
+          "section": "Drama/Romance 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-bc056286c6eb",
+        "title": "Creepy Universe",
+        "credits": [
+          "Hige"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 4 名",
+          "teamRank": "4",
+          "team": "CupcakeRevolution"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-46a29feb46e2",
+        "title": "Beast inside me",
+        "credits": [
+          "Satan _ 0418eg"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 5 名",
+          "teamRank": "5",
+          "team": "WatchOutForTheBear"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-143fba9d81f6",
+        "title": "Alchemy",
+        "credits": [
+          "Kamina"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 6 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-05dec3689795",
+        "title": "LIFE BEYOND",
+        "credits": [
+          "SOHAIB"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 7 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-8873ba0ce309",
+        "title": "cristal",
+        "credits": [
+          "Ayaki"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Psyche",
+          "section": "Psyche 组第 10 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-ef21b44bae6b",
+        "title": "Sanctuary",
+        "credits": [
+          "Envy"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 5 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-feb857d617c4",
+        "title": "Lilith",
+        "credits": [
+          "Cross"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 8 名",
+          "teamRank": "7",
+          "team": "ChronoPhantasma"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-12fe6f16e877",
+        "title": "Chaos City",
+        "credits": [
+          "斐乌"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 9 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-77fbc09b6f94",
+        "title": "Nightfall",
+        "credits": [
+          "Hiramaru"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Horror",
+          "section": "Horror 组第 10 名",
+          "teamRank": "8",
+          "team": "TeamUnleashed"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-9695bbff3024",
+        "title": "Rookie Brigade",
+        "credits": [
+          "Nat"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 3 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-c349d42e4b39",
+        "title": "Destruction",
+        "credits": [
+          "Legato2400"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 4 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-2ce3c58ea0ed",
+        "title": "Gyakuten MY DNA",
+        "credits": [
+          "MEGUMEGU"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 5 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-9d8806071e5b",
+        "title": "Departed",
+        "credits": [
+          "JoshyYoshi"
+        ],
+        "result": {
+          "status": "参赛",
+          "group": "Fun",
+          "section": "Fun 组第 6 名"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic22-3cc5885e8508",
+        "title": "Strange Hornhub Things",
+        "credits": [
+          "Fobos"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "最佳 Sheitan 场景运用"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

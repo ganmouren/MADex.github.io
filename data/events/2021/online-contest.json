@@ -1,0 +1,33 @@
+{
+  "AMV France Online Contest 2021": {
+    "start": "2022-01-09",
+    "end": "",
+    "periodLabel": "截稿",
+    "slug": "online-contest",
+    "series": "AMV France Online Contest",
+    "intro": "AMV France 的匿名线上比赛，评委排名与观众投票分开公布。",
+    "subtitle": "AMV France Online Contest 2021",
+    "organizer": "AMV France",
+    "description": "",
+    "logo": "https://www.amv-france.com/images/contest/oc2021.png",
+    "announcements": [
+      {
+        "label": "当届比赛页面",
+        "url": "https://www.amv-france.com/fr/contest/44"
+      },
+      {
+        "label": "主办方赛果",
+        "url": "https://www.amv-france.com/fr/contest/44/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方展映作品",
+        "url": "https://www.amv-france.com/fr/contest/44/result"
+      }
+    ],
+    "region": "法国",
+    "format": "",
+    "scope": ""
+  }
+}

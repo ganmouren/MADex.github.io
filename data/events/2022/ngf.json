@@ -1,0 +1,79 @@
+{
+  "Novel Game Festival 2022": {
+    "start": "2022-12-24",
+    "end": "2022-12-30",
+    "periodLabel": "展映",
+    "slug": "ngf",
+    "series": "Novel Game Festival",
+    "intro": "日本的视觉小说静止画 MAD 展映活动。作者选取商业、同人或手机平台的文字冒险游戏制作短片，主办方按日发布。",
+    "subtitle": "第一届",
+    "organizer": "Pluvia / NGF 運営",
+    "description": "",
+    "logo": "https://static.wixstatic.com/media/7828bb_f09490209fe84a08be35ab5dd77d2a52~mv2.jpg",
+    "announcements": [
+      {
+        "label": "参加说明",
+        "url": "https://twipla.jp/events/522828"
+      },
+      {
+        "label": "活动官网",
+        "url": "https://madevent6.wixsite.com/novel-game-festival"
+      }
+    ],
+    "collections": [
+      {
+        "label": "官方播放列表",
+        "url": "https://www.nicovideo.jp/mylist/74219753"
+      },
+      {
+        "label": "主办方系列",
+        "url": "https://www.nicovideo.jp/series/377676"
+      },
+      {
+        "label": "Day 1",
+        "url": "https://madevent6.wixsite.com/novel-game-festival/ngf-day1",
+        "date": "2022-12-24",
+        "daily": true
+      },
+      {
+        "label": "Day 2",
+        "url": "https://madevent6.wixsite.com/novel-game-festival/ngf-day2",
+        "date": "2022-12-25",
+        "daily": true
+      },
+      {
+        "label": "Day 3",
+        "url": "https://madevent6.wixsite.com/novel-game-festival/ngf-day3",
+        "date": "2022-12-26",
+        "daily": true
+      },
+      {
+        "label": "Day 4",
+        "url": "https://madevent6.wixsite.com/novel-game-festival/ngf-day4",
+        "date": "2022-12-27",
+        "daily": true
+      },
+      {
+        "label": "Day 5",
+        "url": "https://madevent6.wixsite.com/novel-game-festival/ngf-day5",
+        "date": "2022-12-28",
+        "daily": true
+      },
+      {
+        "label": "Day 6",
+        "url": "https://madevent6.wixsite.com/novel-game-festival/ngf-day6",
+        "date": "2022-12-29",
+        "daily": true
+      },
+      {
+        "label": "Day 7",
+        "url": "https://madevent6.wixsite.com/novel-game-festival/ngf-day7",
+        "date": "2022-12-30",
+        "daily": true
+      }
+    ],
+    "region": "日本",
+    "format": "展映",
+    "scope": ""
+  }
+}

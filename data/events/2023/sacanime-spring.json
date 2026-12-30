@@ -1,0 +1,50 @@
+{
+  "SacAnime Spring AMV Contest 2023": {
+    "start": "2023-04-07",
+    "end": "2023-04-09",
+    "periodLabel": "漫展会期",
+    "slug": "sacanime-spring",
+    "series": "SacAnime Spring AMV Contest",
+    "intro": "SacAnime 在加利福尼亚州罗斯维尔举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "SacAnime",
+    "description": "分组公布参赛作品和各组前三名。单独的评委奖另列。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方参赛与获奖名单",
+        "url": "https://sacanime.com/sacanime-spring-23-amv-entries/"
+      },
+      {
+        "label": "会期记录",
+        "url": "https://acloserlookmedia.com/?cat=1&paged=14"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL63HO9A7AEhRR12FwaoxtrALklPDCenWN"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-e003ce2a4a86028",
+        "title": "Fire and Rain",
+        "credits": [
+          "PantsAMV"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Drama",
+          "awards": [
+            "Second Place Drama"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

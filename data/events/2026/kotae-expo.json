@@ -1,0 +1,49 @@
+{
+  "Kotae Expo AMV Contest 2026": {
+    "start": "2026-11-21",
+    "end": "2026-11-21",
+    "periodLabel": "决赛",
+    "slug": "kotae-expo",
+    "series": "Kotae Expo AMV Contest",
+    "intro": "芬兰坦佩雷 Kotae Expo 举办的 AMV 竞赛。",
+    "subtitle": "",
+    "organizer": "Kotae Expo",
+    "description": "决赛在 11 月 21 日举行。评委评出前三名、最佳技术和最佳庆典主题作品，赛事负责人和现场观众分别选出自己的最爱。观众票选有两部作品同获 22 票。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "参赛公告",
+        "url": "https://animemusikvideos.de/2026/09/24/kotae-expo-2026-amv-wettbewerb/",
+        "date": "2026-09-24"
+      },
+      {
+        "label": "规则与决赛时间",
+        "url": "https://kotae.fi/ohjelma/amv/"
+      },
+      {
+        "label": "获奖名单与观众票数",
+        "url": "https://kotae.fi/2026/11/21/kilpailuiden-voittajia-paivittyva/",
+        "date": "2026-11-21"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "总榜与单项奖",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "eu26-371a3a1b8dbb6d07c",
+        "title": "Noitaromantiikkaa",
+        "credits": [
+          "Kaibailija"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "观众 22 票（10.14%）",
+          "eventDate": "2026-11-21"
+        },
+        "note": "主办方列入观众票选前三。"
+      }
+    ]
+  }
+}

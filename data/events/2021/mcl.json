@@ -1,0 +1,50 @@
+{
+  "MAD CONTEST LIVE 2021": {
+    "start": "",
+    "end": "2021-09-30",
+    "periodLabel": "征稿",
+    "slug": "mcl",
+    "series": "MAD CONTEST LIVE",
+    "intro": "由てんくん发起的日本 MAD 与 AMV 比赛，作者向 YouTube 投稿，评委分组打分。不同届次的组别以当年公告为准。",
+    "subtitle": "第5届",
+    "organizer": "てんくん",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "主办方赛事介绍",
+        "url": "https://mcl-mad-contest-live.webnode.jp/"
+      },
+      {
+        "label": "第五届征稿公告",
+        "url": "https://amv-japan.org/contest/mcl5",
+        "date": "2021-04-12"
+      },
+      {
+        "label": "第五届参赛说明",
+        "url": "https://www.youtube.com/watch?v=1eO2R9JIhd0"
+      }
+    ],
+    "collections": [
+      {
+        "label": "剪辑组官方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLDqJ7GQSxzvUgqoJeUGWHCcPmYB6GZRG7"
+      },
+      {
+        "label": "静止画组预选回放",
+        "url": "https://www.youtube.com/watch?v=A4k1-iU8R0E"
+      },
+      {
+        "label": "静止画组决选回放",
+        "url": "https://www.youtube.com/watch?v=E0pUnS9eiLY"
+      },
+      {
+        "label": "剪辑组决选回放",
+        "url": "https://www.youtube.com/watch?v=ilE3iTSb05M"
+      }
+    ],
+    "region": "日本",
+    "format": "排名赛",
+    "scope": "仅列有当届参赛依据的公开作品，尚缺完整名单。"
+  }
+}

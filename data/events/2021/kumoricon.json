@@ -1,0 +1,135 @@
+{
+  "Kumoricon AMV Contest 2021": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "kumoricon",
+    "series": "Kumoricon AMV Contest",
+    "intro": "美国波特兰 Kumoricon 的 AMV 比赛设观众票选的类别奖及评委特别奖。",
+    "subtitle": "",
+    "organizer": "Kumoricon",
+    "description": "按展映组别列出入围作品，数字为放映顺序。官网另列最佳未入围作品，保留其实际状态。",
+    "logo": "https://www.kumoricon.org/sitehistory/2021/www.kumoricon.org/images/header-title-text%403x05a5.png?2021",
+    "announcements": [
+      {
+        "label": "当届赛果",
+        "url": "https://kumoricon.amvawards.org/#h.etgzkhoudcrn"
+      },
+      {
+        "label": "当届获奖与作品链接",
+        "url": "https://www.kumoricon.org/amv-contest/2021"
+      },
+      {
+        "label": "当届 AMV 比赛与参赛规则",
+        "url": "https://www.kumoricon.org/sitehistory/2021/www.kumoricon.org/amv-contest.html"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-kumoricon-2021-ecca7c25e79d",
+        "title": "March With Giants",
+        "credits": [
+          "xSnowflakes",
+          "Kaeldri"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "INTENSITY",
+          "section": "INTENSITY"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2021-411382411e6d",
+        "title": "What We Mean When We Said We'd Give Up Everything",
+        "credits": [
+          "DopplerDo"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "DRAMA/SENTIMENTS",
+          "section": "DRAMA/SENTIMENTS"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-stic21-2243656a2204",
+        "title": "Batter Batter Swing!",
+        "credits": [
+          "MrAuditore96"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "UPBEAT/FUN",
+          "section": "UPBEAT/FUN",
+          "awards": [
+            "Most Stylish"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2021-9b41114f4f3b",
+        "title": "The Swordsman",
+        "credits": [
+          "MrAuditore96"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "MELTING POT",
+          "section": "MELTING POT"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2021-219b89fa1a7d",
+        "title": "Fix You",
+        "credits": [
+          "thefanvideoer2"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "MELTING POT",
+          "section": "MELTING POT",
+          "awards": [
+            "Runner up for Best Melting Pot"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2021-b8389e760533",
+        "title": "Motivation",
+        "credits": [
+          "veravero"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "GUILTY PLEASURES",
+          "section": "GUILTY PLEASURES"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "list-kumoricon-2021-7eeef7d3d507",
+        "title": "just a man who loves hands",
+        "credits": [
+          "Pikapwn"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "GUILTY PLEASURES",
+          "section": "GUILTY PLEASURES",
+          "awards": [
+            "Runner up for Best Guilty Pleasures"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "Tampere Kuplii AMVplus 2025": {
+    "start": "2025-03-29",
+    "end": "2025-03-30",
+    "periodLabel": "展映",
+    "slug": "tampere-kuplii",
+    "series": "Tampere Kuplii AMVplus",
+    "intro": "坦佩雷漫画节的 AMV 竞赛与展映。",
+    "subtitle": "",
+    "organizer": "Tampere Kuplii",
+    "description": "正赛和 AMVplus Show 分开投票，分别收到 264 票和 130 票。主办方在结果页公布了评委意见及两场的观众票前三名。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "正赛规则",
+        "url": "https://2025.tamperekuplii.fi/amvplus-kilpailu.html"
+      },
+      {
+        "label": "评委意见与两场票选",
+        "url": "https://2025.tamperekuplii.fi/amv.html"
+      }
+    ],
+    "collections": [
+      {
+        "label": "正赛展映",
+        "url": "https://www.youtube.com/playlist?list=PL1lDjCPzPqxbuPr5O5wkaQCEbuSKQVLgf"
+      },
+      {
+        "label": "AMVplus Show",
+        "url": "https://www.youtube.com/playlist?list=PL1lDjCPzPqxZ-kMze40u_9GYhpLDQ3yjt"
+      }
+    ],
+    "region": "芬兰",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

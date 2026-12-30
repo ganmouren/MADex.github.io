@@ -1,0 +1,25 @@
+{
+  "NAT IC 2020": {
+    "start": "",
+    "end": "",
+    "periodLabel": "比赛",
+    "slug": "nat-ic",
+    "series": "NAT IC",
+    "intro": "Nirvana AMV Team 举办的限时 AMV 剪辑比赛。",
+    "subtitle": "第一届 · Winter War",
+    "organizer": "Nirvana AMV Team",
+    "description": "首届以 Winter War 为主题，主办方公开 30 部作品。",
+    "logo": "https://i0.hdslb.com/bfs/archive/92c8598f0b08c848dcbdf7ea701ff6f88d80b674.jpg",
+    "announcements": [],
+    "collections": [
+      {
+        "label": "作品合集",
+        "url": "https://www.bilibili.com/video/BV1j741177MA/",
+        "date": "2020-02-18"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}

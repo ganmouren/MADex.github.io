@@ -1,0 +1,916 @@
+{
+  "风华回战 2020": {
+    "start": "2020-07-01",
+    "end": "2020-08-31",
+    "periodLabel": "交稿",
+    "slug": "fhhz",
+    "series": "风华回战",
+    "intro": "由 Initial MAD Team 发起的年度 MAD 比赛，近年与哔哩哔哩动画区联办。入围作品按日展映，评审另设单项奖。",
+    "subtitle": "第一届 · 少女祭典",
+    "organizer": "Skialys（Initial MAD Team）",
+    "description": "首届以「少女祭典」为名。按萌娘百科整理的赛程，6 月 25 日开放报名，7 月 1 日至 8 月 31 日收稿，共收到 118 份作品，52 份入围。9 月 6 日至 13 日分八天展映。动画组收稿 104 部，入围 40 部。静止组收稿 14 部，入围 12 部。第零日另展映 7 部未入围作品。首发视频可按分 P 观看，补档为整期。",
+    "logo": "https://i0.hdslb.com/bfs/article/cc612716a9c22f9ec3bf010297ce320440a89e55.jpg",
+    "announcements": [
+      {
+        "label": "首届赛程及收稿统计（萌娘百科整理）",
+        "url": "https://moegirl.uk/index.php?title=Skialys&variant=zh-hans"
+      },
+      {
+        "label": "主办方关于少女祭典与风华回战的说明",
+        "url": "https://www.bilibili.com/video/BV1f64y1G7tD/"
+      },
+      {
+        "label": "少女祭典开幕公告",
+        "url": "https://www.bilibili.com/read/cv6538183/"
+      },
+      {
+        "label": "少女祭典结果",
+        "url": "https://www.bilibili.com/read/cv7698394/"
+      },
+      {
+        "label": "动画组决赛成绩",
+        "url": "https://docs.qq.com/sheet/DVVhSamVKVGxTV29i"
+      },
+      {
+        "label": "静止组决赛成绩",
+        "url": "https://docs.qq.com/sheet/DVUh0R1JhcXh2UWlQ"
+      },
+      {
+        "label": "动画组投稿与评语",
+        "url": "https://docs.qq.com/sheet/DVW1CR055Y29aZ2FO"
+      },
+      {
+        "label": "静止组投稿与评语",
+        "url": "https://docs.qq.com/sheet/DVXpXakhDZ2dEU3Ja"
+      }
+    ],
+    "collections": [
+      {
+        "label": "第零日（补档）",
+        "url": "https://www.bilibili.com/video/BV1he411y7yC/",
+        "date": "2020-09-06",
+        "daily": true
+      },
+      {
+        "label": "第一日（补档）",
+        "url": "https://www.bilibili.com/video/BV1gu4y1H7gg/",
+        "date": "2020-09-07",
+        "daily": true
+      },
+      {
+        "label": "第二日（补档）",
+        "url": "https://www.bilibili.com/video/BV1xb4y157Zh/",
+        "date": "2020-09-08",
+        "daily": true
+      },
+      {
+        "label": "第三日（补档）",
+        "url": "https://www.bilibili.com/video/BV1HN4y1Y7G4/",
+        "date": "2020-09-09",
+        "daily": true
+      },
+      {
+        "label": "第四日（补档）",
+        "url": "https://www.bilibili.com/video/BV1ai4y1Y7ZG/",
+        "date": "2020-09-10",
+        "daily": true
+      },
+      {
+        "label": "第五日（补档）",
+        "url": "https://www.bilibili.com/video/BV1mb4y157m1/",
+        "date": "2020-09-11",
+        "daily": true
+      },
+      {
+        "label": "第六日（补档）",
+        "url": "https://www.bilibili.com/video/BV1Hc41127j3/",
+        "date": "2020-09-12",
+        "daily": true
+      },
+      {
+        "label": "最终日（补档）",
+        "url": "https://www.bilibili.com/video/BV1f64y1G7tD/",
+        "date": "2020-09-13",
+        "daily": true
+      },
+      {
+        "label": "Day 0 · 首发分 P",
+        "url": "https://www.bilibili.com/video/BV1it4y1i7qZ/",
+        "date": "2020-09-06"
+      },
+      {
+        "label": "Day 1 · 首发分 P",
+        "url": "https://www.bilibili.com/video/BV1Jf4y1X7VV/",
+        "date": "2020-09-07"
+      },
+      {
+        "label": "Day 2 · 首发分 P",
+        "url": "https://www.bilibili.com/video/BV11p4y1e7ZA/",
+        "date": "2020-09-08"
+      },
+      {
+        "label": "Day 3 · 首发分 P",
+        "url": "https://www.bilibili.com/video/BV1St4y1i78c/",
+        "date": "2020-09-09"
+      },
+      {
+        "label": "Day 4 · 首发分 P",
+        "url": "https://www.bilibili.com/video/BV1kt4y1S7zd/",
+        "date": "2020-09-10"
+      },
+      {
+        "label": "Day 5 · 首发分 P",
+        "url": "https://www.bilibili.com/video/BV1aV411m7eh/",
+        "date": "2020-09-11"
+      },
+      {
+        "label": "Day 6 · 首发分 P",
+        "url": "https://www.bilibili.com/video/BV1K54y1m7wL/",
+        "date": "2020-09-12"
+      },
+      {
+        "label": "Day 7 · 首发分 P",
+        "url": "https://www.bilibili.com/video/BV1RA411E75u/",
+        "date": "2020-09-13"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "fh20-a4",
+        "title": "卡巴内",
+        "credits": [
+          "白鸟姬i"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "4"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a5",
+        "title": "悲欢离合",
+        "credits": [
+          "tbbnb"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "5"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a6",
+        "title": "压抑到极致，瞬间爆发",
+        "credits": [
+          "慕贤"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "6"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a7",
+        "title": "123",
+        "credits": [
+          "09",
+          "食蜂操祈"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "7"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a11",
+        "title": "B站抖腿视频，我嗨了。",
+        "credits": [
+          "绝望こ"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "11"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a12",
+        "title": "黯然失色",
+        "credits": [
+          "菜鸟分队"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "12"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a13",
+        "title": "空之彼岸",
+        "credits": [
+          "两条咸鱼君"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "13"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a14",
+        "title": "HBCP【A】",
+        "credits": [
+          "幼稚鬼"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "14"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a15",
+        "title": "要考四川理工",
+        "credits": [
+          "re化"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "15"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a16",
+        "title": "Frozen Emotion",
+        "credits": [
+          "Cyaegha"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "16"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a18",
+        "title": "新人的菜稿",
+        "credits": [
+          "雪乃の头绳"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "18"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a19",
+        "title": "飞行与坠落",
+        "credits": [
+          "紫冥暗鸦"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "19"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a20",
+        "title": "你我之间",
+        "credits": [
+          "汪汪王大爷"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "20"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a21",
+        "title": "ready",
+        "credits": [
+          "Ready峰峦"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "21"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a22",
+        "title": "吃醋",
+        "credits": [
+          "Cat3n"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "22"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a23",
+        "title": "颜情小说斗罗大陆-破茧",
+        "credits": [
+          "迷路无误"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "23"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a25",
+        "title": "蒸汽大小姐",
+        "credits": [
+          "肥宅宅菌"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "25"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a26",
+        "title": "标题",
+        "credits": [
+          "恒心君酱"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "26"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a32",
+        "title": "【鬼灭MAD】那田蜘蛛山篇——真实的羁绊",
+        "credits": [
+          "遮山風"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "32"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a34",
+        "title": "她和他和它",
+        "credits": [
+          "柳笑箫风"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "34"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a36",
+        "title": "生而为魔，我很抱歉",
+        "credits": [
+          "八倍体の小黑麦"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "36"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a38",
+        "title": "你可以做我朋友吗？",
+        "credits": [
+          "星梦晨辉"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "38"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a39",
+        "title": "秀知园的校园生活",
+        "credits": [
+          "瞌睡の鸽子"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "39"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a40",
+        "title": "再见乔尼亚斯",
+        "credits": [
+          "中二的冰痕"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "40"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a41",
+        "title": "The Game is Afoot",
+        "credits": [
+          "蒜蒜"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "41"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a42",
+        "title": "少女与猫",
+        "credits": [
+          "羽烨",
+          "偏爱纯白"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "42"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a43",
+        "title": "纵使点点繁星，唯你尚存于心",
+        "credits": [
+          "寒雨默"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "43"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a45",
+        "title": "命运",
+        "credits": [
+          "慕斯"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "45"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a47",
+        "title": "Broken Love",
+        "credits": [
+          "Anashcc"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "47"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a52",
+        "title": "NEXT TO YOU",
+        "credits": [
+          "樱满Ajoyful"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "52"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a56",
+        "title": "ＴＥＯＳ（MISSING SOMETHING",
+        "credits": [
+          "好吃的羿鸣君"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "56"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a57",
+        "title": "lover",
+        "credits": [
+          "能吃两碗饭啊"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "57"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a61",
+        "title": "蜀锦征袍自裁成，桃花马上请长缨",
+        "credits": [
+          "kinng天穹"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "61"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a64",
+        "title": "obvilion of?",
+        "credits": [
+          "Escapist2101"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "64"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a66",
+        "title": "进击的巨人",
+        "credits": [
+          "轮回ノ无止境"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "66"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a67",
+        "title": "summer holiday",
+        "credits": [
+          "little东珥"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "67"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a69",
+        "title": "星星不睡觉",
+        "credits": [
+          "莫娣"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "69"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a70",
+        "title": "multi-editor project by one",
+        "credits": [
+          "DUANSHVII"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "70"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a71",
+        "title": "拯救",
+        "credits": [
+          "乔木"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "71"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a72",
+        "title": "千颜之泪",
+        "credits": [
+          "春昀"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "72"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a73",
+        "title": "五菱神车前来抽奖",
+        "credits": [
+          "七秒天使"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "73"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a74",
+        "title": "辉夜大小姐不想暗杀白银会长",
+        "credits": [
+          "霖黍v"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "74"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a77",
+        "title": "老婆都在能hold住吗",
+        "credits": [
+          "五月っ"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "77"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a78",
+        "title": "看死歌太可怜了搬校区前两天摸鱼摸出来的",
+        "credits": [
+          "sillycat"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "78"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a81",
+        "title": "境界线上的东方幻想",
+        "credits": [
+          "乔雨"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "81"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a83",
+        "title": "差点补完",
+        "credits": [
+          "冰雹味的布丁"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "83"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a84",
+        "title": "Hustler",
+        "credits": [
+          "凌空73"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "84"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a85",
+        "title": "ありがとう，さようなら",
+        "credits": [
+          "两个人的偶然相遇"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "85"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a88",
+        "title": "排球少年预告向",
+        "credits": [
+          "ohh"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "88"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a90",
+        "title": "烂",
+        "credits": [
+          "你们怎么都会这个的"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "90"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a93",
+        "title": "如梦幻般的爱恋",
+        "credits": [
+          "忘川无夜"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "93"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a97",
+        "title": "魅拔之死",
+        "credits": [
+          "仙斌君"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "97"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a99",
+        "title": "末日时在做什么？能见一面吗？",
+        "credits": [
+          "中二の死鸽"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "99"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a101",
+        "title": "《舞动乾坤》之 阿伟乱葬岗的惊天骗局！aws",
+        "credits": [
+          "藤洲"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "101"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a103",
+        "title": "走出过去，爱它没走，就在眼前",
+        "credits": [
+          "Mine丶殇"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "103"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-a104",
+        "title": "倒一",
+        "credits": [
+          "这个时代名为时烧"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "动画组",
+          "number": "104"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-s2",
+        "title": "对叭起呜呜呜呜呜果咩纳塞",
+        "credits": [
+          "zEZe"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "静止组",
+          "number": "2"
+        },
+        "note": ""
+      },
+      {
+        "slot": "fh20-s4",
+        "title": "スウィートタイム",
+        "credits": [
+          "神川__"
+        ],
+        "result": {
+          "status": "入围",
+          "score": "37.4",
+          "day": "Day 3",
+          "group": "静止组",
+          "eventDate": "2020-09-09",
+          "number": "4",
+          "rank": 7
+        },
+        "note": "仅保留官方成绩。作者将该投稿标注为 PV 练习。"
+      },
+      {
+        "slot": "fh20-s8",
+        "title": "Drop Pop Candy",
+        "credits": [
+          "泽怀特"
+        ],
+        "result": {
+          "status": "未入围",
+          "group": "静止组",
+          "number": "8"
+        },
+        "note": ""
+      }
+    ]
+  }
+}

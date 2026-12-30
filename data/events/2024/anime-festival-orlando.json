@@ -1,0 +1,176 @@
+{
+  "Anime Festival Orlando AMV Contest 2024": {
+    "start": "2024-06-28",
+    "end": "2024-06-30",
+    "periodLabel": "漫展会期",
+    "slug": "anime-festival-orlando",
+    "series": "Anime Festival Orlando AMV Contest",
+    "intro": "Anime Festival Orlando 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Festival Orlando",
+    "description": "",
+    "logo": "https://www.eventeny.com/event-pics/290445-cover-d3xbpj3yhv5q1687360009-1200.jpg",
+    "announcements": [
+      {
+        "label": "AMV Awards · 2024 入围与赛果",
+        "url": "https://afo.amvawards.org/#h.ypd6dzf7yl9k"
+      },
+      {
+        "label": "主办方会期记录",
+        "url": "https://www.eventeny.com/events/anime-festival-orlando-2024-6680/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "conv-d7cae903eb22554",
+        "title": "I'll Be Watching You",
+        "credits": [
+          "ResyAMV"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Best Drama"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-02c86e0e2b51a7b",
+        "title": "Angel May Cry",
+        "credits": [
+          "Bale Wayner"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-85652d8e9939424",
+        "title": "Dance is Good, Yah?",
+        "credits": [
+          "Nukem"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-bc57832503d70fe",
+        "title": "losing everything",
+        "credits": [
+          "Xola Xander"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-494c502ae207c60",
+        "title": "a world without danger AMV",
+        "credits": [
+          "AMV16"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-a8bb3e0b05fee1b",
+        "title": "Super Smash Bros. Millennium 2000",
+        "credits": [
+          "pooper2471"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Action"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-706f7c4c842834d",
+        "title": "Run Away",
+        "credits": [
+          "Lord Rae"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Romance"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-9f22a638f65d738",
+        "title": "Cowboy Bebop at his computer",
+        "credits": [
+          "Dragonrider1227"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Comedy"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-603c8597f9ca545",
+        "title": "Save Me",
+        "credits": [
+          "Lelani"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-69939deaf6c3cfb",
+        "title": "Awake",
+        "credits": [
+          "brittanyfournier"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-4cd56f25744f32c",
+        "title": "Change",
+        "credits": [
+          "genestargsw"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "conv-1f03d6266818555",
+        "title": "Obanai x Mitsuri",
+        "credits": [
+          "Mach10Bicycle"
+        ],
+        "result": {
+          "status": "入围",
+          "section": "Drama"
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

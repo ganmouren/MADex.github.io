@@ -1,0 +1,30 @@
+{
+  "SFS IC 2022": {
+    "start": "2022-04-29",
+    "end": "2022-05-04",
+    "periodLabel": "比赛",
+    "slug": "sfs-ic",
+    "series": "SFS IC",
+    "intro": "Still Fantasy Studio 举办的限时 AMV 比赛，参赛者从赛时公布的曲目中选曲创作。",
+    "subtitle": "第一届 · 红模仿 Moulin Rouge",
+    "organizer": "Still Fantasy Studio",
+    "description": "首届比赛由 Still Fantasy Studio 主办，共收到 74 份参赛作品，20 部入围。主办方在同一投稿内公布总合集与各部作品的排名。",
+    "logo": "https://i0.hdslb.com/bfs/archive/5e99957b402fe83867fa5cb3d5e12742f1c3c92a.jpg",
+    "announcements": [
+      {
+        "label": "比赛公告",
+        "url": "https://www.bilibili.com/opus/644111100079505426"
+      }
+    ],
+    "collections": [
+      {
+        "label": "前二十名作品与总合集",
+        "url": "https://www.bilibili.com/video/BV1YS4y1B7wD/",
+        "date": "2022-05-18"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "限时赛",
+    "scope": ""
+  }
+}

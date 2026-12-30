@@ -1,0 +1,36 @@
+{
+  "Tracon AMV Contest 2025": {
+    "start": "2025-09-05",
+    "end": "2025-09-07",
+    "periodLabel": "漫展会期",
+    "slug": "tracon",
+    "series": "Tracon AMV Contest",
+    "intro": "芬兰坦佩雷 Tracon 的 AMV 赛事，包括正赛和独立评选的特别组。",
+    "subtitle": "",
+    "organizer": "Tracon",
+    "description": "9 月 6 日举行 AMV 正赛决赛。邀请赛 Päälliköiden ottelu 单独评选，9 月 7 日另有 Suosikkien Suosikki 特别场。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "竞赛单元",
+        "url": "https://2025.tracon.fi/ohjelma/amv/"
+      },
+      {
+        "label": "正赛公告",
+        "url": "https://2025.tracon.fi/ohjelma/amv/amv-kilpailu/"
+      },
+      {
+        "label": "邀请赛规则",
+        "url": "https://2025.tracon.fi/ohjelma/amv/paallikoiden-ottelu/"
+      },
+      {
+        "label": "特别场规则",
+        "url": "https://2025.tracon.fi/ohjelma/amv/suosikkien-suosikki-2025/"
+      }
+    ],
+    "collections": [],
+    "region": "芬兰",
+    "format": "分组评选",
+    "scope": ""
+  }
+}

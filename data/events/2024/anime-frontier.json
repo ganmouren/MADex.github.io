@@ -1,0 +1,35 @@
+{
+  "Anime Frontier AMV Contest 2024": {
+    "start": "2024-12-06",
+    "end": "2024-12-08",
+    "periodLabel": "漫展会期",
+    "slug": "anime-frontier",
+    "series": "Anime Frontier AMV Contest",
+    "intro": "美国得克萨斯州 Anime Frontier 的 AMV 比赛，由现场观众票选分组优胜及全场大奖。",
+    "subtitle": "",
+    "organizer": "Anime Frontier",
+    "description": "征稿截止日为 2024-11-05。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/09/26/anime-frontier-2024-amv-wettbewerb/",
+        "date": "2024-09-26"
+      },
+      {
+        "label": "官方获奖名单",
+        "url": "https://animefrontier.com/2024-amv-contest-winners/",
+        "date": "2024-12-12"
+      }
+    ],
+    "collections": [
+      {
+        "label": "公开作品播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLlI7yuT05UgzfqmRx3q0T0BygEAJBcGXr"
+      }
+    ],
+    "region": "美国",
+    "format": "",
+    "scope": ""
+  }
+}

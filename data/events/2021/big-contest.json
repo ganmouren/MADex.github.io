@@ -1,0 +1,42 @@
+{
+  "AMVNews Big Contest 2021": {
+    "start": "2021-03-01",
+    "end": "2021-05-19",
+    "periodLabel": "赛期",
+    "slug": "big-contest",
+    "series": "AMVNews Big Contest",
+    "intro": "AMVNews 主办的国际 AMV 比赛，作品在网站分批公开，经多轮投票评出总榜及各单项。",
+    "subtitle": "Big Contest 2021",
+    "organizer": "AMVNews",
+    "description": "本届公开展映 50 部作品，决赛总榜列出 28 部。单项奖及观众选择奖分别评选。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届赛事档案",
+        "url": "https://amvnews.ru/page/63"
+      },
+      {
+        "label": "决赛名单",
+        "url": "https://amvnews.ru/news/5042"
+      },
+      {
+        "label": "总榜与单项奖",
+        "url": "https://amvnews.ru/news/5047",
+        "date": "2021-05-19"
+      }
+    ],
+    "collections": [
+      {
+        "label": "参赛作品",
+        "url": "https://amvnews.ru/files/cat/66"
+      },
+      {
+        "label": "完整展映表",
+        "url": "https://amvnews.ru/news/4996"
+      }
+    ],
+    "region": "俄罗斯",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

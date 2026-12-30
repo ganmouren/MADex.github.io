@@ -1,0 +1,175 @@
+{
+  "Anime Weekend Atlanta AMV 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "anime-weekend-atlanta",
+    "series": "Anime Weekend Atlanta AMV",
+    "intro": "美国亚特兰大 Anime Weekend Atlanta 举办的音乐视频竞赛，Expo 与 Accolades 分别公布获奖名单。",
+    "subtitle": "",
+    "organizer": "Anime Weekend Atlanta",
+    "description": "Music Video Exposition、Accolades 与 Masters 分别颁奖，Masters 单元有独立名次。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2025 年获奖名单",
+        "url": "https://awa.amvawards.org/#h.hbkdgpoh2bqj"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "us29-7a731ae68521bd68c",
+        "title": "Arcane - Men of Progress",
+        "credits": [
+          "Langarang"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Expo",
+          "awards": [
+            "Coming Attractions Award"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-b8d1b619d75d590d9",
+        "title": "A-Pop Demon Hunters",
+        "credits": [
+          "HiddenWhiteFang"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Expo",
+          "awards": [
+            "Derpy Approved Award"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-6206f66a689af971c",
+        "title": "Blind Rage",
+        "credits": [
+          "TehPhoenix"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Expo",
+          "awards": [
+            "Melon Lord Award"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-7148c033dc898b7d3",
+        "title": "Stronger After Freezing",
+        "credits": [
+          "AngelicDaze"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Expo",
+          "awards": [
+            "Josh's Coordinator's Choice"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-238d1490b887ea130",
+        "title": "Fall Out of Good Intentions",
+        "credits": [
+          "hotterhatter2211"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Expo",
+          "awards": [
+            "Speedy's Director's Choice"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-531d21d72895e3d7a",
+        "title": "Journey's End",
+        "credits": [
+          "Ethereal Team"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Expo",
+          "awards": [
+            "Grand Prize Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-41c71a6f8bde30168",
+        "title": "OnlyBeds",
+        "credits": [
+          "Spuddstaaa"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Accolades",
+          "awards": [
+            "Best Comedy"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-bab598f04b7857364",
+        "title": "Memehito",
+        "credits": [
+          "StandardQuip",
+          "BoxJoe"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Accolades",
+          "awards": [
+            "Best Character Profile"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-8264314ca190c535e",
+        "title": "What We Found In The 86th Sector",
+        "credits": [
+          "ShadowCore89 AMVs"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Accolades",
+          "awards": [
+            "Wildcard Award"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "us29-657006b1be2864ce6",
+        "title": "Hello Darkness My Old Friend",
+        "credits": [
+          "Nekokitkat"
+        ],
+        "result": {
+          "status": "参赛",
+          "section": "Masters",
+          "rank": 3
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

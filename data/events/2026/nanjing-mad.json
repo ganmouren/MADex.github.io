@@ -1,0 +1,129 @@
+{
+  "南京高校 MAD 大赛 2026": {
+    "start": "2026-07-10",
+    "end": "2026-11-01",
+    "periodLabel": "征稿",
+    "slug": "nanjing-mad",
+    "series": "南京高校 MAD 大赛",
+    "intro": "南京高校 MAD 研主办，面向各地作者征稿，以入围合集展映作品并公布排名和单项奖。",
+    "subtitle": "第十二届",
+    "organizer": "南京高校MAD研",
+    "description": "第十二届由南京高校 MAD 研举办，正式入围合集共 61 个分 P。除综合评选外，另设最佳剧情、情感等单项奖。表演赛另行展映，同一作品只记一次。第 7 至 15 名按主办方颁奖公告的列出顺序标注。",
+    "logo": "https://madproducer.cn/wp-content/uploads/2026/07/1783593172-22531c6f417b726d3cd47f41c92a547d250006741.webp",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/1223008254129340485",
+        "date": "2026-07-09"
+      },
+      {
+        "label": "比赛预告",
+        "url": "https://www.bilibili.com/opus/1215617521640538150",
+        "date": "2026-06-19"
+      },
+      {
+        "label": "麦德工坊规则",
+        "url": "https://madproducer.com/archives/2537",
+        "date": "2026-07-09"
+      },
+      {
+        "label": "表演赛预告",
+        "url": "https://www.bilibili.com/video/BV1Ufxr6PEGX/",
+        "date": "2026-10-31"
+      },
+      {
+        "label": "结果公告",
+        "url": "https://www.bilibili.com/opus/1284712885373632532",
+        "date": "2026-12-23"
+      },
+      {
+        "label": "终审看稿回放（一）",
+        "url": "https://www.bilibili.com/video/BV1zg4H6FEAm/",
+        "date": "2026-11-07"
+      }
+    ],
+    "collections": [
+      {
+        "label": "入围合集",
+        "url": "https://www.bilibili.com/video/BV1UA4E6TE9v/",
+        "date": "2026-11-08"
+      },
+      {
+        "label": "表演赛 Day 1",
+        "url": "https://www.bilibili.com/video/BV1EfxJ6REpY/",
+        "date": "2026-11-01"
+      },
+      {
+        "label": "表演赛 Day 2",
+        "url": "https://www.bilibili.com/video/BV14Qxx69E1a/",
+        "date": "2026-11-02"
+      },
+      {
+        "label": "表演赛 Day 3",
+        "url": "https://www.bilibili.com/video/BV1854P6YEqG/",
+        "date": "2026-11-03"
+      },
+      {
+        "label": "表演赛 Day 4",
+        "url": "https://www.bilibili.com/video/BV1Za436PE9p/",
+        "date": "2026-11-04"
+      },
+      {
+        "label": "表演赛 Day 5",
+        "url": "https://www.bilibili.com/video/BV1E7x96DEiu/",
+        "date": "2026-11-05"
+      },
+      {
+        "label": "表演赛 Day 6",
+        "url": "https://www.bilibili.com/video/BV11h4h6iEdx/",
+        "date": "2026-11-06"
+      },
+      {
+        "label": "表演赛 Day 7",
+        "url": "https://www.bilibili.com/video/BV1y94E6AE5q/",
+        "date": "2026-11-07"
+      },
+      {
+        "label": "表演赛 Day 8",
+        "url": "https://www.bilibili.com/video/BV1jM4J6XEfc/",
+        "date": "2026-11-08"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "入围赛",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "BV1FrJB6tEQn",
+        "title": "Strawberry Ice Cream",
+        "credits": [
+          "ScxSurtr"
+        ],
+        "result": {
+          "status": "入围",
+          "rankBasis": "公告列序",
+          "listOrder": "8",
+          "rank": 8,
+          "section": "PV"
+        },
+        "note": "未单独收录"
+      },
+      {
+        "slot": "BV1kMnr66ETd",
+        "title": "【PV】アイヴイ",
+        "credits": [
+          "あさひかり_ASHKR"
+        ],
+        "result": {
+          "status": "入围",
+          "listOrder": "4",
+          "awards": [
+            "三等奖"
+          ],
+          "section": "PV"
+        },
+        "note": "未单独收录"
+      }
+    ]
+  }
+}

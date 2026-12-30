@@ -1,0 +1,40 @@
+{
+  "Nan Desu Kan AMV Contest 2021": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "nan-desu-kan",
+    "series": "Nan Desu Kan AMV Contest",
+    "intro": "Nan Desu Kan 在丹佛举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Nan Desu Kan",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "当届赛果",
+        "url": "https://ndk.amvawards.org/#h.dboje6aavt0v"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "list-nan-desu-kan-2021-14634b319b3d",
+        "title": "Sweet Tooth Summer",
+        "credits": [
+          "alchemymini"
+        ],
+        "result": {
+          "status": "参赛",
+          "awards": [
+            "Best Drama/Romance"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

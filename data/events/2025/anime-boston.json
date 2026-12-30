@@ -1,0 +1,50 @@
+{
+  "Anime Boston AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "展映",
+    "slug": "anime-boston",
+    "series": "Anime Boston AMV Contest",
+    "intro": "Anime Boston 举办的美国动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Anime Boston",
+    "description": "短片、剧情、动作、情感、欢快、其他及喜剧七组各有五部决赛作品。另列协调人选择奖。",
+    "logo": "https://i.ytimg.com/vi/s9cJHJxLsgs/hqdefault.jpg",
+    "announcements": [
+      {
+        "label": "2025 年作品与评选结果",
+        "url": "https://ab.amvawards.org/#h.axqqymbpjn"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "ab25-202",
+        "title": "Bill and Ben",
+        "credits": [
+          "SpuddStaaa"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Shorts"
+        },
+        "note": ""
+      },
+      {
+        "slot": "ab25-228",
+        "title": "Ghosts Over Sunflowers",
+        "credits": [
+          "KeiichiFace (Tsunderbird Studios)"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Drama"
+        },
+        "note": ""
+      }
+    ]
+  }
+}

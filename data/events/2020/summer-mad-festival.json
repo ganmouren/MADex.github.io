@@ -1,0 +1,175 @@
+{
+  "Summer MAD Festival 2020": {
+    "start": "2020-09-06",
+    "end": "2020-09-11",
+    "periodLabel": "展映",
+    "matches": [
+      {
+        "day": "Day 1",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2020-09-06",
+        "left": [
+          {
+            "title": "【静止画MAD】「私はあなたの、絶対なの」【デッドデッドデーモンズデデデデデストラクション】",
+            "author": "kyui",
+            "workId": "yt-67crGoWr_Wg"
+          }
+        ],
+        "right": [
+          {
+            "title": "【このすば】この夏のイベントに盛福を！",
+            "author": "かおる",
+            "workId": "yt-l4lI-XlE_Ko"
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2020-09-07",
+        "left": [
+          {
+            "title": "【MAD】# Believe 【アクタージュ】",
+            "author": "リッツ",
+            "workId": "sm37529682"
+          }
+        ],
+        "right": [
+          {
+            "title": "【静止画MAD】Catch the Glory【りゅうおうのおしごと！】",
+            "author": "ミッキー",
+            "workId": "sm37516475"
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2020-09-08",
+        "left": [
+          {
+            "title": "【MAD】永遠とただ永遠と巡り廻ったその深淵【Re:ゼロから始める異世界生活】EientoTadaeienntoMeguriMawattasonosaki",
+            "author": "まあつゆおむか",
+            "workId": "sm37516544"
+          }
+        ],
+        "right": [
+          {
+            "title": "Bleach 【静止画MAD】",
+            "author": "Neorio",
+            "workId": "sm37516476"
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2020-09-09",
+        "left": [
+          {
+            "title": "【静止画MAD】ブルーロック ーエゴイストー",
+            "author": "シン",
+            "workId": "sm37516562"
+          }
+        ],
+        "right": [
+          {
+            "title": "【MAD】かぐや様は告らせたい【二人の恋愛方程式】",
+            "author": "Qta",
+            "workId": "sm37516495"
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2020-09-10",
+        "left": [
+          {
+            "title": "",
+            "author": "ドミノ"
+          }
+        ],
+        "right": [
+          {
+            "title": "【静止画MAD】超越的学習の代価【鋼の錬金術師】",
+            "author": "垢メイン",
+            "workId": "sm37586419"
+          }
+        ]
+      },
+      {
+        "day": "Day 6",
+        "leftLabel": "红组",
+        "rightLabel": "白组",
+        "eventDate": "2020-09-11",
+        "left": [
+          {
+            "title": "【MAD】Yes,my lord【黒執事】",
+            "author": "激辛党",
+            "workId": "sm37516467"
+          }
+        ],
+        "right": [
+          {
+            "title": "【静止画MAD】その瞳に映る理【僕のヒーローアカデミア】",
+            "author": "てんくん",
+            "workId": "sm37516509"
+          }
+        ]
+      }
+    ],
+    "slug": "summer-mad-festival",
+    "series": "Summer MAD Festival",
+    "intro": "垢メイン主办的日本夏季 MAD 对战。红、白两组每天各发一部匿名作品，观众投票后揭晓作者。",
+    "subtitle": "第三届",
+    "organizer": "垢メイン",
+    "description": "第三届连续六天公布红白两组的作品，每天各一部。观众投票时作者身份保密，直到 9 月 13 日直播才揭晓。ドミノ参加第五天红组的原始视频已经无法访问。",
+    "logo": "https://i.ytimg.com/vi_webp/IaJiqQdjAgs/maxresdefault.webp",
+    "announcements": [
+      {
+        "label": "主办方频道",
+        "url": "https://www.youtube.com/channel/UC2dKcP_ivkhHXpgy2OOigjw"
+      },
+      {
+        "label": "主办方预告片",
+        "url": "https://www.youtube.com/watch?v=IaJiqQdjAgs",
+        "date": "2020-07-19"
+      },
+      {
+        "label": "第三届公告",
+        "url": "https://amv-japan.org/contest/summer-mad-festival-3",
+        "date": "2020-07-26"
+      },
+      {
+        "label": "首场规则与日程",
+        "url": "https://www.youtube.com/watch?v=67crGoWr_Wg",
+        "date": "2020-09-06"
+      }
+    ],
+    "collections": [
+      {
+        "label": "主办方播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL0Fp3tJR5aca9aLXqQkWTCvOkiGrZUVYA"
+      },
+      {
+        "label": "结果公布直播",
+        "url": "https://www.youtube.com/watch?v=1i02DzOpSNE",
+        "date": "2020-09-13"
+      },
+      {
+        "label": "作者名单与赛果剪辑",
+        "url": "https://www.youtube.com/watch?v=m09rtKELbdA",
+        "date": "2020-09-14"
+      }
+    ],
+    "region": "日本",
+    "format": "对战",
+    "scope": "六天共十二个对阵席位，十一部有独立投稿。作者另外标明参赛但未列入每日对阵的作品，保留在赛事作品列表。"
+  }
+}

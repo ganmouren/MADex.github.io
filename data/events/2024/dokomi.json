@@ -1,0 +1,64 @@
+{
+  "DoKomi AMV Contest 2024": {
+    "start": "2024-06-28",
+    "end": "2024-06-30",
+    "periodLabel": "漫展会期",
+    "slug": "dokomi",
+    "series": "DoKomi AMV Contest",
+    "intro": "DoKomi 在杜塞尔多夫举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "DoKomi",
+    "description": "征稿截止日为 2024-04-30。",
+    "logo": "https://i.ytimg.com/vi/EX-aJB7rRkc/maxresdefault.jpg",
+    "announcements": [
+      {
+        "label": "AMVde 征稿资料",
+        "url": "https://animemusikvideos.de/2024/02/22/dokomi-2024-amv-wettbewerb/",
+        "date": "2024-02-22"
+      },
+      {
+        "label": "颁奖与排名",
+        "url": "https://www.youtube.com/watch?v=EX-aJB7rRkc"
+      }
+    ],
+    "collections": [
+      {
+        "label": "AMVarea 颁奖录像",
+        "url": "https://www.youtube.com/watch?v=EX-aJB7rRkc"
+      }
+    ],
+    "region": "德国",
+    "format": "",
+    "scope": "",
+    "pending": [
+      {
+        "slot": "dok-97418d49fea56c593",
+        "title": "The Matou's Curse",
+        "credits": [
+          "kozumiice"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Honorable Mention"
+          ]
+        },
+        "note": ""
+      },
+      {
+        "slot": "dok-81e28d6194e36054e",
+        "title": "Save Me",
+        "credits": [
+          "KreaturImSee"
+        ],
+        "result": {
+          "status": "入围",
+          "awards": [
+            "Honorable Mention"
+          ]
+        },
+        "note": ""
+      }
+    ]
+  }
+}

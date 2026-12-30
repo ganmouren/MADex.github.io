@@ -1,0 +1,37 @@
+{
+  "Japan Expo AMV Contest 2025": {
+    "start": "",
+    "end": "2025-06-16",
+    "periodLabel": "征稿",
+    "slug": "japan-expo",
+    "series": "Japan Expo AMV Contest",
+    "intro": "由 AMV France 为法国 Japan Expo 举办。评审选出入围作品并排名，展会现场另设观众投票。",
+    "subtitle": "Japan Expo Paris 2025",
+    "organizer": "AMV France",
+    "description": "本届总榜列出 23 部作品，另设评委推荐、观众奖和 Rêve de Manga 合作方奖。同一作品在多个榜单出现时合并展示。截稿日按北京时间记录。",
+    "logo": "https://www.amv-france.com/images/contest/japan-expo2025-logo-whiteBG.png",
+    "announcements": [
+      {
+        "label": "赛事官网",
+        "url": "https://www.amv-france.com/fr/contest/59"
+      },
+      {
+        "label": "中文征稿说明",
+        "url": "https://madproducer.cn/archives/1866"
+      },
+      {
+        "label": "各组赛果及参赛作品",
+        "url": "https://www.amv-france.com/fr/contest/59/result"
+      }
+    ],
+    "collections": [
+      {
+        "label": "B 站前 15 名合集",
+        "url": "https://www.bilibili.com/video/BV1ZTuGzBEAY/"
+      }
+    ],
+    "region": "法国",
+    "format": "排名赛",
+    "scope": ""
+  }
+}

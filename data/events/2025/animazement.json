@@ -1,0 +1,102 @@
+{
+  "Animazement AMV Contest 2025": {
+    "start": "",
+    "end": "",
+    "periodLabel": "",
+    "slug": "animazement",
+    "series": "Animazement AMV Contest",
+    "intro": "Animazement 在北卡罗来纳州罗利举办的动画音乐视频比赛。",
+    "subtitle": "",
+    "organizer": "Animazement",
+    "description": "",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "官方获奖名单",
+        "url": "https://www.animazement.com/2025/05/28/2025-contest-winners/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "",
+    "scope": "主办方公布的获奖作品，未包含完整参赛名单。",
+    "pending": [
+      {
+        "slot": "na-d6321e7a2b630dfb",
+        "title": "Okarun x Momo (Concrete Flowers)",
+        "credits": [
+          "Surging Storm GG"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Amateur Division",
+          "awards": [
+            "Action Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-5a86f2dd1bb8563a",
+        "title": "Kubey Stomping Day",
+        "credits": [
+          "OuchMaster5000"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Amateur Division",
+          "awards": [
+            "Comedy Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-9196ba3e0d88cb32",
+        "title": "Everything About You",
+        "credits": [
+          "Broken Star Studios"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Amateur Division",
+          "awards": [
+            "Drama/Romance Winner"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-1ad5f65088dab425",
+        "title": "Nails, Hair, Lips, Heels",
+        "credits": [
+          "Klotsune"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Amateur Division",
+          "awards": [
+            "Upbeat Winner",
+            "Amateur Best in Show"
+          ]
+        },
+        "note": "待补投稿"
+      },
+      {
+        "slot": "na-6f217d385766bc28",
+        "title": "Toxic Epic Version – Anime Mix",
+        "credits": [
+          "Shiak.Riyaz"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Professional Division",
+          "awards": [
+            "Runner Up"
+          ]
+        },
+        "note": "待补投稿"
+      }
+    ]
+  }
+}

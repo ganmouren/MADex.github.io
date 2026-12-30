@@ -1,0 +1,30 @@
+{
+  "南京高校联合组内赛 2025": {
+    "start": "2025-11-01",
+    "end": "2025-12-11",
+    "periodLabel": "征稿",
+    "slug": "nanjing-interclub",
+    "series": "南京高校联合组内赛",
+    "intro": "南京各高校社团的联合比赛，面向社内成员征稿，排位奖鼓励新人参与。",
+    "subtitle": "",
+    "organizer": "南京高校MAD研",
+    "description": "南京高校社团的内部比赛。主办方为新人设置排位奖。",
+    "logo": "https://i0.hdslb.com/bfs/new_dyn/421d7ea9748364c712951825c0afcb11250006741.jpg",
+    "announcements": [
+      {
+        "label": "征稿公告",
+        "url": "https://www.bilibili.com/opus/1130124436736835609",
+        "date": "2025-11-01"
+      }
+    ],
+    "collections": [
+      {
+        "label": "组内赛投稿收藏夹",
+        "url": "https://space.bilibili.com/250006741/favlist?fid=3773833941"
+      }
+    ],
+    "region": "中国大陆",
+    "format": "",
+    "scope": ""
+  }
+}
