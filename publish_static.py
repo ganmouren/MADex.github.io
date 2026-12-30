@@ -103,4 +103,15 @@ def package(web,library,monitor):
             key=(kind,len(Path(path).parts))
             if key not in templates:templates[key]=html_entry(web,*key,version)
             z.writestr((path+'/' if path else '')+'index.html',templates[key])
+        # Stale pre-migration paths: a shared byline now split into two creators,
+        # and a withdrawn collections tab. Keep bookmarks pointed to the edition.
+        aliases={
+            'authors/nanjing-26-27':'events/nanjing-mad/2026',
+            'events/anime-festival-kassel/2024/collections':'events/anime-festival-kassel/2024'
+        }
+        current=set(routes(library))
+        for old,destination in aliases.items():
+            if old in current or destination not in current:continue
+            href='../'*len(old.split('/'))+destination
+            z.writestr(old+'/index.html','<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>MAD 图鉴</title><meta http-equiv="refresh" content="0;url='+href+'"><a href="'+href+'">前往比赛页</a></html>')
     return output.getvalue()
