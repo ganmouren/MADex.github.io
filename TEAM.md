@@ -15,9 +15,11 @@
 ## 第一次加入
 
 1. **接受邀请。** 用自己的 GitHub 账号打开邀请邮件或站内通知，点 **Accept invitation**。如果只想提供一条线索，可以直接[提 Issue](https://github.com/ganmouren/MADex.github.io/issues/new)，附上公开链接。
-2. **准备工具。** 安装 [GitHub Desktop](https://desktop.github.com/)、[Git](https://git-scm.com/downloads) 和 [Python 3.11 或更高版本](https://www.python.org/downloads/)。用受邀账号登录 Desktop，准备好 Codex。项目无需另装数据库服务。
-3. **克隆一次。** 在 Desktop 点 **File → Clone repository → URL**，填 `https://github.com/ganmouren/MADex.github.io.git`，选择本机空目录，点 **Clone**。受邀队友无需 Fork。
-4. **打开项目。** 在 Codex 打开刚才的文件夹。确认顶层同时有 `AGENTS.md`、`madex.py`、`data/` 和 `web/`。只打开其中一个子文件夹会漏掉项目说明。
+2. **准备工具。** 安装 [Git](https://git-scm.com/downloads) 和 [Python 3.11 或更高版本](https://www.python.org/downloads/)，准备好 Codex。喜欢用图形界面的队友可以选装 [GitHub Desktop](https://desktop.github.com/)。
+3. **克隆一次。** 在准备用来存放项目的目录打开终端，运行 `git clone https://github.com/ganmouren/MADex.github.io.git`。如果用 Desktop，点 **File → Clone repository → URL**，填同一个网址，点 **Clone**。两种方式选一种即可。
+4. **打开项目。** 在 Codex 打开新生成的 `MADex.github.io` 文件夹。确认顶层同时有 `AGENTS.md`、`madex.py`、`data/` 和 `web/`。只打开其中一个子文件夹会漏掉项目说明。
+
+受邀成员无需 Fork。第一次推送时，按登录提示使用受邀账号。已经克隆过的队友直接[从原文件夹开始](#g-start)。
 
 **第一次可以先试试这句话。**
 
@@ -34,6 +36,7 @@
 - **有上次没交的改动**，先让 AI 列出来，确认归属后再切分支。不要点 Discard changes。
 - **原 PR 还在审核，想继续修改它**，回到原任务分支。再次推送就会更新原 PR。
 - **准备开始新任务**，从最新的 `main` 开新分支。下面两段指令已经包含同步和建分支，选一段即可。
+- **用命令行开工**，先运行 `git status`。工作区干净且上个任务已结束时，依次运行 `git switch main`、`git pull --ff-only origin main`、`git switch -c data/2025-mmgc-day1`。最后一条里的分支名换成本次任务名，例如 `ui/author-name`。同步报错就先停下，保留本地修改。
 - **想自己点按钮**，在 Desktop 用 **Current Branch → main → Fetch origin**，出现 **Pull origin** 就点它。再选 **Current Branch → New Branch**，从 `main` 创建分支。告诉 AI 分支已建好，避免重复创建。
 
 <a name="g-data"></a>
@@ -121,7 +124,20 @@ python preview.py
 
 ### 3. 如果 AI 没有完成上传
 
-按它停下的位置继续，已完成的步骤可以跳过。
+先运行 `git status -sb`，确认当前是自己的任务分支。下面两种方式任选其一，已经提交或推送的步骤可以跳过。
+
+**用命令行。** 以只改作者页样式为例。把文件路径和提交说明换成自己的，检查暂存区只包含这次任务后再提交。
+
+```sh
+git add -- web/styles/30-authors.css
+git diff --cached
+git commit -m "修正手机端作者名被截断的问题"
+git push -u origin HEAD
+```
+
+推送成功后按下方第 3 步开 PR。已经有 PR 时，推送到原分支即可。
+
+**用 GitHub Desktop。**
 
 1. **只改了本地文件。** 在 GitHub Desktop 确认 **Current Branch** 是本次任务分支。在 **Changes** 只勾这次改的文件，填 **Summary**，点 **Commit to 分支名**。
 2. **已提交到本机。** 点击 **Publish branch**。这个分支之前传过就点 **Push origin**。
@@ -139,6 +155,7 @@ python preview.py
 | 提示冲突或 Conflicts | 用下方指令逐项核对。无法确定的内容交站主判断。 |
 | `check` 变红 | 点开失败任务，找到第一条报错。把错误文字和文件名交给 AI，在原分支修正后重新推送。 |
 | PR 显示 `publish` 跳过 | 正常。PR 只做检查，合并进 `main` 才会发布。 |
+| `Merging is blocked` | 先读下一行原因。检查未通过、分支落后或有冲突，先修复。若只剩 `Cannot update this protected ref`，交给站主按[合并说明](#g-owner)处理。 |
 | 合并后网站没变 | 到 [Actions](https://github.com/ganmouren/MADex.github.io/actions) 查看对应 `main` 提交的 `publish`。成功后刷新具体页面，仍有问题就记录网址和提交号。 |
 
 **出现冲突时复制这段。**
@@ -155,9 +172,11 @@ python preview.py
 
 1. 打开 [Pull requests](https://github.com/ganmouren/MADex.github.io/pulls)，点进申请，查看 **Files changed**。资料核对来源、作者、链接和赛果。UI 核对电脑与手机截图，必要时让 AI 检出该分支预览。
 2. 核对文件范围。补一张图却改了检查程序，先让对方解释并拆分。需要返工时，选择 **Review changes → Request changes**，说明哪一条需要改。
-3. 等 `check` 通过并确认没有冲突。点 **Merge pull request** 或 **Squash and merge** 并确认。后者把这份 PR 的多次提交合成一条，便于日后按任务回看。
+3. 等最新提交的 `check` 通过，确认分支已同步、没有冲突。若唯一提示是 `Cannot update this protected ref`，先核对[两条保护规则](#g-protect)。确认仅 `main-owner` 允许管理员通过 PR 更新后，站主可勾选 **Merge without waiting for requirements to be met (bypass rules)**。其他拦截原因先查清再处理。点 **Merge pull request** 或 **Squash and merge** 并确认。后者把这份 PR 的多次提交合成一条，便于日后按任务回看。
 4. 在 [Actions](https://github.com/ganmouren/MADex.github.io/actions) 查看刚合并的 `main` 记录，确认 `publish` 成功，再到[正式站](https://madex.ganmouren.com)打开改动过的页面核对。
 5. 上线后发现错误，可以在已合并的 PR 点 **Revert**，检查并合并回退 PR。若只错了一条记录或没有按钮，从最新 `main` 新开修正分支，保留其他人的更新。
+
+合并后可以在 [Settings → General](https://github.com/ganmouren/MADex.github.io/settings) 的 **Pull Requests** 下勾选 **Automatically delete head branches**，让 GitHub 在以后合并时清理任务分支。已合并的旧分支可在原 PR 点击 **Delete branch**。本地分支和合并记录仍会保留。
 
 <a name="g-invite"></a>
 
