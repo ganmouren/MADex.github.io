@@ -34,7 +34,7 @@ window.madexStage=()=>{
   stage.setAttribute('sandbox','allow-scripts');
   stage.setAttribute('allow',"camera 'none'; microphone 'none'; autoplay 'none'; geolocation 'none'");
   stage.referrerPolicy='no-referrer';stage.tabIndex=-1;
-  stage.src=new URL('anon-viewer.html?v=30.3',document.querySelector('base')?.href||location.origin+'/').href;
+  stage.src=new URL('anon-viewer.html?v=30.4',document.querySelector('base')?.href||location.origin+'/').href;
   dock.appendChild(stage);document.body.appendChild(dock);
   return dock;
 };

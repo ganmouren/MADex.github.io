@@ -64,10 +64,46 @@ if(parent!==window){
    active=true;message('madex-ready');if(paused)renderer?.stop();
    focus?.(last);
  }
+ // This outfit's idle clip gives the sleeves different depth and has a
+ // mean PARAM_ANGLE_Z of -13.5 over a complete loop before pointer tracking.
+ // Correct the rendered frame only, after saveParam and before loadParam.
+ function alignRestingPose(model){
+   const core=model.coreModel, motions=model.motionManager;
+   if(!motions?.state || !motions.groups?.idle || !model.on ||
+      !core?.getParamIndex || !core.getParamFloat || !core.setParamFloat)return;
+   const right=core.getParamIndex('PARAM_ARM_R_CHANGE');
+   const left=core.getParamIndex('PARAM_ARM_L_CHANGE');
+   const roll=core.getParamIndex('PARAM_ANGLE_Z');
+   const valid=i=>Number.isInteger(i)&&i>=0;
+   const sleeves=valid(right)&&valid(left)&&right!==left;
+   const canCenter=valid(roll)&&roll!==right&&roll!==left;
+   let resting=false,weight=0,previous=performance.now();
+   model.on('beforeModelUpdate',()=>{
+     const {currentGroup:group,currentIndex:index}=motions.state;
+     // Between idle loops the manager reports no group for one frame.
+     if(group!=null){
+       const file=motions.definitions?.[group]?.[index]?.file;
+       resting=(group===motions.groups.idle || group==='idle01') &&
+         file?.split('/').pop()==='idle01.mtn';
+     }
+     // Keep the original cross-fade and all raised or crossed arm poses.
+     if(sleeves && resting && core.getParamFloat(left)===1 && core.getParamFloat(right)===0)
+       core.setParamFloat(right,1);
+     // Ease out on gestures and ease back in on idle. Keep the live gaze,
+     // sway and authored roll changes instead of setting a fixed angle.
+     if(canCenter){
+       const now=performance.now(), step=Math.min(now-previous,100)/600;
+       previous=now;
+       weight=resting?Math.min(1,weight+step):Math.max(0,weight-step);
+       if(weight>0)core.setParamFloat(roll,core.getParamFloat(roll)+13.5*weight);
+     }
+   });
+ }
  // The native mouse handler normalises to a unit circle around the canvas
  // centre. Feed the widget's focus controller the bounded eye-relative vector.
  function attached(view){
    if(!view?.internalModel?.focusController?.focus)return;
+   alignRestingPose(view.internalModel);
    const controller=view.internalModel.focusController;
    focus=({x,y})=>controller.focus(x,-y);
    // A fully clipped cross-origin frame can have its animation frames suspended.
