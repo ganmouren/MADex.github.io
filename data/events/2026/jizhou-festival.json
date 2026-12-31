@@ -8,11 +8,11 @@
     "intro": "くろいよる主办的跨年 MAD 比赛，由评委打分，名次在公开直播中公布。",
     "subtitle": "第三届",
     "organizer": "くろいよる",
-    "description": "本届改为个人赛，投稿截至 12 月 28 日零时，拟于 2027 年 1 月 1 日直播公布名次。",
+    "description": "本届因稿件不足改为单人赛，原定 2026 年 12 月 28 日零时截稿，12 月 29 至 30 日审核，12 月 31 日至次年 1 月 2 日简评，拟于 2027 年 1 月 1 日 20:00 直播公布名次。若稿件不足，主办方可能延期或结束本届比赛。",
     "logo": "https://madproducer.cn/wp-content/uploads/2025/11/1762436697-4e32adb4c1ec9ee1c220e0b8618b3aae611088278.jpg@1052w_web-dynamic.avif",
     "announcements": [
       {
-        "label": "征稿公告（更新）",
+        "label": "征稿公告（2026 年 10 月 31 日更新）",
         "url": "https://www.bilibili.com/opus/1131031203084763136"
       },
       {
@@ -28,7 +28,7 @@
     ],
     "collections": [],
     "region": "中国大陆",
-    "format": "",
+    "format": "个人赛",
     "scope": ""
   }
 }

@@ -1,19 +1,30 @@
 {
   "Anime North Music Video Competition 2026": {
-    "start": "",
-    "end": "",
-    "periodLabel": "",
+    "start": "2026-01-27",
+    "end": "2026-04-04",
+    "periodLabel": "征稿",
     "slug": "anime-north",
     "series": "Anime North Music Video Competition",
     "intro": "Anime North 在多伦多举办的动画音乐视频比赛。",
     "subtitle": "",
     "organizer": "Anime North",
-    "description": "",
+    "description": "本届公开征稿于 1 月 27 日开启，4 月 4 日截止。官方公告列出 Open、Novice 和 Momiji’s Challenge；展会于 5 月 22 至 24 日在多伦多举行。",
     "logo": "",
-    "announcements": [],
+    "announcements": [
+      {
+        "label": "主办方征稿公告",
+        "url": "https://www.animenorth.com/index.php/about/news/512-an2026-mvc",
+        "date": "2026-01-27"
+      },
+      {
+        "label": "主办方截稿提醒",
+        "url": "https://www.animenorth.com/about/news/523-anime-north-2026-mvc-reminder-2",
+        "date": "2026-03-28"
+      }
+    ],
     "collections": [],
     "region": "加拿大",
-    "format": "",
+    "format": "分组评选",
     "scope": "根据参赛作者的公开投稿或作品档案核对，当前为部分名单。"
   }
 }

@@ -1,0 +1,46 @@
+{
+  "Anime Expo AMV Competition 2026": {
+    "start": "2026-07-02",
+    "end": "2026-07-05",
+    "periodLabel": "漫展",
+    "slug": "anime-expo",
+    "series": "Anime Expo AMV Competition",
+    "intro": "Anime Expo 举办的美国动画音乐视频比赛。",
+    "subtitle": "2026 年",
+    "organizer": "Anime Expo",
+    "description": "本届随 Anime Expo 在洛杉矶举行。主办方公布七个分组奖和全场最佳；全场最佳与动作组奖由同一作品获得。",
+    "logo": "",
+    "announcements": [
+      {
+        "label": "2026 年展会日期",
+        "url": "https://www.anime-expo.org/2026/06/30/anime-expo-2026-returns-with-expansive-programming-and-a-multi-venue-downtown-los-angeles-experience/",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "2026 年官方 AMV 获奖名单",
+        "url": "https://www.anime-expo.org/activity/amv_competition/"
+      }
+    ],
+    "collections": [],
+    "region": "美国",
+    "format": "分组评选",
+    "scope": "官方公布的七部获奖作品中，六部已关联作者投稿，《Echoes of Time》仍待核。另据作者投稿补录部分参赛和入围作品，完整入围名单待补。",
+    "pending": [
+      {
+        "slot": "ax26-sentiments",
+        "title": "Echoes of Time",
+        "credits": [
+          "Echoes of Time"
+        ],
+        "result": {
+          "status": "入围",
+          "group": "Sentiments",
+          "awards": [
+            "Sentiments Winner"
+          ]
+        },
+        "note": "官方获奖名单已确认，独立投稿链接待核。"
+      }
+    ]
+  }
+}
