@@ -37,7 +37,7 @@
     ],
     "region": "中国大陆",
     "format": "对战",
-    "scope": "主舞台当前显示 18 行，两队各 18 稿。按公开日期与投稿简介整理为 21 个展映日，6 个对手席位待核。总值取自主舞台页面快照。",
+    "scope": "主舞台目前每队各显示 18 份票数。按展映日期和作者简介还原 21 天对阵，已确认 37 部作品，另有 5 部待核。两队总值取自活动页快照。",
     "teamTotals": [
       {
         "label": "夏队 · 热力值",
@@ -156,10 +156,10 @@
         "left": [
           {
             "programmeOnly": true,
-            "programmeNote": "票数待核",
-            "title": "对手原稿",
-            "publicURL": "https://www.bilibili.com/video/BV1Uv411K7Zz/",
-            "author": "待核",
+            "programmeNote": "原稿待核",
+            "title": "BV1Uv411K7Zz",
+            "publicURL": "",
+            "author": "作者待核",
             "group": "夏队"
           }
         ]
@@ -178,11 +178,9 @@
         ],
         "left": [
           {
-            "programmeOnly": true,
-            "programmeNote": "票数待核",
-            "title": "作品待核",
-            "publicURL": "",
-            "author": "待核",
+            "workId": "BV1zg411L7C1",
+            "author": "吃饭团的渠",
+            "title": "越是可爱的女孩，越是...【混合系】",
             "group": "夏队"
           }
         ]
@@ -334,10 +332,10 @@
         "right": [
           {
             "programmeOnly": true,
-            "programmeNote": "票数待核",
-            "title": "作品待核",
+            "programmeNote": "原稿待核",
+            "title": "BV16f4y137PY",
             "publicURL": "",
-            "author": "待核",
+            "author": "作者待核",
             "group": "冬队"
           }
         ]
@@ -357,10 +355,10 @@
         "right": [
           {
             "programmeOnly": true,
-            "programmeNote": "票数待核",
-            "title": "对手原稿",
-            "publicURL": "https://www.bilibili.com/video/BV1Gg41157c6/",
-            "author": "待核",
+            "programmeNote": "原稿待核",
+            "title": "BV1Gg41157c6",
+            "publicURL": "",
+            "author": "作者待核",
             "group": "冬队"
           }
         ]
@@ -380,10 +378,10 @@
         "left": [
           {
             "programmeOnly": true,
-            "programmeNote": "票数待核",
-            "title": "作品待核",
+            "programmeNote": "原稿待核",
+            "title": "BV11v411P75U",
             "publicURL": "",
-            "author": "待核",
+            "author": "作者待核",
             "group": "夏队"
           }
         ]
@@ -425,10 +423,10 @@
         "right": [
           {
             "programmeOnly": true,
-            "programmeNote": "票数待核",
-            "title": "对手原稿",
-            "publicURL": "https://www.bilibili.com/video/BV1S64y1q73g/",
-            "author": "待核",
+            "programmeNote": "原稿待核",
+            "title": "BV1S64y1q73g",
+            "publicURL": "",
+            "author": "作者待核",
             "group": "冬队"
           }
         ]

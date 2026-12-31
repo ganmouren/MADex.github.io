@@ -765,7 +765,8 @@ function matchCard(edition,m){
     const person=work&&work.authors.length===1?authorById.get(work.authors[0]):null;
     const label=m[key+'Label']||player.author||person?.name;
     const heading=person&&!team?`<a href="${esc(toAuthor(person.name))}">${esc(label)}</a>`:esc(label);
-    const votes=!m.voteSources&&Number.isInteger(player.votes)?`<b class="votes">${player.votes}<small>票</small></b>`:'';
+    const votes=!m.voteSources&&Number.isInteger(player.votes)?`<b class="votes">${player.votes}<small>票</small></b>`:
+      edition.info.teamTotals?.length?'<span class="match-track">票数待核</span>':'';
     const verdict=m.status?(m.winner===key?'不战而胜':''):m.winner==='draw'?'平':m.winner===key?'胜':m.winner?'负':'';
     const outcome=verdict?`<span class="verdict ${isWin(verdict)?'victory':''}">${verdict}</span>`:'';
     const track=player.group&&player.group!==m.group?`<span class="match-track">${esc(player.group)}</span>`:'';
@@ -786,6 +787,7 @@ function editionMatches(edition,words,order){
     for(const player of [...m.left,...m.right])fields.push(player.title,player.author,player.group);
     for(const work of works){
       fields.push(work.title,work.subtitle,...Object.values(work.linkTitles||{}));
+      if(edition.info.teamTotals?.length)fields.push(...resultTerms(work));
       for(const person of creditsByWork.get(work.id)||[])fields.push(person.name,...(person.aliases||[]));
     }
     const text=compactContest(fields.join(' '));
@@ -1041,8 +1043,12 @@ function showTournaments(detail,section){
       count=matches.length;
       markup=`<div class="match-list">${matches.join('')}</div>`;
       if(ed.teamTotals?.length&&!words.length){
-        const totals=ed.teamTotals.map(t=>'<div><strong>'+esc(t.label)+' · '+t.total.toLocaleString('zh-CN')+'</strong><p>第一阶段 '+t.initial.toLocaleString('zh-CN')+' ＋ 作品票数 '+t.votes.toLocaleString('zh-CN')+'</p></div>').join('');
-        markup='<section class="match-round" aria-label="两队总值"><header class="round-heading">'+totals+'</header></section>'+markup;
+        const number=n=>n.toLocaleString('zh-CN');
+        const totals=ed.teamTotals.map(t=>`<section>
+          <h2>${esc(t.label)}</h2><strong>${number(t.total)}</strong>
+          <div><span>第一阶段 <b>${number(t.initial)}</b></span><span>作品票数 <b>${number(t.votes)}</b></span></div>
+        </section>`).join('');
+        markup=`<div class="contest-totals" role="group" aria-label="两队总值">${totals}</div>`+markup;
       }
       if(ed.slug==='hongbai-mad'||ed.teamTotals?.length){
         const paired=new Set(ed.matches.flatMap(m=>matchWorks(edition,m).map(w=>w.id)));
@@ -1057,7 +1063,7 @@ function showTournaments(detail,section){
         const extraSection=(name,items)=>items.length?`<section class="track-section extra-screenings"><h2>${name}<small>${items.length} 部</small></h2><div class="works event-works">${items.map(w=>card(w,title)).join('')}</div></section>`:'';
         const prelude=extraSection('开场合作',opening);
         markup=(order==='reverse'?'':prelude)+markup+(order==='reverse'?prelude:'')+extraSection(ed.teamTotals?.length?'应援作品':'其他参赛作品',rest);
-        if(extra.length)matchCount=[count?count+' 组对阵':'',extra.length+' 部其他作品'].filter(Boolean).join('、');
+        if(extra.length)matchCount=[count?count+' 组对阵':'',extra.length+(ed.teamTotals?.length?' 部应援作品':' 部其他作品')].filter(Boolean).join('、');
         count+=extra.length;
       }
     }else{
