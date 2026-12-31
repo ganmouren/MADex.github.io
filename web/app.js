@@ -719,7 +719,7 @@ function daySections(rows,position,cards){
 }
 function matchSlot(player,edition,m){
   const work=edition.works.get(player.workId);
-  if(work)return card(work,false);
+  if(work)return card(work,edition.info.teamTotals?.length?edition.label:false);
   if(player.programmeOnly){
     const url=safe(player.publicURL),label=esc(player.title||'节目单');
     const title=url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}${icon('up',12)}</a>`:label;
@@ -1040,7 +1040,11 @@ function showTournaments(detail,section){
       const matches=editionMatches(edition,words,order);
       count=matches.length;
       markup=`<div class="match-list">${matches.join('')}</div>`;
-      if(ed.slug==='hongbai-mad'){
+      if(ed.teamTotals?.length&&!words.length){
+        const totals=ed.teamTotals.map(t=>'<div><strong>'+esc(t.label)+' · '+t.total.toLocaleString('zh-CN')+'</strong><p>第一阶段 '+t.initial.toLocaleString('zh-CN')+' ＋ 作品票数 '+t.votes.toLocaleString('zh-CN')+'</p></div>').join('');
+        markup='<section class="match-round" aria-label="两队总值"><header class="round-heading">'+totals+'</header></section>'+markup;
+      }
+      if(ed.slug==='hongbai-mad'||ed.teamTotals?.length){
         const paired=new Set(ed.matches.flatMap(m=>matchWorks(edition,m).map(w=>w.id)));
         const extra=[...edition.works.values()].filter(w=>{
           if(paired.has(w.id))return false;
@@ -1052,7 +1056,7 @@ function showTournaments(detail,section){
         const rest=extra.filter(w=>!opening.includes(w));
         const extraSection=(name,items)=>items.length?`<section class="track-section extra-screenings"><h2>${name}<small>${items.length} 部</small></h2><div class="works event-works">${items.map(w=>card(w,title)).join('')}</div></section>`:'';
         const prelude=extraSection('开场合作',opening);
-        markup=(order==='reverse'?'':prelude)+markup+(order==='reverse'?prelude:'')+extraSection('其他参赛作品',rest);
+        markup=(order==='reverse'?'':prelude)+markup+(order==='reverse'?prelude:'')+extraSection(ed.teamTotals?.length?'应援作品':'其他参赛作品',rest);
         if(extra.length)matchCount=[count?count+' 组对阵':'',extra.length+' 部其他作品'].filter(Boolean).join('、');
         count+=extra.length;
       }

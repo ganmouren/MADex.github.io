@@ -1,15 +1,15 @@
 {
   "bilibili MAD 创作大赛 2021": {
-    "start": "",
-    "end": "",
+    "start": "2021-08-07",
+    "end": "2021-08-27",
     "periodLabel": "展映",
     "slug": "bilibili",
     "series": "bilibili MAD 创作大赛",
     "intro": "哔哩哔哩动画区面向 MAD 和 AMV 创作者举办的比赛。部分赛季和风华回战联合征稿，同年各赛季的投稿要求和获奖名单分别列出。",
     "subtitle": "冬夏合战",
     "organizer": "不动的ACG大图书馆",
-    "description": "冬队和夏队嘉宾逐日对决，另有两队应援投稿。与第二届风华回战联动。",
-    "logo": "",
+    "description": "冬夏合战主舞台每日一对一，另设应援赛道。评委评选一、二、三等奖和七个单项奖。",
+    "logo": "https://i0.hdslb.com/bfs/activity-plat/static/ca0780d6df995439fdde007b82a436b0/zIx3mxlb7i_w750_h1044.jpg",
     "announcements": [
       {
         "label": "正式开催",
@@ -21,8 +21,12 @@
         "url": "https://www.bilibili.com/video/BV1a64y1b7pP/"
       },
       {
-        "label": "赛事公布页",
+        "label": "奖励细则",
         "url": "https://www.bilibili.com/blackboard/activity-MAD2021h5-prize.html"
+      },
+      {
+        "label": "官方获奖名单",
+        "url": "https://i0.hdslb.com/bfs/activity-plat/static/a08928aa3f1a6d7fca6d869175739bfb/mFtPOBRoqC_w1013_h1651.png"
       }
     ],
     "collections": [
@@ -32,7 +36,491 @@
       }
     ],
     "region": "中国大陆",
-    "format": "征稿评选",
-    "scope": ""
+    "format": "对战",
+    "scope": "主舞台当前显示 18 行，两队各 18 稿。按公开日期与投稿简介整理为 21 个展映日，6 个对手席位待核。总值取自主舞台页面快照。",
+    "teamTotals": [
+      {
+        "label": "夏队 · 热力值",
+        "initial": 60606,
+        "votes": 47186,
+        "total": 107792
+      },
+      {
+        "label": "冬队 · 清凉值",
+        "initial": 47286,
+        "votes": 71322,
+        "total": 118608
+      }
+    ],
+    "matches": [
+      {
+        "day": "Day 1",
+        "eventDate": "2021-08-07",
+        "left": [
+          {
+            "workId": "BV1oP4y1x7dv",
+            "author": "绀青Sapphire",
+            "title": "【咒术回战/静止画MAD】我们的罪与罚",
+            "group": "夏队",
+            "votes": 2524
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1c64y1z72m",
+            "author": "pillowox",
+            "title": "【静止系】無告-无身吾生【地狱乐】",
+            "group": "冬队",
+            "votes": 2595
+          }
+        ]
+      },
+      {
+        "day": "Day 2",
+        "eventDate": "2021-08-08",
+        "left": [
+          {
+            "workId": "BV1ch411B7wj",
+            "author": "雪下纯白",
+            "title": "【彻夜之歌/静止画MAD】午夜恋爱映画",
+            "group": "夏队",
+            "votes": 1977
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1BP4y1x7zo",
+            "author": "西边的山鬼",
+            "title": "【静止画MAD】三角的距离无限为零",
+            "group": "冬队",
+            "votes": 2514
+          }
+        ]
+      },
+      {
+        "day": "Day 3",
+        "eventDate": "2021-08-09",
+        "left": [
+          {
+            "workId": "BV1oU4y1J7qr",
+            "author": "Nora-Hine",
+            "title": "【MEP】Ace of Rampage/暴走王牌！",
+            "group": "夏队",
+            "votes": 2599
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV16q4y1n7m7",
+            "author": "彼方大哥哥",
+            "title": "“这些所组成的，就是我们的青春。”",
+            "group": "冬队",
+            "votes": 4534
+          }
+        ]
+      },
+      {
+        "day": "Day 4",
+        "eventDate": "2021-08-10",
+        "left": [
+          {
+            "workId": "BV1vg411L7Sw",
+            "author": "nadph辅酶",
+            "title": "【静止系/棒球】群青危机",
+            "group": "夏队",
+            "votes": 1538
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1FM4y1K7DG",
+            "author": "文藤Wen",
+            "title": "【静止画MAD】英勇的再临【世界终焉的世界录】",
+            "group": "冬队",
+            "votes": 4841
+          }
+        ]
+      },
+      {
+        "day": "Day 5",
+        "eventDate": "2021-08-11",
+        "right": [
+          {
+            "workId": "BV1SU4y1J7Zk",
+            "author": "捉饼",
+            "title": "【命运石之门】哀心迷图的巴别塔",
+            "group": "冬队",
+            "votes": 4737
+          }
+        ],
+        "left": [
+          {
+            "programmeOnly": true,
+            "programmeNote": "票数待核",
+            "title": "对手原稿",
+            "publicURL": "https://www.bilibili.com/video/BV1Uv411K7Zz/",
+            "author": "待核",
+            "group": "夏队"
+          }
+        ]
+      },
+      {
+        "day": "Day 6",
+        "eventDate": "2021-08-12",
+        "right": [
+          {
+            "workId": "BV1xA411w7xK",
+            "author": "TAKUSAN_",
+            "title": "[玫瑰之王的葬礼]王冠之中存在乐园[静止系MAD]",
+            "group": "冬队",
+            "votes": 1820
+          }
+        ],
+        "left": [
+          {
+            "programmeOnly": true,
+            "programmeNote": "票数待核",
+            "title": "作品待核",
+            "publicURL": "",
+            "author": "待核",
+            "group": "夏队"
+          }
+        ]
+      },
+      {
+        "day": "Day 7",
+        "eventDate": "2021-08-13",
+        "left": [
+          {
+            "workId": "BV19U4y177r3",
+            "author": "好想恰汉堡包",
+            "title": "【FLCL】思春期 心因性皮肤硬化症【特别的她】【静止系MAD】",
+            "group": "夏队",
+            "votes": 1249
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1kU4y177ZC",
+            "author": "胖简",
+            "title": "调制一杯青春，吞下一口苦涩【静止画MAD】",
+            "group": "冬队",
+            "votes": 2604
+          }
+        ]
+      },
+      {
+        "day": "Day 8",
+        "eventDate": "2021-08-14",
+        "left": [
+          {
+            "workId": "BV1NU4y1E7Rp",
+            "author": "玩樂Zz",
+            "title": "七夕送你一个“可爱女人”",
+            "group": "夏队",
+            "votes": 1137
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1Lg411j7wz",
+            "author": "罗卜钦菜",
+            "title": "“狐狸的童话”",
+            "group": "冬队",
+            "votes": 1903
+          }
+        ]
+      },
+      {
+        "day": "Day 9",
+        "eventDate": "2021-08-15",
+        "left": [
+          {
+            "workId": "BV1gM4y1K7yY",
+            "author": "Aoyuki_",
+            "title": "【预告向】闪光如日升起//Flashing As The Sunrise【闪光的哈萨维】",
+            "group": "夏队",
+            "votes": 1594
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1ky4y1L7Rd",
+            "author": "root゜",
+            "title": "【AMV/星际牛仔】孑然一身",
+            "group": "冬队",
+            "votes": 1418
+          }
+        ]
+      },
+      {
+        "day": "Day 10",
+        "eventDate": "2021-08-16",
+        "left": [
+          {
+            "workId": "BV1qP4y1W7kB",
+            "author": "咕咕の夜猫",
+            "title": "【静止画MAD】青春染羽",
+            "group": "夏队",
+            "votes": 2853
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1DU4y177J7",
+            "author": "松子くん",
+            "title": "【MAD】舞冰的祈愿",
+            "group": "冬队",
+            "votes": 1584
+          }
+        ]
+      },
+      {
+        "day": "Day 11",
+        "eventDate": "2021-08-17",
+        "left": [
+          {
+            "workId": "BV1mP4y1x7tG",
+            "author": "寒枝-",
+            "title": "【静止系/MAD】请问你今天要来点兔子吗",
+            "group": "夏队",
+            "votes": 4220
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1mg411j7GC",
+            "author": "不怕黑的荧光怪",
+            "title": "【原神/混合系】好心情的颜色",
+            "group": "冬队",
+            "votes": 5856
+          }
+        ]
+      },
+      {
+        "day": "Day 12",
+        "eventDate": "2021-08-18",
+        "left": [
+          {
+            "workId": "BV1eP4y1s7ss",
+            "author": "Skialys",
+            "title": "枪 声 响 起 ，再 无 家 园",
+            "group": "夏队",
+            "votes": 2007
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1Nq4y1H7te",
+            "author": "夕晖の謊言",
+            "title": "【Vivy-紫罗兰】使命与爱的赞歌",
+            "group": "冬队",
+            "votes": 1969
+          }
+        ]
+      },
+      {
+        "day": "Day 13",
+        "eventDate": "2021-08-19",
+        "left": [
+          {
+            "workId": "BV18g41157JC",
+            "author": "TAKAGNU",
+            "title": "sky",
+            "group": "夏队",
+            "votes": 2157
+          }
+        ],
+        "right": [
+          {
+            "programmeOnly": true,
+            "programmeNote": "票数待核",
+            "title": "作品待核",
+            "publicURL": "",
+            "author": "待核",
+            "group": "冬队"
+          }
+        ]
+      },
+      {
+        "day": "Day 14",
+        "eventDate": "2021-08-20",
+        "left": [
+          {
+            "workId": "BV1T44y1y72D",
+            "author": "你们の12",
+            "title": "【AMV/风华 x 冬夏】夜曲",
+            "group": "夏队",
+            "votes": 1635
+          }
+        ],
+        "right": [
+          {
+            "programmeOnly": true,
+            "programmeNote": "票数待核",
+            "title": "对手原稿",
+            "publicURL": "https://www.bilibili.com/video/BV1Gg41157c6/",
+            "author": "待核",
+            "group": "冬队"
+          }
+        ]
+      },
+      {
+        "day": "Day 15",
+        "eventDate": "2021-08-21",
+        "right": [
+          {
+            "workId": "BV1Jv411T7r3",
+            "author": "Chtholly丶Ayla",
+            "title": "【静止画MAD/电锯人】今から、浮きます",
+            "group": "冬队",
+            "votes": 1423
+          }
+        ],
+        "left": [
+          {
+            "programmeOnly": true,
+            "programmeNote": "票数待核",
+            "title": "作品待核",
+            "publicURL": "",
+            "author": "待核",
+            "group": "夏队"
+          }
+        ]
+      },
+      {
+        "day": "Day 16",
+        "eventDate": "2021-08-22",
+        "left": [
+          {
+            "workId": "BV1Bh411i7x5",
+            "author": "鱼总今天更了吗",
+            "title": "【奇蛋物语】壳中少女",
+            "group": "夏队",
+            "votes": 2830
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV13P4y1s7ti",
+            "author": "叫我XX也行",
+            "title": "【奇蛋物语MAD】蜕变的稚气",
+            "group": "冬队",
+            "votes": 8816
+          }
+        ]
+      },
+      {
+        "day": "Day 17",
+        "eventDate": "2021-08-23",
+        "left": [
+          {
+            "workId": "BV1u3411B77P",
+            "author": "堂堂w",
+            "title": "读者",
+            "group": "夏队",
+            "votes": 5121
+          }
+        ],
+        "right": [
+          {
+            "programmeOnly": true,
+            "programmeNote": "票数待核",
+            "title": "对手原稿",
+            "publicURL": "https://www.bilibili.com/video/BV1S64y1q73g/",
+            "author": "待核",
+            "group": "冬队"
+          }
+        ]
+      },
+      {
+        "day": "Day 18",
+        "eventDate": "2021-08-24",
+        "left": [
+          {
+            "workId": "BV1af4y1G73g",
+            "author": "时华只讲大实话",
+            "title": "【你好世界】恋爱理想论【静止系MAD】",
+            "group": "夏队",
+            "votes": 4711
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1Mh411q73T",
+            "author": "鲸鲸要天天开心",
+            "title": "【静止画MAD/ReLIFE】重返十七岁",
+            "group": "冬队",
+            "votes": 2535
+          }
+        ]
+      },
+      {
+        "day": "Day 19",
+        "eventDate": "2021-08-25",
+        "left": [
+          {
+            "workId": "BV1sA411c75r",
+            "author": "C8丶",
+            "title": "【炎炎消防队/AMV】- 恶魔之炎 -Demonic Inferno",
+            "group": "夏队",
+            "votes": 1749
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV11M4y1V7Ns",
+            "author": "月落满城_",
+            "title": "【静止画MAD/一方通行/魔禁】枷锁",
+            "group": "冬队",
+            "votes": 4349
+          }
+        ]
+      },
+      {
+        "day": "Day 20",
+        "eventDate": "2021-08-26",
+        "left": [
+          {
+            "workId": "BV1n64y1q7D6",
+            "author": "废宅羊",
+            "title": "被核废水污染的世界 【异变】",
+            "group": "夏队",
+            "votes": 3098
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1HA411c7cp",
+            "author": "GYAnimation",
+            "title": "【五条悟×大户爱】逢魔少女 / Cursed Girl【冬夏合战MAD大赛 2021】",
+            "group": "冬队",
+            "votes": 12865
+          }
+        ]
+      },
+      {
+        "day": "Day 21",
+        "eventDate": "2021-08-27",
+        "left": [
+          {
+            "workId": "BV1Hf4y1G7NV",
+            "author": "97Keys_",
+            "title": "[静止画/少年的深渊] 季节洄游",
+            "group": "夏队",
+            "votes": 4187
+          }
+        ],
+        "right": [
+          {
+            "workId": "BV1264y1a78s",
+            "author": "漂泊の途",
+            "title": "【MAD/魔法少女小圆】卡普格拉",
+            "group": "冬队",
+            "votes": 4959
+          }
+        ]
+      }
+    ]
   }
 }
