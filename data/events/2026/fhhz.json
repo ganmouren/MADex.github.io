@@ -3488,21 +3488,6 @@
     "scope": "本届初审得分达到 6.5 分即可入围。交稿、初审分数和评语以主办方公示表为准。已关联原投稿的作品显示投稿标题，其余沿用交稿名。",
     "pending": [
       {
-        "slot": "fhhz-26-10",
-        "title": "【AMV/风华回战2026】𝓢𝓱𝓮 𝓲𝓼 𝓪 𝓦𝓲𝓽𝓬𝓱",
-        "credits": [
-          "木华仔"
-        ],
-        "result": {
-          "number": "10",
-          "status": "已交稿",
-          "submittedDate": "2026-09-19",
-          "preStatus": "初审落选",
-          "preScore": "3.5"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-18",
         "title": "屏住呼吸，直至日落。",
         "credits": [
@@ -3514,36 +3499,6 @@
           "submittedDate": "2026-10-01",
           "preStatus": "通过初审",
           "preScore": "9.0"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-37",
-        "title": "CHARGE DEM HOES A FEE",
-        "credits": [
-          "贝雷帽_12"
-        ],
-        "result": {
-          "number": "37",
-          "status": "已交稿",
-          "submittedDate": "2026-10-11",
-          "preStatus": "初审落选",
-          "preScore": "4.5"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-41",
-        "title": "万朵庄幸福物语",
-        "credits": [
-          "希实香kimika"
-        ],
-        "result": {
-          "number": "41",
-          "status": "已交稿",
-          "submittedDate": "2026-10-19",
-          "preStatus": "初审落选",
-          "preScore": "5.0"
         },
         "note": "链接待补"
       },
@@ -3578,21 +3533,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-56",
-        "title": "[静止系MAD]云外憧憬",
-        "credits": [
-          "ZGWZCC"
-        ],
-        "result": {
-          "number": "56",
-          "status": "入围",
-          "submittedDate": "2026-10-27",
-          "preStatus": "通过初审",
-          "preScore": "7.0"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-64",
         "title": "「欧布//十周年//MAD」“就这样不断在银河中呼喊着”",
         "credits": [
@@ -3622,21 +3562,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-66",
-        "title": "【MAD/圣刃】我会继续写下故事",
-        "credits": [
-          "だるい柠語"
-        ],
-        "result": {
-          "number": "66",
-          "status": "已交稿",
-          "submittedDate": "2026-11-01",
-          "preStatus": "初审落选",
-          "preScore": "4.5"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-67",
         "title": "【2026风华回战&阿卡多】",
         "credits": [
@@ -3651,21 +3576,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-68",
-        "title": "无法抹灭的羁绊",
-        "credits": [
-          "这回是休比赢了呢"
-        ],
-        "result": {
-          "number": "68",
-          "status": "已交稿",
-          "submittedDate": "2026-11-02",
-          "preStatus": "初审落选",
-          "preScore": "3.0"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-70",
         "title": "逃",
         "credits": [
@@ -3675,20 +3585,6 @@
           "number": "70",
           "status": "已交稿",
           "submittedDate": "2026-11-03",
-          "preStatus": "拒稿"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-76",
-        "title": "狩猎&冰海战记希尔德/风华回战2026",
-        "credits": [
-          "刈る"
-        ],
-        "result": {
-          "number": "76",
-          "status": "已交稿",
-          "submittedDate": "2026-11-06",
           "preStatus": "拒稿"
         },
         "note": "链接待补"
@@ -3767,49 +3663,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-92",
-        "title": "【穹庐下的魔女/MAD】A Witch in Mongolia",
-        "credits": [
-          "白手小生"
-        ],
-        "result": {
-          "number": "92",
-          "status": "入围",
-          "submittedDate": "2026-11-17",
-          "preStatus": "通过初审",
-          "preScore": "10.0"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-98",
-        "title": "我的青春漂流",
-        "credits": [
-          "蓝白BwHey"
-        ],
-        "result": {
-          "number": "98",
-          "status": "已交稿",
-          "submittedDate": "2026-11-22",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-131",
-        "title": "八岐大蛇玲奈子【误解向x风华回战】",
-        "credits": [
-          "五河士士士织"
-        ],
-        "result": {
-          "number": "131",
-          "status": "已交稿",
-          "submittedDate": "2026-12-07",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-133",
         "title": "【蕾塞篇|MAD】“鼠”",
         "credits": [
@@ -3848,20 +3701,6 @@
           "status": "已交稿",
           "submittedDate": "2026-12-14",
           "preStatus": "拒稿"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-149",
-        "title": "灰色兼职：逃亡禁止",
-        "credits": [
-          "Skialys"
-        ],
-        "result": {
-          "number": "149",
-          "status": "已交稿",
-          "submittedDate": "2026-12-15",
-          "preStatus": "待公布"
         },
         "note": "链接待补"
       },
@@ -3992,20 +3831,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-190",
-        "title": "“于是，玉子迈出了第一步”",
-        "credits": [
-          "好困啊让我再睡一会qwq"
-        ],
-        "result": {
-          "number": "190",
-          "status": "已交稿",
-          "submittedDate": "2026-12-26",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-191",
         "title": "执伞不为雨晴",
         "credits": [
@@ -4015,48 +3840,6 @@
           "number": "191",
           "status": "已交稿",
           "submittedDate": "2026-12-26",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-193",
-        "title": "FX战士久留美",
-        "credits": [
-          "虚化丶君"
-        ],
-        "result": {
-          "number": "193",
-          "status": "已交稿",
-          "submittedDate": "2026-12-27",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-195",
-        "title": "【薇藤薇/MAD】“私たち動画みたいだね”｜長谷川白紙 & ハハとヘアピンズ - 荊姫",
-        "credits": [
-          "若葉藤都子"
-        ],
-        "result": {
-          "number": "195",
-          "status": "已交稿",
-          "submittedDate": "2026-12-27",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-197",
-        "title": "【转天ASMV】无论多远，我们都一起走吧",
-        "credits": [
-          "TS美少女"
-        ],
-        "result": {
-          "number": "197",
-          "status": "已交稿",
-          "submittedDate": "2026-12-28",
           "preStatus": "待公布"
         },
         "note": "链接待补"
@@ -4076,20 +3859,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-199",
-        "title": "通话",
-        "credits": [
-          "YTdragon"
-        ],
-        "result": {
-          "number": "199",
-          "preStatus": "待公布",
-          "submittedDate": "2026-12-28",
-          "status": "已交稿"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-200",
         "title": "【风华回战2026/AMV/边缘行者2】The Surviving",
         "credits": [
@@ -4100,34 +3869,6 @@
           "preStatus": "待公布",
           "submittedDate": "2026-12-29",
           "status": "已交稿"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-201",
-        "title": "性与成瘾物",
-        "credits": [
-          "NFD-exe"
-        ],
-        "result": {
-          "number": "201",
-          "status": "已交稿",
-          "submittedDate": "2026-12-29",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-202",
-        "title": "情人 | 如果是你来选的话",
-        "credits": [
-          "梓川枫sama"
-        ],
-        "result": {
-          "number": "202",
-          "status": "已交稿",
-          "submittedDate": "2026-12-29",
-          "preStatus": "待公布"
         },
         "note": "链接待补"
       },
@@ -4146,62 +3887,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-204",
-        "title": "人生进行时",
-        "credits": [
-          "suye-夙夜"
-        ],
-        "result": {
-          "number": "204",
-          "status": "已交稿",
-          "submittedDate": "2026-12-29",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-205",
-        "title": "Elif",
-        "credits": [
-          "坂柳Yuki"
-        ],
-        "result": {
-          "number": "205",
-          "status": "已交稿",
-          "submittedDate": "2026-12-29",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-206",
-        "title": "\"你的命中之人并不是我\"【冰之城墙/风华回战2026】",
-        "credits": [
-          "四爷草-Syecao"
-        ],
-        "result": {
-          "number": "206",
-          "status": "已交稿",
-          "submittedDate": "2026-12-29",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-207",
-        "title": "浪盛开的花朵",
-        "credits": [
-          "Lonely丶皓神"
-        ],
-        "result": {
-          "number": "207",
-          "status": "已交稿",
-          "submittedDate": "2026-12-30",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-208",
         "title": "死灭回游",
         "credits": [
@@ -4209,34 +3894,6 @@
         ],
         "result": {
           "number": "208",
-          "status": "已交稿",
-          "submittedDate": "2026-12-30",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-209",
-        "title": "【青之箱 MAD】スノードーム",
-        "credits": [
-          "Chitanda·Eru"
-        ],
-        "result": {
-          "number": "209",
-          "status": "已交稿",
-          "submittedDate": "2026-12-30",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-210",
-        "title": "重拾微光",
-        "credits": [
-          "-PriMay-"
-        ],
-        "result": {
-          "number": "210",
           "status": "已交稿",
           "submittedDate": "2026-12-30",
           "preStatus": "待公布"
@@ -4258,62 +3915,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-213",
-        "title": "曾与你共见｜真昼の月明かり",
-        "credits": [
-          "-Miral-"
-        ],
-        "result": {
-          "number": "213",
-          "status": "已交稿",
-          "submittedDate": "2026-12-30",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-214",
-        "title": "【AMV】利兹与青鸟×her丨“Til i found her”",
-        "credits": [
-          "Cyanic_青渊"
-        ],
-        "result": {
-          "number": "214",
-          "status": "已交稿",
-          "submittedDate": "2026-12-30",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-215",
-        "title": "死亡与爱【剧情MAD/2026风华回战】",
-        "credits": [
-          "dear_小宇无语中"
-        ],
-        "result": {
-          "number": "215",
-          "status": "已交稿",
-          "submittedDate": "2026-12-30",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-216",
-        "title": "馥郁年华",
-        "credits": [
-          "在午夜狂奔的鹿"
-        ],
-        "result": {
-          "number": "216",
-          "status": "已交稿",
-          "submittedDate": "2026-12-30",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-217",
         "title": "海虎II-「月球之战」",
         "credits": [
@@ -4321,20 +3922,6 @@
         ],
         "result": {
           "number": "217",
-          "status": "已交稿",
-          "submittedDate": "2026-12-30",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-218",
-        "title": "库特夫卡利亚的排序",
-        "credits": [
-          "游天154"
-        ],
-        "result": {
-          "number": "218",
           "status": "已交稿",
           "submittedDate": "2026-12-30",
           "preStatus": "待公布"
@@ -4370,20 +3957,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-222",
-        "title": "‘她’【风华回战2026/静止画MAD】",
-        "credits": [
-          "BAIHUHAL"
-        ],
-        "result": {
-          "number": "222",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-223",
         "title": "2027，我仍然相信爱情",
         "credits": [
@@ -4391,48 +3964,6 @@
         ],
         "result": {
           "number": "223",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-224",
-        "title": "蜂鸟/MYGO 别忘了捉，那个梦",
-        "credits": [
-          "-木宗"
-        ],
-        "result": {
-          "number": "224",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-225",
-        "title": "【京吹/MAD】“早已流逝的光阴”",
-        "credits": [
-          "欧克小生"
-        ],
-        "result": {
-          "number": "225",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-226",
-        "title": "【金牌得主/风华回战2026】“再见和谢谢，过去的你。”",
-        "credits": [
-          "樱Astar"
-        ],
-        "result": {
-          "number": "226",
           "status": "已交稿",
           "submittedDate": "2026-12-31",
           "preStatus": "待公布"
@@ -4475,34 +4006,6 @@
         ],
         "result": {
           "number": "229",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-230",
-        "title": "完美机器PERFECT MACHINE",
-        "credits": [
-          "撒旦Satan_0418eg"
-        ],
-        "result": {
-          "number": "230",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-231",
-        "title": "你是我的超级明星！",
-        "credits": [
-          "不野不蛮人"
-        ],
-        "result": {
-          "number": "231",
           "status": "已交稿",
           "submittedDate": "2026-12-31",
           "preStatus": "待公布"
@@ -4566,20 +4069,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-236",
-        "title": "梦合矢",
-        "credits": [
-          "涩谷奈琉"
-        ],
-        "result": {
-          "number": "236",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-237",
         "title": "“我已病入膏盲”",
         "credits": [
@@ -4608,48 +4097,6 @@
         "note": "链接待补"
       },
       {
-        "slot": "fhhz-26-239",
-        "title": "【静止系MAD】百分之一【葬送的芙莉莲】",
-        "credits": [
-          "垌月岚的蟹黄堡秘方"
-        ],
-        "result": {
-          "number": "239",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-240",
-        "title": "春吹雪",
-        "credits": [
-          "黯夜DimNight"
-        ],
-        "result": {
-          "number": "240",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-241",
-        "title": "犬与莓",
-        "credits": [
-          "萴所所长"
-        ],
-        "result": {
-          "number": "241",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
         "slot": "fhhz-26-242",
         "title": "我们写过的夏天",
         "credits": [
@@ -4657,20 +4104,6 @@
         ],
         "result": {
           "number": "242",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-243",
-        "title": "【超辉夜姬/风华回战2026】“跨越无数世界，只为给你唱一首歌”",
-        "credits": [
-          "ElaineWu"
-        ],
-        "result": {
-          "number": "243",
           "status": "已交稿",
           "submittedDate": "2026-12-31",
           "preStatus": "待公布"
@@ -4713,20 +4146,6 @@
         ],
         "result": {
           "number": "246",
-          "status": "已交稿",
-          "submittedDate": "2026-12-31",
-          "preStatus": "待公布"
-        },
-        "note": "链接待补"
-      },
-      {
-        "slot": "fhhz-26-247",
-        "title": "【风华回战2026/MAD】悲鸣洞穴，埋葬了两位剑士",
-        "credits": [
-          "昏暗漆黑"
-        ],
-        "result": {
-          "number": "247",
           "status": "已交稿",
           "submittedDate": "2026-12-31",
           "preStatus": "待公布"
