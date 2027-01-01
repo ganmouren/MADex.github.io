@@ -1,1 +1,8 @@
 /* 作品列表和作品卡片。只在这个模块的选择器内调整。 */
+
+.work .more-reposts{min-width:0;max-width:100%;font-size:12px;color:#435370}
+.work .more-reposts summary{cursor:pointer;padding:5px 8px;border-radius:7px;color:var(--brand);font-weight:600}
+.work .more-reposts summary:hover,.work .more-reposts[open] summary{background:#edf2ff}
+.work .more-reposts[open]{flex-basis:100%}
+.work .more-reposts>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.work .more-reposts .out{white-space:normal;overflow-wrap:anywhere}

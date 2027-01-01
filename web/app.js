@@ -240,17 +240,32 @@ function platform(link) {
   const host = new URL(url).hostname.replace(/^www\./,'');
   return domains[Object.keys(domains).find(d=>host===d || host.endsWith('.'+d))] || host;
 }
-function linksHTML(list,roles={},titles={}) {
+function linksHTML(list,roles={},titles={},labels={}) {
   const counts = new Map();
   return uniq(list).filter(link=>safe(link)).map(link=>{
     const name = platform(link);
     const role=roles[link]||'';
     const duplicate=list.filter(l=>platform(l)===name).length>1;
-    const label=role&&(duplicate||role==='转载'||role==='作者长版'||role==='主办方发布'||role==='合作投稿')?name+' · '+role:name;
+    const note=role==='转载'&&labels[link];
+    const label=note?name+(note.includes('转载')?' · ':'转载 · ')+note:
+      role&&(duplicate||role==='转载'||role==='作者长版'||role==='主办方发布'||role==='合作投稿')?name+' · '+role:name;
     const n=(counts.get(label)||0)+1;
     counts.set(label,n);
     return `<a class="out" href="${esc(safe(link))}" rel="noopener noreferrer" target="_blank" title="${esc(titles[link]||link)}">${esc(label)}${n>1?' '+n:''}${icon('up',13)}</a>`;
   }).join('');
+}
+function workLinksHTML(w,uploads){
+  const {linkRoles:roles={},linkTitles:titles={},repostLabels:labels={}}=w;
+  if(!w.repostLabels)return linksHTML(uploads,roles,titles);
+  const originals=uploads.filter(l=>roles[l]!=='转载');
+  const reposts=uploads.filter(l=>roles[l]==='转载');
+  // Prefer a standalone Bilibili upload over a compilation when space is limited.
+  const priority=l=>platform(l)!=='哔哩哔哩'?2:new URL(l).searchParams.has('p')?1:0;
+  reposts.sort((a,b)=>priority(a)-priority(b));
+  const render=list=>linksHTML(list,roles,titles,labels);
+  if(reposts.length<3)return render([...originals,...reposts]);
+  return render([...originals,reposts[0]])+
+    `<details class="more-reposts"><summary>其他转载 · ${reposts.length-1}</summary><div>${render(reposts.slice(1))}</div></details>`;
 }
 let db={authors:[],works:[]}, authorById, authorByName, eventWorks, authorWorks, creditsByWork, countries;
 let series=[],teams=[],affiliations=new Map(),groupedWorks=new Map(),medalEditions=new Set();
@@ -372,14 +387,17 @@ function recentSearches(){
 recentSearches();
 function secondaryTitles(w){
   if(w.events?.some(e=>/^MADMAX \d{4}$/.test(e)))return w.subtitle?[w.subtitle]:[];
-  const normalize=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
-  const seen=new Set([normalize(w.title),'']);
-  const reposts=(w.links||[]).filter(l=>w.linkRoles?.[l]==='转载'&&/(?:^|\.)bilibili\.com$/i.test(safe(l)?new URL(l).hostname:'')).map(l=>w.linkTitles?.[l]);
-  return [...reposts,w.subtitle].filter(t=>{
-    const k=normalize(t);
-    if(seen.has(k))return false;
-    seen.add(k);return true;
-  });
+  const normalize=s=>String(s||'').normalize('NFKC').replace(/【[^】]*(?:AMV|MAD)[^】]*】/ig,'').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
+  const main=normalize(w.title);
+  const distinct=t=>normalize(t)&&normalize(t)!==main;
+  const chinese=t=>distinct(t)&&/\p{Script=Han}/u.test(normalize(t))&&!/[ぁ-んァ-ヺ]/.test(t)&&!/^第.+?位[：:]/.test(t);
+  const bili=(w.links||[]).filter(l=>safe(l)&&platform(l)==='哔哩哔哩');
+  const title=l=>w.linkTitles?.[l];
+  const byAuthor=bili.filter(l=>['作者投稿','作者长版','合作投稿'].includes(w.linkRoles?.[l])).map(title);
+  const reposts=bili.filter(l=>w.linkRoles?.[l]==='转载').map(title)
+    .filter(t=>!/^\[日\]/.test(t)).map(t=>t?.replace(/^\[中\]\s*/,'').trim());
+  const selected=[...byAuthor,w.subtitle,...reposts].find(chinese)||(distinct(w.subtitle)&&w.subtitle);
+  return selected?[selected]:[];
 }
 // Both organisers published a single jury result in these editions.
 // Preserve the source records for management and combine them in the reading view.
@@ -1483,7 +1501,7 @@ function card(w,selected,board) {
     <div class="meta">${title}${secondaryTitles(w).map(t=>`<span class="translated-title">${esc(t)}</span>`).join('')}
     <div class="attribution"><div class="byline">${byline(w,selected)}${windTags(w,selected)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
     ${w.support?.length?`<div class="assists">辅助制作　${w.support.map(esc).join("、")}</div>`:""}
-    ${resultMeta(w,selected,board)}<div class="linkrow">${linksHTML(uploads,w.linkRoles,w.linkTitles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
+    ${resultMeta(w,selected,board)}<div class="linkrow">${workLinksHTML(w,uploads)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
 }
 function fillBadge(text,reason){
   return text?`<span class="fill-badge" title="${esc(reason)}" aria-label="${esc(reason)}">${esc(text)}</span>`:'';

@@ -11,7 +11,7 @@ FIELDS={
  'authors':'id name country aliases profiles avatar sortName cover',
  'organizations':'id name abbr summary avatar profiles source aliases cover region members relations works'
 }
-EXTRA={'works':'screenings coverSources linkRoles linkTitles translationSource titleSource parts',
+EXTRA={'works':'screenings coverSources linkRoles linkTitles repostLabels translationSource titleSource parts',
        'authors':'fallbackCover accountLabels coverAlternates','organizations':'fallbackCover'}
 ROLES={'作者投稿','社团投稿','主办方发布','合作投稿','转载','作者长版','原稿暂不可用','比赛版'}
 
@@ -135,9 +135,12 @@ def validate(c):
         need(w['links'] or w.get('screenings'),k+' 没有单投或展映位置')
         if w['published']:
             need(datetime.date.fromisoformat(w['published']).isoformat()==w['published'],k+' 日期格式无效')
-        for key in ('coverSources','linkRoles','linkTitles'):
+        for key in ('coverSources','linkRoles','linkTitles','repostLabels'):
             need(isinstance(w.get(key,{}),dict) and set(w.get(key,{}))<=set(w['links']),k+' 链接元数据找不到原网址 '+key)
         need(set(w.get('linkRoles',{}).values())<=ROLES,k+' 站点投稿身份不明确')
+        for link,label in w.get('repostLabels',{}).items():
+            need(w.get('linkRoles',{}).get(link)=='转载' and isinstance(label,str) and label.strip(),
+                 k+' 转载说明须为非空文字，且只可标注转载链接')
         for u in w['links']:
             v=canonical(u)
             need(v not in seen,k+' 与 '+seen.get(v,'')+' 视频重复 '+v)
