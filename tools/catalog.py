@@ -152,7 +152,7 @@ class Catalog:
             combine(current, row, group + "." + key)
         if group == "works":
             w = idx[key]
-            for field in ("linkTitles","coverSources","linkRoles"):
+            for field in ("linkTitles","coverSources","linkRoles","repostLabels"):
                 need(set(w.get(field, {})) <= set(w["links"]), "元数据对应链接不在作品里")
             finish(w)
 

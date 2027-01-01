@@ -240,17 +240,59 @@ function platform(link) {
   const host = new URL(url).hostname.replace(/^www\./,'');
   return domains[Object.keys(domains).find(d=>host===d || host.endsWith('.'+d))] || host;
 }
-function linksHTML(list,roles={},titles={}) {
+function linksHTML(list,roles={},titles={},labels=new Map()) {
   const counts = new Map();
   return uniq(list).filter(link=>safe(link)).map(link=>{
     const name = platform(link);
     const role=roles[link]||'';
     const duplicate=list.filter(l=>platform(l)===name).length>1;
-    const label=role&&(duplicate||role==='转载'||role==='作者长版'||role==='主办方发布'||role==='合作投稿')?name+' · '+role:name;
+    const label=labels.get(link)||(role&&(duplicate||role==='转载'||role==='作者长版'||role==='主办方发布'||role==='合作投稿')?name+' · '+role:name);
     const n=(counts.get(label)||0)+1;
     counts.set(label,n);
     return `<a class="out" href="${esc(safe(link))}" rel="noopener noreferrer" target="_blank" title="${esc(titles[link]||link)}">${esc(label)}${n>1?' '+n:''}${icon('up',13)}</a>`;
   }).join('');
+}
+function repostNote(link,title){
+  const part=new URL(link).searchParams.get('p');
+  const version=/补档|補檔|再うｐ/i.test(title)?'补档':
+    /中文字幕|日语中字|中字版/.test(title)?'中字版':
+    /修复版|修復版/.test(title)?'修复版':
+    /高清版|高画質版/.test(title)?'高清版':'';
+  return [version,/^[1-9]\d*$/.test(part)?'P'+part:''].filter(Boolean).join(' · ');
+}
+function workLinksHTML(w,uploads){
+  const {linkRoles:roles={},linkTitles:titles={}}=w;
+  const reposts=uploads.filter(l=>roles[l]==='转载');
+  if(!reposts.length)return linksHTML(uploads,roles,titles);
+  const originals=uploads.filter(l=>roles[l]!=='转载');
+  const labels=new Map(),singles=new Map();
+  for(const link of reposts){
+    const site=platform(link);
+    if(!new URL(link).searchParams.has('p'))singles.set(site,(singles.get(site)||0)+1);
+  }
+  for(const link of reposts){
+    let note=w.repostLabels?.[link]||repostNote(link,titles[link]||'');
+    // The platform and version already distinguish a sole standalone upload.
+    if(singles.get(platform(link))===1&&!new URL(link).searchParams.has('p')){
+      note=note.split(' · ')[0];
+    }
+    const kind=note.startsWith('单作转载')?note:['转载',note].filter(Boolean).join(' · ');
+    labels.set(link,platform(link)+' · '+kind);
+  }
+  // Where the platform and version coincide, use the upload title to tell copies apart.
+  const names=[...labels.values()];
+  for(const [link,name] of labels){
+    if(names.indexOf(name)===names.lastIndexOf(name)||!titles[link])continue;
+    const title=titles[link].replace(/^(?:【[^】]+】|\[[^\]]+\])\s*/,'').trim();
+    if(title)labels.set(link,name+' · '+(title.length>18?title.slice(0,18)+'…':title));
+  }
+  // Keep a direct Bilibili upload visible ahead of a compilation.
+  const priority=l=>platform(l)!=='哔哩哔哩'?2:new URL(l).searchParams.has('p')?1:0;
+  reposts.sort((a,b)=>priority(a)-priority(b));
+  const render=list=>linksHTML(list,roles,titles,labels);
+  if(reposts.length<3)return render([...originals,...reposts]);
+  return render([...originals,reposts[0]])+
+    `<details class="more-reposts"><summary>其他转载 · ${reposts.length-1}</summary><div>${render(reposts.slice(1))}</div></details>`;
 }
 let db={authors:[],works:[]}, authorById, authorByName, eventWorks, authorWorks, creditsByWork, countries;
 let series=[],teams=[],affiliations=new Map(),groupedWorks=new Map(),medalEditions=new Set();
@@ -371,15 +413,34 @@ function recentSearches(){
 }
 recentSearches();
 function secondaryTitles(w){
-  if(w.events?.some(e=>/^MADMAX \d{4}$/.test(e)))return w.subtitle?[w.subtitle]:[];
-  const normalize=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
-  const seen=new Set([normalize(w.title),'']);
-  const reposts=(w.links||[]).filter(l=>w.linkRoles?.[l]==='转载'&&/(?:^|\.)bilibili\.com$/i.test(safe(l)?new URL(l).hostname:'')).map(l=>w.linkTitles?.[l]);
-  return [...reposts,w.subtitle].filter(t=>{
-    const k=normalize(t);
-    if(seen.has(k))return false;
-    seen.add(k);return true;
-  });
+  // Normalize only for comparison. Display the selected upload title verbatim.
+  const normalize=s=>String(s||'').normalize('NFKC')
+    .replace(/^(?:补档|補檔|中文字幕)\s*/,'')
+    .replace(/【[^】]*(?:AMV|MAD)[^】]*】/ig,'')
+    .replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
+  const main=normalize(w.title);
+  const distinct=t=>normalize(t)&&normalize(t)!==main;
+  const chinese=t=>distinct(t)&&/\p{Script=Han}/u.test(normalize(t))&&!/[ぁ-んァ-ヺ]/.test(t)&&!/^第[一二三四五六七八九十百零\d]+位/.test(t);
+  const authorRoles=['作者投稿','作者长版','合作投稿'];
+  const author=[],single=[],parts=[];
+  for(const link of w.links||[]){
+    const role=w.linkRoles?.[link], title=w.linkTitles?.[link];
+    if(!title||platform(link)!=='哔哩哔哩')continue;
+    if(authorRoles.includes(role))author.push(title);
+    else if(role==='转载'){
+      const isPart=new URL(link).searchParams.has('p');
+      (isPart?parts:single).push(title);
+    }
+  }
+  const source=w.translationSource;
+  const fromAuthor=source&&authorRoles.includes(w.linkRoles?.[source]);
+  const preferred=fromAuthor&&w.subtitle?w.subtitle:author.find(chinese);
+  // A reviewed translation can disambiguate uploads titled only with a rank or a comment.
+  const reviewed=source&&w.linkRoles?.[source]==='转载'&&w.subtitle===w.linkTitles?.[source];
+  const repost=reviewed?w.subtitle:single.find(chinese);
+  const fallback=distinct(w.subtitle)?w.subtitle:parts.find(t=>chinese(t)&&!/^\[日\]/.test(t));
+  const selected=preferred||repost||fallback;
+  return selected?[selected]:[];
 }
 // Both organisers published a single jury result in these editions.
 // Preserve the source records for management and combine them in the reading view.
@@ -1483,7 +1544,7 @@ function card(w,selected,board) {
     <div class="meta">${title}${secondaryTitles(w).map(t=>`<span class="translated-title">${esc(t)}</span>`).join('')}
     <div class="attribution"><div class="byline">${byline(w,selected)}${windTags(w,selected)}</div><time title="发布日期" ${w.published?`datetime="${esc(w.published)}"`:''}>${contestDate(w.published)||(w.year?esc(w.year)+' 年':'日期待核实')}</time></div>
     ${w.support?.length?`<div class="assists">辅助制作　${w.support.map(esc).join("、")}</div>`:""}
-    ${resultMeta(w,selected,board)}<div class="linkrow">${linksHTML(uploads,w.linkRoles,w.linkTitles)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
+    ${resultMeta(w,selected,board)}<div class="linkrow">${workLinksHTML(w,uploads)}${linkGap}${(groupedWorks.get(w.id)||[]).map(orgTag).join('')}</div></div></article>`;
 }
 function fillBadge(text,reason){
   return text?`<span class="fill-badge" title="${esc(reason)}" aria-label="${esc(reason)}">${esc(text)}</span>`:'';
