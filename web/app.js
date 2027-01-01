@@ -240,26 +240,45 @@ function platform(link) {
   const host = new URL(url).hostname.replace(/^www\./,'');
   return domains[Object.keys(domains).find(d=>host===d || host.endsWith('.'+d))] || host;
 }
-function linksHTML(list,roles={},titles={},labels={}) {
+function linksHTML(list,roles={},titles={},labels=new Map()) {
   const counts = new Map();
   return uniq(list).filter(link=>safe(link)).map(link=>{
     const name = platform(link);
     const role=roles[link]||'';
     const duplicate=list.filter(l=>platform(l)===name).length>1;
-    const note=role==='转载'&&labels[link];
-    const label=note?name+(note.includes('转载')?' · ':'转载 · ')+note:
-      role&&(duplicate||role==='转载'||role==='作者长版'||role==='主办方发布'||role==='合作投稿')?name+' · '+role:name;
+    const label=labels.get(link)||(role&&(duplicate||role==='转载'||role==='作者长版'||role==='主办方发布'||role==='合作投稿')?name+' · '+role:name);
     const n=(counts.get(label)||0)+1;
     counts.set(label,n);
     return `<a class="out" href="${esc(safe(link))}" rel="noopener noreferrer" target="_blank" title="${esc(titles[link]||link)}">${esc(label)}${n>1?' '+n:''}${icon('up',13)}</a>`;
   }).join('');
 }
+function repostNote(link,title){
+  const part=new URL(link).searchParams.get('p');
+  const version=/补档|補檔|再うｐ/i.test(title)?'补档':
+    /中文字幕|日语中字|中字版/.test(title)?'中字版':
+    /修复版|修復版/.test(title)?'修复版':
+    /高清版|高画質版/.test(title)?'高清版':'';
+  return [version,/^[1-9]\d*$/.test(part)?'P'+part:''].filter(Boolean).join(' · ');
+}
 function workLinksHTML(w,uploads){
-  const {linkRoles:roles={},linkTitles:titles={},repostLabels:labels={}}=w;
-  if(!w.repostLabels)return linksHTML(uploads,roles,titles);
-  const originals=uploads.filter(l=>roles[l]!=='转载');
+  const {linkRoles:roles={},linkTitles:titles={}}=w;
   const reposts=uploads.filter(l=>roles[l]==='转载');
-  // Prefer a standalone Bilibili upload over a compilation when space is limited.
+  if(!reposts.length)return linksHTML(uploads,roles,titles);
+  const originals=uploads.filter(l=>roles[l]!=='转载');
+  const labels=new Map();
+  for(const link of reposts){
+    const note=w.repostLabels?.[link]||repostNote(link,titles[link]||'');
+    const kind=note.startsWith('单作转载')?note:['转载',note].filter(Boolean).join(' · ');
+    labels.set(link,platform(link)+' · '+kind);
+  }
+  // Where the platform and version coincide, use the upload title to tell copies apart.
+  const names=[...labels.values()];
+  for(const [link,name] of labels){
+    if(names.indexOf(name)===names.lastIndexOf(name)||!titles[link])continue;
+    const title=titles[link].replace(/^(?:【[^】]+】|\[[^\]]+\])\s*/,'').trim();
+    if(title)labels.set(link,name+' · '+(title.length>18?title.slice(0,18)+'…':title));
+  }
+  // Keep a direct Bilibili upload visible ahead of a compilation.
   const priority=l=>platform(l)!=='哔哩哔哩'?2:new URL(l).searchParams.has('p')?1:0;
   reposts.sort((a,b)=>priority(a)-priority(b));
   const render=list=>linksHTML(list,roles,titles,labels);
@@ -387,7 +406,7 @@ function recentSearches(){
 recentSearches();
 function secondaryTitles(w){
   if(w.events?.some(e=>/^MADMAX \d{4}$/.test(e)))return w.subtitle?[w.subtitle]:[];
-  const normalize=s=>String(s||'').normalize('NFKC').replace(/【[^】]*(?:AMV|MAD)[^】]*】/ig,'').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
+  const normalize=s=>String(s||'').normalize('NFKC').replace(/^(?:补档|補檔|中文字幕)\s*/,'').replace(/【[^】]*(?:AMV|MAD)[^】]*】/ig,'').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
   const main=normalize(w.title);
   const distinct=t=>normalize(t)&&normalize(t)!==main;
   const chinese=t=>distinct(t)&&/\p{Script=Han}/u.test(normalize(t))&&!/[ぁ-んァ-ヺ]/.test(t)&&!/^第.+?位[：:]/.test(t);
