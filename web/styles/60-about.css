@@ -1,1 +1,5 @@
 /* 关于和友链。只在这个模块的选择器内调整。 */
+.about-body #project{display:flex;justify-content:center;border-top:1px solid #e7eaf2;padding:8px 0;scroll-margin-top:86px}
+.about-body #project a{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 14px;border-radius:9px;color:#435370;font-size:14px;font-weight:600}
+.about-body #project a:is(:hover,:focus-visible){color:var(--brand);background:#f1f5ff}
+.about-body #project a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
