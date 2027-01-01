@@ -210,39 +210,43 @@
       },
       {
         "day": "Day 6-2",
-        "status": "赛果待公布",
+        "winner": "left",
         "eventDate": "2026-12-27",
         "left": [
           {
             "title": "おかえりの在り処",
             "author": "れーぜろ",
-            "workId": "sm47221402"
+            "workId": "sm47221402",
+            "votes": 47
           }
         ],
         "right": [
           {
             "title": "燦々、空想。",
             "author": "ビッド",
-            "workId": "sm47221454"
+            "workId": "sm47221454",
+            "votes": 19
           }
         ]
       },
       {
         "day": "Day 7",
-        "status": "赛果待公布",
+        "winner": "left",
         "eventDate": "2026-12-28",
         "left": [
           {
             "title": "Catch Wave",
             "author": "奈无ナイウ",
-            "workId": "sm47221494"
+            "workId": "sm47221494",
+            "votes": 40
           }
         ],
         "right": [
           {
             "title": "Alice,Ailing Alice",
             "author": "北穆__",
-            "workId": "sm47221527"
+            "workId": "sm47221527",
+            "votes": 23
           }
         ]
       },
