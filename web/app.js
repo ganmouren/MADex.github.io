@@ -265,9 +265,17 @@ function workLinksHTML(w,uploads){
   const reposts=uploads.filter(l=>roles[l]==='转载');
   if(!reposts.length)return linksHTML(uploads,roles,titles);
   const originals=uploads.filter(l=>roles[l]!=='转载');
-  const labels=new Map();
+  const labels=new Map(),singles=new Map();
   for(const link of reposts){
-    const note=w.repostLabels?.[link]||repostNote(link,titles[link]||'');
+    const site=platform(link);
+    if(!new URL(link).searchParams.has('p'))singles.set(site,(singles.get(site)||0)+1);
+  }
+  for(const link of reposts){
+    let note=w.repostLabels?.[link]||repostNote(link,titles[link]||'');
+    // The platform and version already distinguish a sole standalone upload.
+    if(singles.get(platform(link))===1&&!new URL(link).searchParams.has('p')){
+      note=note.split(' · ')[0];
+    }
     const kind=note.startsWith('单作转载')?note:['转载',note].filter(Boolean).join(' · ');
     labels.set(link,platform(link)+' · '+kind);
   }
@@ -405,17 +413,33 @@ function recentSearches(){
 }
 recentSearches();
 function secondaryTitles(w){
-  if(w.events?.some(e=>/^MADMAX \d{4}$/.test(e)))return w.subtitle?[w.subtitle]:[];
-  const normalize=s=>String(s||'').normalize('NFKC').replace(/^(?:补档|補檔|中文字幕)\s*/,'').replace(/【[^】]*(?:AMV|MAD)[^】]*】/ig,'').replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
+  // Normalize only for comparison. Display the selected upload title verbatim.
+  const normalize=s=>String(s||'').normalize('NFKC')
+    .replace(/^(?:补档|補檔|中文字幕)\s*/,'')
+    .replace(/【[^】]*(?:AMV|MAD)[^】]*】/ig,'')
+    .replace(/[\s\p{P}\p{S}]/gu,'').toLowerCase();
   const main=normalize(w.title);
   const distinct=t=>normalize(t)&&normalize(t)!==main;
-  const chinese=t=>distinct(t)&&/\p{Script=Han}/u.test(normalize(t))&&!/[ぁ-んァ-ヺ]/.test(t)&&!/^第.+?位[：:]/.test(t);
-  const bili=(w.links||[]).filter(l=>safe(l)&&platform(l)==='哔哩哔哩');
-  const title=l=>w.linkTitles?.[l];
-  const byAuthor=bili.filter(l=>['作者投稿','作者长版','合作投稿'].includes(w.linkRoles?.[l])).map(title);
-  const reposts=bili.filter(l=>w.linkRoles?.[l]==='转载').map(title)
-    .filter(t=>!/^\[日\]/.test(t)).map(t=>t?.replace(/^\[中\]\s*/,'').trim());
-  const selected=[...byAuthor,w.subtitle,...reposts].find(chinese)||(distinct(w.subtitle)&&w.subtitle);
+  const chinese=t=>distinct(t)&&/\p{Script=Han}/u.test(normalize(t))&&!/[ぁ-んァ-ヺ]/.test(t)&&!/^第[一二三四五六七八九十百零\d]+位/.test(t);
+  const authorRoles=['作者投稿','作者长版','合作投稿'];
+  const author=[],single=[],parts=[];
+  for(const link of w.links||[]){
+    const role=w.linkRoles?.[link], title=w.linkTitles?.[link];
+    if(!title||platform(link)!=='哔哩哔哩')continue;
+    if(authorRoles.includes(role))author.push(title);
+    else if(role==='转载'){
+      const isPart=new URL(link).searchParams.has('p');
+      (isPart?parts:single).push(title);
+    }
+  }
+  const source=w.translationSource;
+  const fromAuthor=source&&authorRoles.includes(w.linkRoles?.[source]);
+  const preferred=fromAuthor&&w.subtitle?w.subtitle:author.find(chinese);
+  // A reviewed translation can disambiguate uploads titled only with a rank or a comment.
+  const reviewed=source&&w.linkRoles?.[source]==='转载'&&w.subtitle===w.linkTitles?.[source];
+  const repost=reviewed?w.subtitle:single.find(chinese);
+  const fallback=distinct(w.subtitle)?w.subtitle:parts.find(t=>chinese(t)&&!/^\[日\]/.test(t));
+  const selected=preferred||repost||fallback;
   return selected?[selected]:[];
 }
 // Both organisers published a single jury result in these editions.
